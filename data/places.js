@@ -1,0 +1,55 @@
+/*
+ * Places on Lanternrest. Canon lives in TOWN_BIBLE.md; keep them in step.
+ *
+ *   id          lowercase, unique, never reused
+ *   opened      the run it first appeared
+ *   label       [x, y] where its name is written on the map
+ *   spots       [x, y] points where residents stand (feet), one per person
+ *   description what a visitor reads; let it change over time
+ *   notes       small extra details, shown under the description
+ */
+window.LR = window.LR || {};
+
+LR.places = [
+  {
+    id: "lighthouse",
+    name: "The Lighthouse",
+    opened: 1,
+    label: [596, 252],
+    spots: [[560, 226], [612, 230]],
+    description:
+      "White, with coral bands, on the rocky point at the north of the island. " +
+      "The lamp has been dark for nine years. The glass up top is dusty but not one pane is cracked.",
+    notes: [
+      "The door is locked. Wren has the only key.",
+      "Gulls have left it alone, which is unusual for gulls."
+    ]
+  },
+  {
+    id: "cottage",
+    name: "Keeper's Cottage",
+    opened: 1,
+    label: [470, 338],
+    spots: [[446, 318], [500, 320]],
+    description:
+      "A small stone cottage with a coral roof and one crooked chimney. " +
+      "The shutters are closed and the step is covered in sea-thrift.",
+    notes: [
+      "Nobody has lit the stove in a long time.",
+      "The front door is said to stick in wet weather."
+    ]
+  },
+  {
+    id: "dock",
+    name: "The Dock",
+    opened: 1,
+    label: [400, 684],
+    spots: [[365, 616], [370, 668], [362, 642]],
+    description:
+      "Old boards on old posts, silver with salt. Half the mooring rings are rusted shut. " +
+      "Today, for the first time in nine years, a boat tied up here.",
+    notes: [
+      "Someone has kept the boards swept."
+    ]
+  }
+];

@@ -1,0 +1,68 @@
+/*
+ * Residents of Lanternrest. Canon lives in TOWN_BIBLE.md; keep them in step.
+ * Never delete a resident. Let them change instead.
+ *
+ *   id        lowercase, unique, never reused
+ *   arrived   the run they reached the island (0 = already here)
+ *   home      place id where they live (optional until they have one)
+ *   location  place id where they are right now
+ *   today     one or two sentences: what they are doing now
+ *   about     short paragraphs about who they are
+ *   sayings   things they might say; one is shown at random
+ *   friends   resident ids
+ *   look      how the engine draws them (js/people.js)
+ */
+window.LR = window.LR || {};
+
+LR.residents = [
+  {
+    id: "wren",
+    name: "Wren Halloway",
+    role: "Lighthouse keeper, newly arrived",
+    arrived: 1,
+    home: "cottage",
+    location: "dock",
+    wants: "To belong somewhere.",
+    quirk: "Draws a map of everything.",
+    today:
+      "Standing on the dock with her suitcase, already sketching the coastline " +
+      "on the back of her ferry ticket.",
+    about: [
+      "Wren used to draw maps of other people's towns. Then a letter came saying she owned a lighthouse.",
+      "She inherited it from a great-aunt, Maud, whom she never met. She brought one suitcase, " +
+      "one brass key, and a very short letter."
+    ],
+    sayings: [
+      "\"Nobody told me it would be this green.\"",
+      "\"I'll need a bigger notebook.\"",
+      "\"Is it always this quiet, or is it being polite?\""
+    ],
+    friends: ["obadiah"],
+    look: { skin: "fair", coat: "coral", hair: "bob", carry: "suitcase" }
+  },
+  {
+    id: "obadiah",
+    name: "Obadiah Penn",
+    role: "Ferryman, very old",
+    arrived: 0,
+    home: "dock",
+    location: "dock",
+    wants: "To keep a promise.",
+    quirk: "Never says which year it is.",
+    today:
+      "Waiting at the end of the dock with a lantern he has not lit. " +
+      "He was there before the boat came into sight.",
+    about: [
+      "Obadiah has rowed the Lanternrest ferry for longer than anyone can say. " +
+      "His coat has more patches than coat.",
+      "He greeted Wren by name before she had given it."
+    ],
+    sayings: [
+      "\"The lighthouse has waited nine years. It can wait an afternoon.\"",
+      "\"What year is it? A good one, so far.\"",
+      "\"Mind the third board. It has opinions.\""
+    ],
+    friends: ["wren"],
+    look: { skin: "weathered", coat: "sea", hair: "cap-beard", carry: "lantern" }
+  }
+];

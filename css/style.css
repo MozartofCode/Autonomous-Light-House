@@ -1,0 +1,32 @@
+/* Lanternrest — page layout and palette. */
+:root {
+  --sea: #1F3A4D;
+  --fog: #DCE3E1;
+  --gold: #F2B950;
+  --coral: #D9715B;
+  --moss: #6F8F6A;
+  --ink: #22262B;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--sea);
+  color: var(--fog);
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+}
+
+.masthead {
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: max(14px, env(safe-area-inset-top)) 18px 10px;
+  z-index: 2;
+}
+.masthead h1 { margin: 0; font-size: 1.6rem; font-weight: normal; letter-spacing: 0.04em; }
+.tagline { margin: 2px 0 0; font-size: 0.95rem; opacity: 0.8; font-style: italic; }
+
+.stage { height: 100%; display: grid; place-items: center; }
+.fogline { opacity: 0.7; font-style: italic; }
