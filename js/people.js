@@ -1,0 +1,78 @@
+/*
+ * Residents drawn as small figures standing at their place's spots.
+ * How each looks comes from resident.look in data/residents.js.
+ */
+window.LR = window.LR || {};
+
+(function () {
+  var S = function (tag, attrs, parent) { return LR.svg(tag, attrs, parent); };
+  var SCALE = 1.35; // people are drawn a little large, so they read on a phone
+
+  var SKIN = { fair: "skin-fair", weathered: "skin-weathered", medium: "skin-medium", deep: "skin-deep" };
+  var COAT = { coral: "roof", sea: "coat-sea", moss: "shutter", gold: "gold", fog: "stone" };
+
+  var HAIR = {
+    bob: function (g) {
+      S("path", { d: "M -6 -27 Q -6.5 -35.5 0 -35 Q 6.5 -35.5 6 -27 L 6 -23.5 L 3.5 -25 Q 3 -30 0 -30.5 Q -3 -30 -3.5 -25 L -6 -23.5 Z", "class": "hair-dark" }, g);
+    },
+    "cap-beard": function (g) {
+      S("path", { d: "M -5 -26 Q 0 -17 5 -26 Q 3 -22.5 0 -22.5 Q -3 -22.5 -5 -26 Z", "class": "beard" }, g);
+      S("path", { d: "M -6.2 -29.5 Q 0 -37 6.2 -29.5 Z", "class": "coat-sea" }, g);
+      S("path", { d: "M -6.5 -29.5 L 8.5 -29.5", "class": "cap-brim" }, g);
+    }
+  };
+
+  var CARRY = {
+    suitcase: function (g) {
+      S("rect", { x: 7, y: -11, width: 10, height: 8, rx: 1.5, "class": "wood" }, g);
+      S("path", { d: "M 10 -11 v -2 h 4 v 2", "class": "handle" }, g);
+      S("path", { d: "M 7 -7.5 h 10", "class": "strap" }, g);
+    },
+    lantern: function (g) {
+      S("path", { d: "M -9 -19 v -3", "class": "handle" }, g);
+      S("rect", { x: -12, y: -19, width: 6, height: 8, rx: 1, "class": "lantern-frame" }, g);
+      S("rect", { x: -11, y: -17.5, width: 4, height: 5, "class": "lantern-glass" }, g);
+    }
+  };
+
+  function figure(parent, r, x, y) {
+    var look = r.look || {};
+    var g = LR.group(parent, "person hit");
+    g.setAttribute("transform", "translate(" + x + " " + y + ") scale(" + SCALE + ")");
+    g.setAttribute("data-kind", "resident");
+    g.setAttribute("data-id", r.id);
+    g.setAttribute("tabindex", "0");
+    g.setAttribute("role", "button");
+    g.setAttribute("aria-label", r.name + ", " + r.role);
+    S("title", {}, g).textContent = r.name;
+
+    // A generous invisible circle, so small fingers can find small people.
+    S("circle", { cx: 0, cy: -17, r: 19, "class": "hit-area" }, g);
+    S("ellipse", { cx: 0, cy: -17, rx: 14, ry: 21, "class": "focus-ring" }, g);
+    S("ellipse", { cx: 0, cy: 0, rx: 8, ry: 2.5, "class": "shadow" }, g);
+
+    var body = LR.group(g, "body");
+    body.style.animationDelay = (-(r.id.length % 5) * 0.7) + "s";
+    S("rect", { x: -4.5, y: -9, width: 3.5, height: 9, rx: 1.5, "class": "legs" }, body);
+    S("rect", { x: 1, y: -9, width: 3.5, height: 9, rx: 1.5, "class": "legs" }, body);
+    S("path", { d: "M -7.5 -7 L 7.5 -7 L 5.5 -21 Q 0 -24.5 -5.5 -21 Z", "class": COAT[look.coat] || "roof" }, body);
+    S("circle", { cx: 0, cy: -28, r: 5.5, "class": SKIN[look.skin] || "skin-medium" }, body);
+    if (HAIR[look.hair]) HAIR[look.hair](body);
+    if (CARRY[look.carry]) CARRY[look.carry](body);
+    return g;
+  }
+
+  LR.people = {
+    draw: function (layer) {
+      var byId = {}, used = {};
+      LR.places.forEach(function (p) { byId[p.id] = p; });
+      // Draw from the top of the map down, so nearer people overlap farther ones.
+      var placed = LR.residents.map(function (r) {
+        var p = byId[r.location];
+        var i = used[p.id] = (used[p.id] || 0) + 1;
+        return { r: r, at: p.spots[i - 1] };
+      }).sort(function (a, b) { return a.at[1] - b.at[1]; });
+      placed.forEach(function (o) { figure(layer, o.r, o.at[0], o.at[1]); });
+    }
+  };
+})();

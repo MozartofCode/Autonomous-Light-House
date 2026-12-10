@@ -30,6 +30,17 @@ LR.newspaper = {
         "The lamp remains dark.",
       residents: ["wren"],
       places: ["dock", "cottage", "lighthouse"]
+    },
+    {
+      id: "tide-003",
+      run: 3,
+      day: 1,
+      headline: "Visitors May Now Say Hello",
+      body:
+        "Miss Halloway and Mr. Penn can be found on the dock, and both will stop for a word if tapped on the shoulder. " +
+        "Mr. Penn asks that visitors mind the third board. He declined, again, to say what year it is.",
+      residents: ["wren", "obadiah"],
+      places: ["dock"]
     }
   ]
 };

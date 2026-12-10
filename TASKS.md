@@ -5,7 +5,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 ## Chapter 0: Foundations (first session, with the human)
 - [x] Set up the folder structure, `check.js`, `TOWN_BIBLE.md`, `WISHES.md` and `CHANGELOG.md`
 - [x] Draw the island: sea, coastline, dark lighthouse, dock and cottage, with gentle waves
-- [ ] Add Wren and Obadiah, clickable, with a short panel for each
+- [x] Add Wren and Obadiah, clickable, with a short panel for each
 
 ## Chapter 1: The first boat
 - [ ] Day, dusk and night from the visitor's clock

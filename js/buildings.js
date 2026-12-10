@@ -88,9 +88,18 @@ window.LR = window.LR || {};
       var layer = LR.group(svg, "buildings");
       LR.places.forEach(function (p) {
         if (!draw[p.id]) return;
-        var g = LR.group(layer, "place place-" + p.id);
+        var g = LR.group(layer, "place hit place-" + p.id);
+        g.setAttribute("data-kind", "place");
         g.setAttribute("data-id", p.id);
+        g.setAttribute("tabindex", "0");
+        g.setAttribute("role", "button");
+        g.setAttribute("aria-label", p.name);
         draw[p.id](g);
+        // A padded box behind the drawing: easier to tap, and shown as the focus ring.
+        var b = g.getBBox(), pad = 6;
+        var box = { x: b.x - pad, y: b.y - pad, width: b.width + pad * 2, height: b.height + pad * 2, rx: 8 };
+        g.insertBefore(S("rect", Object.assign({ "class": "hit-area" }, box)), g.firstChild);
+        S("rect", Object.assign({ "class": "focus-ring" }, box), g);
       });
       return layer;
     }

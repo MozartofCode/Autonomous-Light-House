@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 2, day: 1 };
+LR.world = { run: 3, day: 1 };
 
 LR.events = [
   {
@@ -28,5 +28,15 @@ LR.events = [
       "counting bushes for her map. Eleven. The grass on the island grows in little tufts that lean with the wind.",
     residents: ["wren"],
     places: ["dock", "cottage", "lighthouse"]
+  },
+  {
+    id: "dock-introductions",
+    run: 3,
+    day: 1,
+    text:
+      "Back on the dock, Obadiah told Wren to mind the third board, which has opinions. " +
+      "He would not say what year he started rowing the ferry. \"A good one,\" was all he offered.",
+    residents: ["wren", "obadiah"],
+    places: ["dock"]
   }
 ];

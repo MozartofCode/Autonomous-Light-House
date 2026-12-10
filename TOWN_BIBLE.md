@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 2 · **In-world day:** 1
+**Latest run:** 3 · **In-world day:** 1
 
 ---
 
@@ -23,13 +23,15 @@ If code and this file disagree, fix the code. Update this file every run.
 - Arrived with one suitcase, one brass key and a letter that says only: *"Light it when the island is full again. Not before."*
 - Wears a coral coat. Has a short dark bob.
 - Home: the keeper's cottage (she has not moved in yet). Now: the dock.
-- Sketched the coastline on the back of her ferry ticket.
+- Sketched the coastline on the back of her ferry ticket. Counted eleven bushes.
+- Things she has said: "Nobody told me it would be this green." "I'll need a bigger notebook." "Is it always this quiet, or is it being polite?"
 
 ### Obadiah Penn — ferryman (here before the story starts)
 - Very old. Has rowed the ferry longer than anyone can say. Coat with many patches, a cap, a white beard.
 - Never says which year it is. ("A good one, so far.")
 - Was waiting at the dock before the boat came into sight, and greeted Wren by name before she gave it.
-- Carries a lantern he has not lit.
+- Carries a lantern he has not lit. Wears a sea-blue coat and cap.
+- Warns everyone to mind the third board on the dock.
 - Lives by the dock.
 
 ## Places
@@ -53,6 +55,7 @@ If code and this file disagree, fix the code. Update this file every run.
 |---|---|---|
 | 1 | 1 | A boat came for the first time in nine years. Wren stepped off it. Obadiah was waiting. |
 | 2 | 1 | Wren walked the path from the dock to the lighthouse and counted eleven bushes for her map. |
+| 3 | 1 | Back on the dock, Obadiah warned Wren about the third board and would not say what year he started rowing. |
 
 ## Relationships
 
