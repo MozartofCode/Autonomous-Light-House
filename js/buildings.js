@@ -1,0 +1,98 @@
+/*
+ * Buildings, one drawing function per place id.
+ * Each place is drawn into its own <g class="place" data-id="...">.
+ */
+window.LR = window.LR || {};
+
+(function () {
+  var S = function (tag, attrs, parent) { return LR.svg(tag, attrs, parent); };
+
+  // x position of the tapered tower's left edge at height y.
+  function towerLeft(y) { return 574 + (218 - y) / 114 * 7; }
+  function band(g, top, bottom) {
+    var l1 = towerLeft(bottom), l2 = towerLeft(top);
+    S("path", {
+      d: "M " + l1 + " " + bottom + " L " + (1180 - l1) + " " + bottom +
+        " L " + (1180 - l2) + " " + top + " L " + l2 + " " + top + " Z",
+      "class": "roof"
+    }, g);
+  }
+
+  var draw = {
+    lighthouse: function (g) {
+      S("ellipse", { cx: 590, cy: 220, rx: 36, ry: 11, "class": "rock-dark" }, g);
+      S("ellipse", { cx: 590, cy: 217, rx: 31, ry: 9, "class": "rock" }, g);
+      S("path", { d: "M 574 218 L 606 218 L 599 104 L 581 104 Z", "class": "tower" }, g);
+      band(g, 180, 192);
+      band(g, 140, 152);
+      S("path", { d: "M 590 218 L 606 218 L 599 104 L 590 104 Z", "class": "shade" }, g);
+      S("path", { d: "M 585 218 L 585 209 Q 590 203 595 209 L 595 218 Z", "class": "wood" }, g);
+      S("rect", { x: 588, y: 160, width: 4, height: 7, rx: 1, "class": "window-dark" }, g);
+      S("rect", { x: 588, y: 122, width: 4, height: 7, rx: 1, "class": "window-dark" }, g);
+      // Gallery and railing.
+      S("rect", { x: 575, y: 100, width: 30, height: 5, rx: 1, "class": "ink-soft" }, g);
+      S("path", { d: "M 577 100 v -6 M 583 100 v -6 M 597 100 v -6 M 603 100 v -6 M 576 94 h 28", "class": "rail" }, g);
+      // The lamp room: dark for nine years.
+      S("rect", { x: 582, y: 82, width: 16, height: 18, "class": "lamp-glass" }, g);
+      S("path", { d: "M 587.3 82 v 18 M 592.7 82 v 18", "class": "mullion" }, g);
+      S("path", { d: "M 584 85 l 3 -2", "class": "glint" }, g);
+      S("path", { d: "M 578 83 L 602 83 L 590 66 Z", "class": "roof" }, g);
+      S("circle", { cx: 590, cy: 65, r: 1.6, "class": "ink-soft" }, g);
+    },
+
+    cottage: function (g) {
+      S("ellipse", { cx: 470, cy: 313, rx: 34, ry: 6, "class": "shadow" }, g);
+      // The crooked chimney sits behind the roof.
+      S("rect", { x: 482, y: 260, width: 8, height: 16, "class": "stone-dark", transform: "rotate(5 486 268)" }, g);
+      S("rect", { x: 481, y: 258, width: 10, height: 3, "class": "stone", transform: "rotate(5 486 268)" }, g);
+      S("rect", { x: 446, y: 284, width: 48, height: 28, rx: 1.5, "class": "stone" }, g);
+      [[449, 304, 7], [458, 288, 6], [486, 305, 6], [480, 289, 5], [452, 296, 4]].forEach(function (s) {
+        S("rect", { x: s[0], y: s[1], width: s[2], height: 3, rx: 1.5, "class": "stone-dark" }, g);
+      });
+      S("path", { d: "M 440 288 L 470 258 L 500 288 Z", "class": "roof" }, g);
+      S("path", { d: "M 440 288 L 500 288", "class": "roof-edge" }, g);
+      // Door and closed shutters.
+      S("rect", { x: 466, y: 296, width: 9, height: 16, rx: 1, "class": "wood" }, g);
+      S("circle", { cx: 473, cy: 304, r: 0.9, "class": "gold" }, g);
+      [451, 481].forEach(function (x) {
+        S("rect", { x: x, y: 292, width: 4.5, height: 9, "class": "shutter" }, g);
+        S("rect", { x: x + 4.5, y: 292, width: 4.5, height: 9, "class": "shutter" }, g);
+      });
+      // Sea-thrift on the step.
+      [[462, 313], [465, 314.5], [478, 313.5], [476, 315]].forEach(function (p) {
+        S("circle", { cx: p[0], cy: p[1], r: 1.4, "class": "thrift" }, g);
+      });
+    },
+
+    dock: function (g) {
+      // Posts first, so they peek out under the boards.
+      [598, 626, 654, 690].forEach(function (y) {
+        S("rect", { x: 353, y: y - 2, width: 4, height: 9, "class": "post" }, g);
+        S("rect", { x: 379, y: y - 2, width: 4, height: 9, "class": "post" }, g);
+        S("path", { d: "M 351 " + (y + 10) + " h 8 M 377 " + (y + 10) + " h 8", "class": "ripple" }, g);
+      });
+      S("rect", { x: 356, y: 584, width: 24, height: 92, "class": "wood-light" }, g);
+      S("rect", { x: 349, y: 672, width: 38, height: 22, "class": "wood-light" }, g);
+      var lines = "";
+      for (var y = 591; y < 694; y += 7) {
+        lines += y < 672 ? "M 356 " + y + " h 24 " : "M 349 " + y + " h 38 ";
+      }
+      S("path", { d: lines, "class": "plank-line" }, g);
+      S("circle", { cx: 349, cy: 690, r: 2.2, "class": "ring" }, g);
+      S("circle", { cx: 387, cy: 678, r: 2.2, "class": "ring" }, g);
+    }
+  };
+
+  LR.buildings = {
+    draw: function (svg) {
+      var layer = LR.group(svg, "buildings");
+      LR.places.forEach(function (p) {
+        if (!draw[p.id]) return;
+        var g = LR.group(layer, "place place-" + p.id);
+        g.setAttribute("data-id", p.id);
+        draw[p.id](g);
+      });
+      return layer;
+    }
+  };
+})();

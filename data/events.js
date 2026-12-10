@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 1, day: 1 };
+LR.world = { run: 2, day: 1 };
 
 LR.events = [
   {
@@ -18,5 +18,15 @@ LR.events = [
       "Wren Halloway stepped off it with one suitcase. Obadiah Penn was waiting.",
     residents: ["wren", "obadiah"],
     places: ["dock"]
+  },
+  {
+    id: "first-walk",
+    run: 2,
+    day: 1,
+    text:
+      "Wren walked the sandy path from the dock to the lighthouse and back, " +
+      "counting bushes for her map. Eleven. The grass on the island grows in little tufts that lean with the wind.",
+    residents: ["wren"],
+    places: ["dock", "cottage", "lighthouse"]
   }
 ];

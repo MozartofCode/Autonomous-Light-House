@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 1 · **In-world day:** 1
+**Latest run:** 2 · **In-world day:** 1
 
 ---
 
@@ -11,6 +11,8 @@ If code and this file disagree, fix the code. Update this file every run.
 
 - A small green island with a rocky point to the north-east. The sea around it is deep blue-grey.
 - A sandy footpath runs from the dock, up past the keeper's cottage, to the lighthouse.
+- The island is shaped a little like a pear, wide in the south-west and narrowing to the rocky point. Low cliffs edge it, ringed by pale sand and shallow water.
+- Eleven bushes, a scatter of grey rocks, and tufts of grass that lean in the wind. Faint clouds drift over now and then.
 - The lighthouse has been dark for nine years. The town emptied slowly after that, because boats stopped coming.
 
 ## Residents
@@ -50,6 +52,7 @@ If code and this file disagree, fix the code. Update this file every run.
 | Run | Day | What happened |
 |---|---|---|
 | 1 | 1 | A boat came for the first time in nine years. Wren stepped off it. Obadiah was waiting. |
+| 2 | 1 | Wren walked the path from the dock to the lighthouse and counted eleven bushes for her map. |
 
 ## Relationships
 

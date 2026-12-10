@@ -43,7 +43,7 @@ LR.places = [
     id: "dock",
     name: "The Dock",
     opened: 1,
-    label: [400, 684],
+    label: [418, 690],
     spots: [[365, 616], [370, 668], [362, 642]],
     description:
       "Old boards on old posts, silver with salt. Half the mooring rings are rusted shut. " +

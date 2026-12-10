@@ -18,6 +18,18 @@ LR.newspaper = {
         "Obadiah Penn, ferryman, says he was not surprised.",
       residents: ["wren", "obadiah"],
       places: ["dock"]
+    },
+    {
+      id: "tide-002",
+      run: 2,
+      day: 1,
+      headline: "New Keeper Walks the Island",
+      body:
+        "Miss Halloway walked from the dock to the lighthouse yesterday and reports eleven bushes, " +
+        "one cottage and a great deal of grass. The lighthouse glass is dusty but whole. " +
+        "The lamp remains dark.",
+      residents: ["wren"],
+      places: ["dock", "cottage", "lighthouse"]
     }
   ]
 };

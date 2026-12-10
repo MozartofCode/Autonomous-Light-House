@@ -1,0 +1,19 @@
+/*
+ * Lanternrest boot: draw the island, then let people into it.
+ * Loaded last, after every data/ and js/ script.
+ */
+window.LR = window.LR || {};
+
+(function () {
+  function start() {
+    var svg = document.getElementById("island");
+    LR.scene.draw(svg);
+    if (LR.people) LR.people.draw(LR.layers.people);
+    if (LR.panel) LR.panel.init(svg);
+    var day = document.getElementById("day");
+    if (day) day.textContent = LR.world.day;
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();
