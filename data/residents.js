@@ -10,6 +10,7 @@
  *   about     short paragraphs about who they are
  *   sayings   things they might say; one is shown at random
  *   friends   resident ids
+ *   routine   where they are by phase: {dawn|day|dusk|night: [placeId, what they are doing]}
  *   look      how the engine draws them (js/people.js)
  */
 window.LR = window.LR || {};
@@ -38,6 +39,12 @@ LR.residents = [
       "\"Is it always this quiet, or is it being polite?\""
     ],
     friends: ["obadiah"],
+    routine: {
+      dawn: ["dock", "Watching the sun come up over the water, pencil already moving."],
+      day: ["lighthouse", "Pacing around the dark lighthouse, counting steps for her map."],
+      dusk: ["dock", "Back on the dock, comparing her map with the sunset."],
+      night: ["cottage", "Writing by candlelight in the cottage, the suitcase still not unpacked."]
+    },
     look: { skin: "fair", coat: "coral", hair: "bob", carry: "suitcase" }
   },
   {
@@ -63,6 +70,12 @@ LR.residents = [
       "\"Mind the third board. It has opinions.\""
     ],
     friends: ["wren"],
+    routine: {
+      dawn: ["dock", "Already at the end of the dock, as if he never left it."],
+      day: ["dock", "Sweeping a board that was already clean."],
+      dusk: ["dock", "Holding his unlit lantern and watching the lighthouse."],
+      night: ["dock", "Still on the dock. Nobody has seen him leave it."]
+    },
     look: { skin: "weathered", coat: "sea", hair: "cap-beard", carry: "lantern" }
   },
   {
@@ -88,6 +101,12 @@ LR.residents = [
       "\"Give me a chimney and a week.\""
     ],
     friends: ["obadiah"],
+    routine: {
+      dawn: ["bakery", "Lighting the oven in the dark; the chimney is already smoking."],
+      day: ["bakery", "Shaping dough in the doorway, flour on her cheek."],
+      dusk: ["dock", "Down on the dock with the day's leftover loaves, for Obadiah."],
+      night: ["bakery", "Asleep above the shop, Gerald on the shelf below."]
+    },
     look: { skin: "medium", coat: "gold", hair: "bun", carry: "loaves" }
   }
 ];

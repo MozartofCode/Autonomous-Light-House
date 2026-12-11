@@ -83,10 +83,12 @@ If code and this file disagree, fix the code. Update this file every run.
 | 8 | 1 | A quiet day. The paper got a tidier masthead. Nothing else is known to have happened. |
 | 9 | 1 | The coral-pennant boat returned and Marisol Quint, baker, stepped off it. |
 | 10 | 1 | Marisol found a shop with a good chimney and opened the bakery. Smoke at dawn; cardamom on the path. |
+| 11 | 1 | Islanders fell into daily rounds: Wren maps the lighthouse by day, Marisol brings bread to the dock at dusk. Obadiah was on the dock all of it. |
 
 ## Relationships
 
 - Marisol and Obadiah: he carried her flour sack unasked.
+- Daily rounds: Wren dock (dawn), lighthouse (day), dock (dusk), cottage (night). Marisol bakery, except the dock at dusk. Obadiah never leaves the dock, at any hour.
 - Wren and Obadiah: just met. He seems to know more about her than she does about him.
 
 ## Loose threads

@@ -21,6 +21,8 @@ window.LR = window.LR || {};
     return "night";
   };
 
+  LR.chosenPhase = chosenPhase;
+
   function chosenPhase() {
     var q = /[?&]time=([a-z0-9]+)/i.exec(window.location.search || "");
     if (q) {

@@ -118,6 +118,17 @@ LR.newspaper = {
         "and every loaf on the shelf wears a paper tag with its name. Gerald, the senior loaf, is not for sale.",
       residents: ["marisol"],
       places: ["bakery"]
+    },
+    {
+      id: "tide-011",
+      run: 11,
+      day: 1,
+      headline: "Islanders Observed Going Places",
+      body:
+        "Residents of Lanternrest have been seen walking between the dock, the bakery and the lighthouse at sensible hours. " +
+        "Wren paces the lighthouse by day, Marisol carries leftover bread to the dock at dusk, and Obadiah has not moved at all, as usual.",
+      residents: ["wren", "marisol", "obadiah"],
+      places: ["dock", "lighthouse", "bakery"]
     }
   ]
 };

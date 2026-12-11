@@ -136,6 +136,16 @@ for (const r of residents) {
   if (r.home) needPlace(r.home, `${where}.home`);
   needPlace(r.location, `${where}.location`);
   (r.friends || []).forEach((id) => needResident(id, `${where}.friends`));
+  for (const [ph, step] of Object.entries(r.routine || {})) {
+    if (!["dawn", "day", "dusk", "night"].includes(ph)) err(`${where}.routine has unknown phase "${ph}"`);
+    else if (!Array.isArray(step) || typeof step[1] !== "string") err(`${where}.routine.${ph} must be [placeId, text]`);
+    else needPlace(step[0], `${where}.routine.${ph}`);
+  }
+}
+for (const ph of ["dawn", "day", "dusk", "night"]) {
+  const c = {};
+  for (const r of residents) { const at = (r.routine && r.routine[ph] && r.routine[ph][0]) || r.location; c[at] = (c[at] || 0) + 1; }
+  for (const p of places) if ((c[p.id] || 0) > (p.spots || []).length) err(`at ${ph}, place ${p.id} has more residents than spots`);
 }
 for (const p of places) {
   const where = `place ${p.id}`;

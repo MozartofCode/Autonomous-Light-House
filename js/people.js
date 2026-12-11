@@ -76,7 +76,10 @@ window.LR = window.LR || {};
       var byId = {}, used = {};
       LR.places.forEach(function (p) { byId[p.id] = p; });
       // Draw from the top of the map down, so nearer people overlap farther ones.
+      var phase = LR.chosenPhase ? LR.chosenPhase() : "day";
       var placed = LR.residents.map(function (r) {
+        var step = r.routine && r.routine[phase];
+        if (step) { r.location = step[0]; r.today = step[1]; }
         var p = byId[r.location];
         var i = used[p.id] = (used[p.id] || 0) + 1;
         return { r: r, at: p.spots[i - 1] };
