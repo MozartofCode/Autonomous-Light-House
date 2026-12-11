@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 5 · **In-world day:** 1
+**Latest run:** 7 · **In-world day:** 1
 
 ---
 
@@ -30,6 +30,9 @@ If code and this file disagree, fix the code. Update this file every run.
 
 ### Wren — her letter (run 6)
 - Wren wrote an unsent letter to **Ottoline Reed**, a friend from the mapmaking office, and left it on the cottage step under a pebble. She asks Ottoline not to tell the office where she is. She has the lighthouse key and has not used it. (Click the letter on the map to read it.)
+
+### The boat (run 7)
+- A small wooden boat with a coral stripe and a coral pennant comes in from the south-east, ties up east of the dock for a while, then leaves. It carries no passengers yet. Obadiah greets it like a neighbour and will not say whose it is.
 
 ### Obadiah Penn — ferryman (here before the story starts)
 - Very old. Has rowed the ferry longer than anyone can say. Coat with many patches, a cap, a white beard.
@@ -63,6 +66,7 @@ If code and this file disagree, fix the code. Update this file every run.
 | 3 | 1 | Back on the dock, Obadiah warned Wren about the third board and would not say what year he started rowing. |
 | 4 | 1 | Wren watched the first dusk from the dock, writing until she could not see the page. |
 | 5 | 1 | The first copy of *The Lanternrest Tide* was pinned up where anyone could read it. |
+| 7 | 1 | A small boat tied up beside the dock, waited a while, and left again. Nobody got off. |
 
 ## Relationships
 

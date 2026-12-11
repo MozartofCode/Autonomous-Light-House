@@ -11,7 +11,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] Day, dusk and night from the visitor's clock
 - [x] The first issue of *The Lanternrest Tide*, readable on the site
 - [ ] Wren's letter, found in the cottage
-- [ ] A boat that sails in and out
+- [x] A boat that sails in and out
 - [ ] 🔧 Check phone layout, keyboard access and reduced motion
 - [ ] Marisol arrives
 - [ ] The bakery opens, with smoke from the chimney at dawn

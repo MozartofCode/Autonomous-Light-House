@@ -8,6 +8,7 @@ window.LR = window.LR || {};
   function start() {
     var svg = document.getElementById("island");
     LR.scene.draw(svg);
+    if (LR.boat) LR.boat.draw(svg);
     if (LR.people) LR.people.draw(LR.layers.people);
     if (LR.finds) LR.finds.draw(LR.layers.people.parentNode);
     if (LR.daylight) LR.daylight.draw(svg);

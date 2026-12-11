@@ -114,3 +114,20 @@
 .paper-fold { fill: none; stroke: var(--cliff); stroke-width: 0.7; }
 .wax { fill: var(--coral); }
 .find { transform-box: fill-box; }
+
+/* ---- The boat ---- */
+.boat-hull { fill: var(--wood); stroke: var(--ink-soft); stroke-width: 0.8; stroke-linejoin: round; }
+.boat-rail { stroke: var(--wood-light); stroke-width: 1.6; stroke-linecap: round; }
+.boat-stripe { fill: none; stroke: var(--coral); stroke-width: 1.6; }
+.boat-crate { fill: var(--wood-light); stroke: var(--ink-soft); stroke-width: 0.6; }
+.boat-travel { animation: boat-trip 90s ease-in-out infinite; }
+.boat-bob { animation: boat-bob 3.2s ease-in-out infinite alternate; }
+@keyframes boat-trip {
+  0%   { transform: translate(190px, 150px); }
+  26%  { transform: translate(0, 0); }
+  66%  { transform: translate(0, 0); }
+  92%  { transform: translate(190px, 150px); }
+  100% { transform: translate(190px, 150px); }
+}
+@keyframes boat-bob { from { transform: translateY(0) rotate(-1deg); } to { transform: translateY(1.6px) rotate(1deg); } }
+@media (prefers-reduced-motion: reduce) { .boat-travel, .boat-bob { animation: none; } }

@@ -63,6 +63,17 @@ LR.newspaper = {
         "The editor, who prefers not to be named, thanks the sea for the paper and the wind for the circulation.",
       residents: [],
       places: ["dock"]
+    },
+    {
+      id: "tide-007",
+      run: 7,
+      day: 1,
+      headline: "Boat Calls, Leaves Again",
+      body:
+        "A small boat with a coral pennant called at the dock this week, stayed a polite while, and departed with no passengers and no cargo that this paper could see. " +
+        "Mr. Penn greeted it by raising his lantern. He declined to say whose boat it is.",
+      residents: ["obadiah"],
+      places: ["dock"]
     }
   ]
 };

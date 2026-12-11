@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 5, day: 1 };
+LR.world = { run: 7, day: 1 };
 
 LR.events = [
   {
@@ -56,6 +56,16 @@ LR.events = [
     text:
       "Somebody pinned the first four issues of The Lanternrest Tide to the dock post. Obadiah read them all twice and said the third board " +
       "had been treated unfairly in print. Nobody has admitted to writing the paper.",
+    residents: ["obadiah"],
+    places: ["dock"]
+  },
+  {
+    id: "second-boat",
+    run: 7,
+    day: 1,
+    text:
+      "A small wooden boat with a coral pennant tied up beside the dock, waited as if for someone, and left again. " +
+      "Nobody got off. Obadiah raised his unlit lantern to it, the way you would to a neighbour.",
     residents: ["obadiah"],
     places: ["dock"]
   }
