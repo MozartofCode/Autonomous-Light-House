@@ -129,6 +129,17 @@ LR.newspaper = {
         "Wren paces the lighthouse by day, Marisol carries leftover bread to the dock at dusk, and Obadiah has not moved at all, as usual.",
       residents: ["wren", "marisol", "obadiah"],
       places: ["dock", "lighthouse", "bakery"]
+    },
+    {
+      id: "tide-012",
+      run: 12,
+      day: 1,
+      headline: "Island Counted, Found Correct",
+      body:
+        "Wren spent the day walking the island with a clipboard and a pencil, counting doors, chimneys and people. " +
+        "The totals agreed with each other, which she called suspicious. Obadiah says he has always counted Marisol as a friend.",
+      residents: ["wren", "obadiah", "marisol"],
+      places: ["dock", "bakery"]
     }
   ]
 };

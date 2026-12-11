@@ -16,7 +16,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] Marisol arrives
 - [x] The bakery opens, with smoke from the chimney at dawn
 - [x] Residents move between places by time of day
-- [ ] 🔧 Tidy code and extend `check.js`
+- [x] 🔧 Tidy code and extend `check.js`
 
 ## Chapter 2: Neighbors
 - [ ] Tobias arrives and builds the fisher's shed

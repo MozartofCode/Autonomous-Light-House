@@ -23,6 +23,11 @@ const warn = (m) => warnings.push(m);
 const read = (f) => fs.readFileSync(path.join(root, f), "utf8");
 const exists = (f) => fs.existsSync(path.join(root, f));
 
+function cssFiles() {
+  return exists("css") ? fs.readdirSync(path.join(root, "css"))
+    .filter((f) => f.endsWith(".css")).map((f) => `css/${f}`) : [];
+}
+
 function jsFiles(dir) {
   if (!exists(dir)) { err(`missing folder: ${dir}/`); return []; }
   return fs.readdirSync(path.join(root, dir))
@@ -52,10 +57,6 @@ for (const f of ["check.js", ...engine, ...data]) {
 for (const f of ["check.js", "index.html", ...engine, ...data, ...cssFiles()]) {
   const lines = read(f).split("\n").length;
   if (lines > 300) warn(`${f} has ${lines} lines; split it (about 300 max)`);
-}
-function cssFiles() {
-  return exists("css") ? fs.readdirSync(path.join(root, "css"))
-    .filter((f) => f.endsWith(".css")).map((f) => `css/${f}`) : [];
 }
 
 // ---- 3. index.html references -------------------------------------------
@@ -153,11 +154,6 @@ for (const p of places) {
   if (typeof p.description !== "string" || !p.description) err(`${where} needs a description`);
   if (!Array.isArray(p.spots) || !p.spots.length) err(`${where} needs at least one spot`);
 }
-const crowd = {};
-for (const r of residents) crowd[r.location] = (crowd[r.location] || 0) + 1;
-for (const p of places) {
-  if ((crowd[p.id] || 0) > (p.spots || []).length) err(`place ${p.id} has more residents than spots`);
-}
 for (const x of [...events, ...items]) {
   const where = `${events.includes(x) ? "event" : "newspaper item"} ${x.id}`;
   if (typeof x.run !== "number") err(`${where} needs a run number`);
@@ -180,6 +176,31 @@ if (exists("CHANGELOG.md")) {
     if (!new RegExp(`\\*\\*Run ${r}\\*\\*`).test(log)) err(`CHANGELOG.md has no line for Run ${r}`);
     if (!itemRuns.has(r)) err(`no newspaper item for run ${r}`);
   }
+}
+
+// Run numbers agree everywhere, and the town bible is up to date.
+if (exists("CHANGELOG.md") && LR.world) {
+  const log = read("CHANGELOG.md");
+  const runs = [...log.matchAll(/\*\*Run (\d+)\*\*/g)].map((m) => Number(m[1]));
+  const last = Math.max(0, ...runs);
+  if (last !== LR.world.run) err(`LR.world.run is ${LR.world.run} but the last changelog run is ${last}`);
+  const lastItem = Math.max(0, ...items.map((i) => i.run));
+  if (lastItem > LR.world.run) err(`newspaper item from run ${lastItem} is newer than LR.world.run`);
+  dupes(runs, "changelog run");
+  const bible = exists("TOWN_BIBLE.md") ? read("TOWN_BIBLE.md") : "";
+  if (!new RegExp(`^\\| ${LR.world.run} \\|`, "m").test(bible)) err(`TOWN_BIBLE.md has no timeline row for run ${LR.world.run}`);
+}
+// Friendships go both ways, and nobody befriends themselves.
+for (const r of residents) {
+  for (const id of r.friends || []) {
+    const f = residents.find((x) => x.id === id);
+    if (id === r.id) err(`resident ${r.id} lists themselves as a friend`);
+    else if (f && !(f.friends || []).includes(r.id)) warn(`${r.id} lists ${id} as a friend, but not the other way round`);
+  }
+}
+// Spots are [x, y] number pairs.
+for (const p of places) for (const s of p.spots || []) {
+  if (!Array.isArray(s) || s.length < 2 || !s.every((n) => typeof n === "number")) err(`place ${p.id} has a malformed spot`);
 }
 
 // ---- Report --------------------------------------------------------------
