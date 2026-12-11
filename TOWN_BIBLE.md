@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 9 · **In-world day:** 1
+**Latest run:** 10 · **In-world day:** 1
 
 ---
 
@@ -35,7 +35,7 @@ If code and this file disagree, fix the code. Update this file every run.
 - Has baked in three towns. Wears a gold coat, dark hair in a bun. Medium skin.
 - Arrived on the coral-pennant boat with a sack of flour, a tin of cardamom and a loaf named Gerald.
 - Wants a shop that smells of cardamom by dawn. Names every loaf.
-- Home: none yet (she wants a building with a good chimney). Now: the dock. Friendly with Obadiah, who carried her flour.
+- Home: the bakery (run 10). Friendly with Obadiah, who carried her flour and ate the first loaf standing up.
 - Things she has said: "This is Gerald. He's had a long journey. Be kind." "Give me a chimney and a week."
 
 ### The boat (run 7)
@@ -60,6 +60,11 @@ If code and this file disagree, fix the code. Update this file every run.
 - Small stone cottage, coral roof, one crooked chimney. Shutters closed, step grown over with sea-thrift.
 - The stove has not been lit in a long time. The front door sticks in wet weather.
 
+### The Bakery (run 10)
+- Narrow stone shop halfway down the footpath, west of it, with a tall chimney, coral roof, striped awning and a warm window with a loaf on the sill.
+- Marisol lights the oven before dawn; smoke shows at dawn and the path smells of cardamom. Each loaf has a paper tag with its name. Gerald is not for sale.
+- The bell over the door was Obadiah's idea; he will not say where it came from.
+
 ### The Dock (run 1)
 - Old silver-grey boards on old posts. Half the mooring rings are rusted shut.
 - Someone has kept the boards swept. The third board "has opinions," according to Obadiah.
@@ -77,6 +82,7 @@ If code and this file disagree, fix the code. Update this file every run.
 | 7 | 1 | A small boat tied up beside the dock, waited a while, and left again. Nobody got off. |
 | 8 | 1 | A quiet day. The paper got a tidier masthead. Nothing else is known to have happened. |
 | 9 | 1 | The coral-pennant boat returned and Marisol Quint, baker, stepped off it. |
+| 10 | 1 | Marisol found a shop with a good chimney and opened the bakery. Smoke at dawn; cardamom on the path. |
 
 ## Relationships
 
@@ -87,7 +93,7 @@ If code and this file disagree, fix the code. Update this file every run.
 
 - Who has been sweeping the dock?
 - Whose is the coral-pennant boat?
-- Where will Marisol bake?
+- Where did the bakery bell come from?
 - How did Obadiah know Wren's name?
 - What did Maud mean by "full again"?
 

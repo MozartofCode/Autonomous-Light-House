@@ -107,6 +107,17 @@ LR.newspaper = {
         "She is looking for a building with a good chimney. Applications from chimneys are welcome.",
       residents: ["marisol"],
       places: ["dock"]
+    },
+    {
+      id: "tide-010",
+      run: 10,
+      day: 1,
+      headline: "Chimney Found, Bakery Open",
+      body:
+        "The narrow stone shop on the footpath has become the island's bakery. Smoke was seen at dawn, " +
+        "and every loaf on the shelf wears a paper tag with its name. Gerald, the senior loaf, is not for sale.",
+      residents: ["marisol"],
+      places: ["bakery"]
     }
   ]
 };

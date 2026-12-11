@@ -131,3 +131,18 @@
 }
 @keyframes boat-bob { from { transform: translateY(0) rotate(-1deg); } to { transform: translateY(1.6px) rotate(1deg); } }
 @media (prefers-reduced-motion: reduce) { .boat-travel, .boat-bob { animation: none; } }
+
+/* ---- The bakery ---- */
+.bakery-window { fill: var(--gold); stroke: var(--ink-soft); stroke-width: 0.8; }
+.awning { fill: var(--coral); stroke: var(--ink-soft); stroke-width: 0.5; }
+.smoke { opacity: 0; transition: opacity 1.5s ease; pointer-events: none; }
+body[data-phase="dawn"] .smoke { opacity: 1; }
+.smoke-puff { fill: var(--fog); opacity: 0; animation: smoke-rise 6.6s ease-out infinite; }
+@keyframes smoke-rise {
+  0%   { transform: translate(0, 0) scale(0.6); opacity: 0; }
+  20%  { opacity: 0.6; }
+  100% { transform: translate(8px, -34px) scale(2); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .smoke-puff { animation: none; opacity: 0.5; transform: translate(3px, -10px); }
+}

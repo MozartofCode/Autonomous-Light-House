@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 9, day: 1 };
+LR.world = { run: 10, day: 1 };
 
 LR.events = [
   {
@@ -98,5 +98,15 @@ LR.events = [
       "a tin of cardamom and a loaf named Gerald. Obadiah took her flour sack without being asked.",
     residents: ["marisol", "obadiah"],
     places: ["dock"]
+  },
+  {
+    id: "bakery-opens",
+    run: 10,
+    day: 1,
+    text:
+      "Marisol found the narrow stone shop halfway down the footpath, looked up its chimney, and said it would do. " +
+      "By the next dawn there was smoke, and the whole path smelled of cardamom. Obadiah ate the first loaf standing up.",
+    residents: ["marisol", "obadiah"],
+    places: ["bakery"]
   }
 ];

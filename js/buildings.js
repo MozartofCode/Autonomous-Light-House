@@ -64,6 +64,29 @@ window.LR = window.LR || {};
       });
     },
 
+    bakery: function (g) {
+      S("ellipse", { cx: 365, cy: 473, rx: 34, ry: 6, "class": "shadow" }, g);
+      // Tall chimney, with smoke that only shows at dawn.
+      S("rect", { x: 380, y: 418, width: 9, height: 22, "class": "stone-dark" }, g);
+      S("rect", { x: 379, y: 416, width: 11, height: 3, "class": "stone" }, g);
+      var smoke = LR.group(g, "smoke");
+      [0, 1, 2].forEach(function (i) {
+        var p = LR.group(smoke, "", 384.5, 414);
+        var puff = S("circle", { cx: 0, cy: 0, r: 3 + i, "class": "smoke-puff" }, p);
+        puff.style.animationDelay = (-i * 2.2) + "s";
+      });
+      S("rect", { x: 343, y: 442, width: 44, height: 28, rx: 1.5, "class": "stone" }, g);
+      S("path", { d: "M 337 446 L 365 420 L 393 446 Z", "class": "roof" }, g);
+      S("path", { d: "M 337 446 L 393 446", "class": "roof-edge" }, g);
+      // Warm window, open door and an awning.
+      S("rect", { x: 349, y: 452, width: 11, height: 9, rx: 1, "class": "bakery-window" }, g);
+      S("path", { d: "M 354.5 452 v 9 M 349 456.5 h 11", "class": "mullion" }, g);
+      S("rect", { x: 368, y: 452, width: 10, height: 18, rx: 1, "class": "wood" }, g);
+      S("path", { d: "M 365 449 h 16 l -2 5 h -12 Z", "class": "awning" }, g);
+      // A loaf on the sill.
+      S("ellipse", { cx: 354.5, cy: 461.5, rx: 4, ry: 1.8, "class": "crust" }, g);
+    },
+
     dock: function (g) {
       // Posts first, so they peek out under the boards.
       [598, 626, 654, 690].forEach(function (y) {

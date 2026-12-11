@@ -68,14 +68,15 @@ LR.residents = [
   {
     id: "marisol",
     name: "Marisol Quint",
-    role: "Baker, newly arrived",
+    role: "Baker",
     arrived: 9,
-    location: "dock",
+    home: "bakery",
+    location: "bakery",
     wants: "A shop that smells of cardamom by dawn.",
     quirk: "Names her loaves.",
     today:
-      "Sitting on a flour sack at the end of the dock, a loaf under each arm, " +
-      "looking up the path for a building with a chimney.",
+      "Shaping dough in the doorway of her new bakery, a smudge of flour on her cheek. " +
+      "The first batch is for Obadiah, who has been told not to say it is the best bread of his life.",
     about: [
       "Marisol Quint has baked in three towns and been asked to leave none of them. " +
       "She just likes a bigger oven than the world usually offers.",

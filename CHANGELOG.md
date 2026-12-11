@@ -11,3 +11,4 @@ One line per run, newest last.
 - **Run 7** — A boat sails in from the south-east, ties up beside the dock for a while, and sails away again (about every 90 seconds). Under reduced motion it stays tied up.
 - **Run 8** 🔧 — Maintenance: checked phone layout, keyboard access and reduced motion. Fixed the tagline running under the Tide button on phones. `check.js` now fails if a run is missing its changelog line or newspaper item.
 - **Run 9** — Marisol Quint the baker arrives on the coral-pennant boat with flour, cardamom and a loaf named Gerald. She waits on the dock, clickable like the others.
+- **Run 10** — The bakery opens: a narrow stone shop with a tall chimney, striped awning and warm window sits halfway down the footpath. Marisol moves in. At dawn (try `?time=dawn`) smoke curls from the chimney; under reduced motion it holds still.

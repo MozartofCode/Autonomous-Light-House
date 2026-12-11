@@ -41,6 +41,21 @@ LR.places = [
     ]
   },
   {
+    id: "bakery",
+    name: "The Bakery",
+    opened: 10,
+    label: [365, 492],
+    spots: [[340, 482], [398, 480]],
+    description:
+      "A narrow stone shop halfway down the footpath, with a tall chimney, a striped awning and a loaf cooling on the sill. " +
+      "Marisol lights the oven before dawn, and the whole path smells of cardamom.",
+    notes: [
+      "Smoke curls from the chimney at dawn.",
+      "Every loaf on the shelf has a name written on a paper tag.",
+      "The bell over the door was Obadiah's idea. He will not say where it came from."
+    ]
+  },
+  {
     id: "dock",
     name: "The Dock",
     opened: 1,
@@ -48,7 +63,7 @@ LR.places = [
     spots: [[365, 616], [370, 668], [362, 642]],
     description:
       "Old boards on old posts, silver with salt. Half the mooring rings are rusted shut. " +
-      "Today, for the first time in nine years, a boat tied up here, and then another brought a baker.",
+      "Today, for the first time in nine years, a boat tied up here, and then it came back with a baker.",
     notes: [
       "Someone has kept the boards swept."
     ]
