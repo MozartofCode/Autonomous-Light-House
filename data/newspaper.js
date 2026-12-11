@@ -41,6 +41,17 @@ LR.newspaper = {
         "Mr. Penn asks that visitors mind the third board. He declined, again, to say what year it is.",
       residents: ["wren", "obadiah"],
       places: ["dock"]
+    },
+    {
+      id: "tide-004",
+      run: 4,
+      day: 1,
+      headline: "The Island Now Keeps Time",
+      body:
+        "Lanternrest has noticed evening. The sky now goes coral at dusk and dark blue by night, with stars to match, following whatever hour it is where you are. " +
+        "Mr. Penn says it has always done this and he is glad someone finally looked.",
+      residents: ["obadiah"],
+      places: []
     }
   ]
 };

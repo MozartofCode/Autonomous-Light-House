@@ -9,6 +9,7 @@ window.LR = window.LR || {};
     var svg = document.getElementById("island");
     LR.scene.draw(svg);
     if (LR.people) LR.people.draw(LR.layers.people);
+    if (LR.daylight) LR.daylight.draw(svg);
     if (LR.panel) LR.panel.init(svg);
     var day = document.getElementById("day");
     if (day) day.textContent = LR.world.day;

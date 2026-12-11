@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 3, day: 1 };
+LR.world = { run: 4, day: 1 };
 
 LR.events = [
   {
@@ -38,5 +38,15 @@ LR.events = [
       "He would not say what year he started rowing the ferry. \"A good one,\" was all he offered.",
     residents: ["wren", "obadiah"],
     places: ["dock"]
+  },
+  {
+    id: "first-dusk",
+    run: 4,
+    day: 1,
+    text:
+      "The sky over Lanternrest turned coral, then ink. Wren sat on the dock with her notebook until she could no longer see the page. " +
+      "Across the water, the lighthouse stayed dark, but the stars came out as if to keep her company.",
+    residents: ["wren"],
+    places: ["dock", "lighthouse"]
   }
 ];

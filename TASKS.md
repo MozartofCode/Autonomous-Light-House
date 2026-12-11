@@ -8,7 +8,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] Add Wren and Obadiah, clickable, with a short panel for each
 
 ## Chapter 1: The first boat
-- [ ] Day, dusk and night from the visitor's clock
+- [x] Day, dusk and night from the visitor's clock
 - [ ] The first issue of *The Lanternrest Tide*, readable on the site
 - [ ] Wren's letter, found in the cottage
 - [ ] A boat that sails in and out

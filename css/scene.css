@@ -102,3 +102,9 @@
 @media (prefers-reduced-motion: reduce) {
   .wave, .foam, .tuft, .cloud { animation: none; }
 }
+
+/* ---- Day, dusk and night ---- */
+.tint { transition: opacity 1.5s ease; mix-blend-mode: multiply; }
+.star { fill: var(--fog); animation: twinkle 5s ease-in-out infinite; }
+@keyframes twinkle { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) { .star { animation: none; } .tint { transition: none; } }
