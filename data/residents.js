@@ -69,7 +69,7 @@ LR.residents = [
       "\"What year is it? A good one, so far.\"",
       "\"Mind the third board. It has opinions.\""
     ],
-    friends: ["wren"],
+    friends: ["wren", "marisol"],
     routine: {
       dawn: ["dock", "Already at the end of the dock, as if he never left it."],
       day: ["dock", "Sweeping a board that was already clean."],
