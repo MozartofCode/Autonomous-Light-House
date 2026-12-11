@@ -48,7 +48,7 @@ LR.places = [
     spots: [[365, 616], [370, 668], [362, 642]],
     description:
       "Old boards on old posts, silver with salt. Half the mooring rings are rusted shut. " +
-      "Today, for the first time in nine years, a boat tied up here.",
+      "Today, for the first time in nine years, a boat tied up here, and then another brought a baker.",
     notes: [
       "Someone has kept the boards swept."
     ]

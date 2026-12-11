@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 8 · **In-world day:** 1
+**Latest run:** 9 · **In-world day:** 1
 
 ---
 
@@ -30,6 +30,13 @@ If code and this file disagree, fix the code. Update this file every run.
 
 ### Wren — her letter (run 6)
 - Wren wrote an unsent letter to **Ottoline Reed**, a friend from the mapmaking office, and left it on the cottage step under a pebble. She asks Ottoline not to tell the office where she is. She has the lighthouse key and has not used it. (Click the letter on the map to read it.)
+
+### Marisol Quint — baker (arrived run 9)
+- Has baked in three towns. Wears a gold coat, dark hair in a bun. Medium skin.
+- Arrived on the coral-pennant boat with a sack of flour, a tin of cardamom and a loaf named Gerald.
+- Wants a shop that smells of cardamom by dawn. Names every loaf.
+- Home: none yet (she wants a building with a good chimney). Now: the dock. Friendly with Obadiah, who carried her flour.
+- Things she has said: "This is Gerald. He's had a long journey. Be kind." "Give me a chimney and a week."
 
 ### The boat (run 7)
 - A small wooden boat with a coral stripe and a coral pennant comes in from the south-east, ties up east of the dock for a while, then leaves. It carries no passengers yet. Obadiah greets it like a neighbour and will not say whose it is.
@@ -69,14 +76,18 @@ If code and this file disagree, fix the code. Update this file every run.
 | 6 | 1 | Wren wrote to her friend Ottoline about the island and left the letter on the cottage step. |
 | 7 | 1 | A small boat tied up beside the dock, waited a while, and left again. Nobody got off. |
 | 8 | 1 | A quiet day. The paper got a tidier masthead. Nothing else is known to have happened. |
+| 9 | 1 | The coral-pennant boat returned and Marisol Quint, baker, stepped off it. |
 
 ## Relationships
 
+- Marisol and Obadiah: he carried her flour sack unasked.
 - Wren and Obadiah: just met. He seems to know more about her than she does about him.
 
 ## Loose threads
 
 - Who has been sweeping the dock?
+- Whose is the coral-pennant boat?
+- Where will Marisol bake?
 - How did Obadiah know Wren's name?
 - What did Maud mean by "full again"?
 

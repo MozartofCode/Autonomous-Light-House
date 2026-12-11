@@ -10,3 +10,4 @@ One line per run, newest last.
 - **Run 6** — Wren's letter: a folded letter lies on the cottage step. Click it to read it. `check.js` now checks documents too.
 - **Run 7** — A boat sails in from the south-east, ties up beside the dock for a while, and sails away again (about every 90 seconds). Under reduced motion it stays tied up.
 - **Run 8** 🔧 — Maintenance: checked phone layout, keyboard access and reduced motion. Fixed the tagline running under the Tide button on phones. `check.js` now fails if a run is missing its changelog line or newspaper item.
+- **Run 9** — Marisol Quint the baker arrives on the coral-pennant boat with flour, cardamom and a loaf named Gerald. She waits on the dock, clickable like the others.

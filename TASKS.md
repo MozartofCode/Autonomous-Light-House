@@ -13,7 +13,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] Wren's letter, found in the cottage
 - [x] A boat that sails in and out
 - [x] 🔧 Check phone layout, keyboard access and reduced motion
-- [ ] Marisol arrives
+- [x] Marisol arrives
 - [ ] The bakery opens, with smoke from the chimney at dawn
 - [ ] Residents move between places by time of day
 - [ ] 🔧 Tidy code and extend `check.js`

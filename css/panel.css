@@ -15,6 +15,7 @@
 .coat-sea { fill: var(--coat-sea); }
 .legs { fill: var(--ink-soft); }
 .hair-dark { fill: var(--ink); }
+.crust { fill: #C98B4A; }
 .beard { fill: var(--fog); }
 .cap-brim { stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; }
 .handle { fill: none; stroke: var(--ink-soft); stroke-width: 1.1; stroke-linecap: round; }

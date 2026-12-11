@@ -15,6 +15,10 @@ window.LR = window.LR || {};
     bob: function (g) {
       S("path", { d: "M -6 -27 Q -6.5 -35.5 0 -35 Q 6.5 -35.5 6 -27 L 6 -23.5 L 3.5 -25 Q 3 -30 0 -30.5 Q -3 -30 -3.5 -25 L -6 -23.5 Z", "class": "hair-dark" }, g);
     },
+    bun: function (g) {
+      S("path", { d: "M -6 -27 Q -6.5 -34.5 0 -34.5 Q 6.5 -34.5 6 -27 Q 3 -31 0 -31 Q -3 -31 -6 -27 Z", "class": "hair-dark" }, g);
+      S("circle", { cx: 0, cy: -37, r: 3.2, "class": "hair-dark" }, g);
+    },
     "cap-beard": function (g) {
       S("path", { d: "M -5 -26 Q 0 -17 5 -26 Q 3 -22.5 0 -22.5 Q -3 -22.5 -5 -26 Z", "class": "beard" }, g);
       S("path", { d: "M -6.2 -29.5 Q 0 -37 6.2 -29.5 Z", "class": "coat-sea" }, g);
@@ -27,6 +31,11 @@ window.LR = window.LR || {};
       S("rect", { x: 7, y: -11, width: 10, height: 8, rx: 1.5, "class": "wood" }, g);
       S("path", { d: "M 10 -11 v -2 h 4 v 2", "class": "handle" }, g);
       S("path", { d: "M 7 -7.5 h 10", "class": "strap" }, g);
+    },
+    loaves: function (g) {
+      S("ellipse", { cx: 10, cy: -10, rx: 6, ry: 3.2, "class": "crust" }, g);
+      S("ellipse", { cx: 10, cy: -13, rx: 4.5, ry: 2.6, "class": "crust" }, g);
+      S("path", { d: "M 8 -13.5 l 1.5 1.5 M 11 -13.5 l 1.5 1.5", "class": "strap" }, g);
     },
     lantern: function (g) {
       S("path", { d: "M -9 -19 v -3", "class": "handle" }, g);

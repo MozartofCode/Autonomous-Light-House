@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 8, day: 1 };
+LR.world = { run: 9, day: 1 };
 
 LR.events = [
   {
@@ -88,5 +88,15 @@ LR.events = [
       "Wren swept sand off the cottage step and left the letter exactly where it was.",
     residents: ["wren", "obadiah"],
     places: ["dock", "cottage"]
+  },
+  {
+    id: "marisol-arrives",
+    run: 9,
+    day: 1,
+    text:
+      "The coral-pennant boat came back, and this time somebody got off. Marisol Quint, baker, stepped onto the dock with a sack of flour, " +
+      "a tin of cardamom and a loaf named Gerald. Obadiah took her flour sack without being asked.",
+    residents: ["marisol", "obadiah"],
+    places: ["dock"]
   }
 ];

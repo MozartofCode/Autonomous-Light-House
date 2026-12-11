@@ -96,6 +96,17 @@ LR.newspaper = {
         "The Tide's masthead has been moved a little to the left so that its headline no longer sits on the reader's thumb.",
       residents: [],
       places: []
+    },
+    {
+      id: "tide-009",
+      run: 9,
+      day: 1,
+      headline: "Baker Arrives, Brings Bread",
+      body:
+        "Marisol Quint, baker, came ashore this week with flour, cardamom and a loaf named Gerald. " +
+        "She is looking for a building with a good chimney. Applications from chimneys are welcome.",
+      residents: ["marisol"],
+      places: ["dock"]
     }
   ]
 };

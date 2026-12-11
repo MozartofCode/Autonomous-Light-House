@@ -64,5 +64,29 @@ LR.residents = [
     ],
     friends: ["wren"],
     look: { skin: "weathered", coat: "sea", hair: "cap-beard", carry: "lantern" }
+  },
+  {
+    id: "marisol",
+    name: "Marisol Quint",
+    role: "Baker, newly arrived",
+    arrived: 9,
+    location: "dock",
+    wants: "A shop that smells of cardamom by dawn.",
+    quirk: "Names her loaves.",
+    today:
+      "Sitting on a flour sack at the end of the dock, a loaf under each arm, " +
+      "looking up the path for a building with a chimney.",
+    about: [
+      "Marisol Quint has baked in three towns and been asked to leave none of them. " +
+      "She just likes a bigger oven than the world usually offers.",
+      "She arrived on the coral-pennant boat with a sack of flour, a tin of cardamom and a loaf called Gerald."
+    ],
+    sayings: [
+      "\"This is Gerald. He's had a long journey. Be kind.\"",
+      "\"An island this green and not one bakery? Someone has been wasting the mornings.\"",
+      "\"Give me a chimney and a week.\""
+    ],
+    friends: ["obadiah"],
+    look: { skin: "medium", coat: "gold", hair: "bun", carry: "loaves" }
   }
 ];
