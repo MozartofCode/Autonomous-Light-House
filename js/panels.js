@@ -78,15 +78,17 @@ window.LR = window.LR || {};
   }
 
   function open(kind, id, from) {
-    var item = find(kind === "resident" ? LR.residents : LR.places, id);
+    var custom = LR.panel.kinds[kind];
+    var item = custom ? true : find(kind === "resident" ? LR.residents : LR.places, id);
     if (!item) return;
     if (panel.hidden) opener = from || document.activeElement;
     body.textContent = "";
-    if (kind === "resident") residentPanel(item);
+    if (custom) custom(body, id, { el: el, link: link });
+    else if (kind === "resident") residentPanel(item);
     else placePanel(item);
     panel.hidden = false;
     panel.scrollTop = 0;
-    mark(kind, id);
+    mark(custom ? null : kind, id);
     var title = document.getElementById("panel-title");
     title.tabIndex = -1;
     title.focus({ preventScroll: true });
@@ -107,6 +109,8 @@ window.LR = window.LR || {};
   }
 
   LR.panel = {
+    // Other scripts add their own kinds of panel: kinds.name = function (body, id, helpers)
+    kinds: {},
     open: open,
     close: close,
     init: function (map) {

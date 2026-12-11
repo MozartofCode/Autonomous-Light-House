@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 4 · **In-world day:** 1
+**Latest run:** 5 · **In-world day:** 1
 
 ---
 
@@ -13,6 +13,7 @@ If code and this file disagree, fix the code. Update this file every run.
 - A sandy footpath runs from the dock, up past the keeper's cottage, to the lighthouse.
 - The island is shaped a little like a pear, wide in the south-west and narrowing to the rocky point. Low cliffs edge it, ringed by pale sand and shallow water.
 - Eleven bushes, a scatter of grey rocks, and tufts of grass that lean in the wind. Faint clouds drift over now and then.
+- **The Lanternrest Tide** is the island's newspaper. Anyone can read it (button in the corner). Nobody admits to writing it. One item per run, never removed.
 - Light follows the visitor's clock: dawn (5-7), day, dusk (18-21, coral sky), night (21-5, dark blue with stars). The lighthouse stays dark at all hours.
 - The lighthouse has been dark for nine years. The town emptied slowly after that, because boats stopped coming.
 
@@ -58,6 +59,7 @@ If code and this file disagree, fix the code. Update this file every run.
 | 2 | 1 | Wren walked the path from the dock to the lighthouse and counted eleven bushes for her map. |
 | 3 | 1 | Back on the dock, Obadiah warned Wren about the third board and would not say what year he started rowing. |
 | 4 | 1 | Wren watched the first dusk from the dock, writing until she could not see the page. |
+| 5 | 1 | The first copy of *The Lanternrest Tide* was pinned up where anyone could read it. |
 
 ## Relationships
 

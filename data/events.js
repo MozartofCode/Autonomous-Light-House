@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 4, day: 1 };
+LR.world = { run: 5, day: 1 };
 
 LR.events = [
   {
@@ -48,5 +48,15 @@ LR.events = [
       "Across the water, the lighthouse stayed dark, but the stars came out as if to keep her company.",
     residents: ["wren"],
     places: ["dock", "lighthouse"]
+  },
+  {
+    id: "tide-pinned",
+    run: 5,
+    day: 1,
+    text:
+      "Somebody pinned the first four issues of The Lanternrest Tide to the dock post. Obadiah read them all twice and said the third board " +
+      "had been treated unfairly in print. Nobody has admitted to writing the paper.",
+    residents: ["obadiah"],
+    places: ["dock"]
   }
 ];

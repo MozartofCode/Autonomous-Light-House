@@ -11,6 +11,7 @@ window.LR = window.LR || {};
     if (LR.people) LR.people.draw(LR.layers.people);
     if (LR.daylight) LR.daylight.draw(svg);
     if (LR.panel) LR.panel.init(svg);
+    if (LR.paper) LR.paper.init();
     var day = document.getElementById("day");
     if (day) day.textContent = LR.world.day;
   }

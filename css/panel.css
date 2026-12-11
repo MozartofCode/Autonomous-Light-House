@@ -111,3 +111,20 @@
   .person .body, .panel { animation: none; }
   .focus-ring { transition: none; }
 }
+
+/* ---- The newspaper ---- */
+.paper-button {
+  position: fixed; z-index: 2; top: max(14px, env(safe-area-inset-top)); right: 16px;
+  min-height: 44px; padding: 0 16px;
+  font: inherit; font-style: italic; letter-spacing: 0.03em;
+  color: var(--ink); background: var(--fog-warm);
+  border: 1px solid var(--cliff); border-radius: 4px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+.paper-button:hover { background: var(--fog); }
+.paper-button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.paper-name { text-align: center; font-size: 1.5rem; border-bottom: 2px double var(--ink-soft); padding-bottom: 8px; }
+.paper-item { padding: 12px 0; border-bottom: 1px solid var(--fog-dim); }
+.paper-item h3 { margin: 2px 0 4px; font-size: 1.1rem; }
+.paper-dateline { margin: 0; font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--moss-deep); }
+.paper-tags { margin: 8px 0 0; font-size: 0.9rem; color: var(--ink-soft); }

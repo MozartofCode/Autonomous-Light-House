@@ -52,6 +52,17 @@ LR.newspaper = {
         "Mr. Penn says it has always done this and he is glad someone finally looked.",
       residents: ["obadiah"],
       places: []
+    },
+    {
+      id: "tide-005",
+      run: 5,
+      day: 1,
+      headline: "This Paper, Now Posted",
+      body:
+        "The Lanternrest Tide may now be read by anyone with a free moment and a button to press. Back issues are kept, newest on top. " +
+        "The editor, who prefers not to be named, thanks the sea for the paper and the wind for the circulation.",
+      residents: [],
+      places: ["dock"]
     }
   ]
 };
