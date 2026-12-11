@@ -36,7 +36,8 @@ LR.places = [
       "The shutters are closed and the step is covered in sea-thrift.",
     notes: [
       "Nobody has lit the stove in a long time.",
-      "The front door is said to stick in wet weather."
+      "The front door is said to stick in wet weather.",
+      "A folded letter lies on the step, addressed to someone called Ottoline."
     ]
   },
   {

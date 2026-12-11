@@ -28,6 +28,9 @@ If code and this file disagree, fix the code. Update this file every run.
 - Sketched the coastline on the back of her ferry ticket. Counted eleven bushes.
 - Things she has said: "Nobody told me it would be this green." "I'll need a bigger notebook." "Is it always this quiet, or is it being polite?"
 
+### Wren — her letter (run 6)
+- Wren wrote an unsent letter to **Ottoline Reed**, a friend from the mapmaking office, and left it on the cottage step under a pebble. She asks Ottoline not to tell the office where she is. She has the lighthouse key and has not used it. (Click the letter on the map to read it.)
+
 ### Obadiah Penn — ferryman (here before the story starts)
 - Very old. Has rowed the ferry longer than anyone can say. Coat with many patches, a cap, a white beard.
 - Never says which year it is. ("A good one, so far.")

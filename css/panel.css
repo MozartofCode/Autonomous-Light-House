@@ -128,3 +128,8 @@
 .paper-item h3 { margin: 2px 0 4px; font-size: 1.1rem; }
 .paper-dateline { margin: 0; font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--moss-deep); }
 .paper-tags { margin: 8px 0 0; font-size: 0.9rem; color: var(--ink-soft); }
+
+/* ---- Letters ---- */
+.byline { margin: 0 0 10px; font-style: italic; color: var(--ink-soft); }
+.letter { padding: 4px 16px; background: #F3EBD3; border: 1px solid var(--fog-dim); border-radius: 3px; }
+.letter p { margin: 10px 0; }

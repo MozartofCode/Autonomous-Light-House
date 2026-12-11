@@ -108,3 +108,9 @@
 .star { fill: var(--fog); animation: twinkle 5s ease-in-out infinite; }
 @keyframes twinkle { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
 @media (prefers-reduced-motion: reduce) { .star { animation: none; } .tint { transition: none; } }
+
+/* ---- Letters and notes lying about ---- */
+.paper { fill: #F3EBD3; stroke: var(--cliff); stroke-width: 0.8; }
+.paper-fold { fill: none; stroke: var(--cliff); stroke-width: 0.7; }
+.wax { fill: var(--coral); }
+.find { transform-box: fill-box; }

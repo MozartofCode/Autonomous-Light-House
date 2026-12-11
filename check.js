@@ -91,6 +91,7 @@ const LR = sandbox.LR || {};
 const residents = arr(LR.residents, "LR.residents");
 const places = arr(LR.places, "LR.places");
 const events = arr(LR.events, "LR.events");
+const docs = arr(LR.documents, "LR.documents");
 const tide = LR.newspaper || {};
 const items = arr(tide.items, "LR.newspaper.items");
 if (!LR.world || typeof LR.world.run !== "number" || typeof LR.world.day !== "number") {
@@ -112,7 +113,7 @@ function dupes(list, label) {
 // ---- 5. IDs are unique and well formed ----------------------------------
 const idOk = /^[a-z0-9][a-z0-9-]*$/;
 for (const [list, label] of [[residents, "resident"], [places, "place"],
-  [events, "event"], [items, "newspaper item"]]) {
+  [events, "event"], [items, "newspaper item"], [docs, "document"]]) {
   for (const x of list) {
     if (!x || typeof x.id !== "string" || !idOk.test(x.id)) err(`${label} with bad id: ${JSON.stringify(x && x.id)}`);
   }
@@ -154,6 +155,13 @@ for (const x of [...events, ...items]) {
   (x.places || []).forEach((id) => needPlace(id, where));
 }
 
+for (const d of docs) {
+  const where = `document ${d.id}`;
+  needPlace(d.place, where);
+  if (!Array.isArray(d.at) || d.at.length !== 2) err(`${where} needs at: [x, y]`);
+  if (!Array.isArray(d.text) || !d.text.length) err(`${where} needs text`);
+}
+
 // ---- Report --------------------------------------------------------------
 for (const w of warnings) console.log(`warn  ${w}`);
 for (const e of errors) console.log(`FAIL  ${e}`);
@@ -163,4 +171,4 @@ if (errors.length) {
 }
 console.log(`ok    ${engine.length + data.length + 1} scripts parse; ` +
   `${residents.length} residents, ${places.length} places, ${events.length} events, ` +
-  `${items.length} newspaper items all check out.`);
+  `${items.length} newspaper items, ${docs.length} documents all check out.`);
