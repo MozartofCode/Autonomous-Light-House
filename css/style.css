@@ -24,6 +24,7 @@ html, body {
   left: 0;
   padding: max(14px, env(safe-area-inset-top)) 18px 10px;
   z-index: 2;
+  max-width: calc(100% - 130px); /* leave room for the Tide button */
   pointer-events: none;
   text-shadow: 0 1px 6px rgba(31, 58, 77, 0.9);
 }

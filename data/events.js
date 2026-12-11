@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 7, day: 1 };
+LR.world = { run: 8, day: 1 };
 
 LR.events = [
   {
@@ -60,6 +60,16 @@ LR.events = [
     places: ["dock"]
   },
   {
+    id: "unsent-letter",
+    run: 6,
+    day: 1,
+    text:
+      "With no post office and no postman, Wren wrote to Ottoline Reed anyway and left the letter on the cottage step, " +
+      "weighted down with a pebble. She told no one where she was going, except, it seems, the island.",
+    residents: ["wren"],
+    places: ["cottage"]
+  },
+  {
     id: "second-boat",
     run: 7,
     day: 1,
@@ -68,5 +78,15 @@ LR.events = [
       "Nobody got off. Obadiah raised his unlit lantern to it, the way you would to a neighbour.",
     residents: ["obadiah"],
     places: ["dock"]
+  },
+  {
+    id: "quiet-day",
+    run: 8,
+    day: 1,
+    text:
+      "Nothing much happened on Lanternrest, which Obadiah said was the best kind of day. The gulls reorganised the dock posts. " +
+      "Wren swept sand off the cottage step and left the letter exactly where it was.",
+    residents: ["wren", "obadiah"],
+    places: ["dock", "cottage"]
   }
 ];

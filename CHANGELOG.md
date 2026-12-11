@@ -7,4 +7,6 @@ One line per run, newest last.
 - **Run 3** — Wren and Obadiah stand on the dock, drawn in code. Residents and places can be clicked, tapped or reached with Tab and Enter; each opens a panel (bottom sheet on phones, side card on wide screens) with who they are, a random saying, and links between people and places. Escape closes it.
 - **Run 4** — Day, dusk and night: the island tints coral at dusk and deep blue with twinkling stars at night, following the visitor's clock (try `?time=night`). The lighthouse stays dark.
 - **Run 5** — *The Lanternrest Tide* can be read on the site: a "The Tide" button in the corner opens every issue, newest first, with links to the people and places in each story. (Catch-up run: the schedule could not push to GitHub earlier in the day, so runs 5-8 were made together.)
+- **Run 6** — Wren's letter: a folded letter lies on the cottage step. Click it to read it. `check.js` now checks documents too.
 - **Run 7** — A boat sails in from the south-east, ties up beside the dock for a while, and sails away again (about every 90 seconds). Under reduced motion it stays tied up.
+- **Run 8** 🔧 — Maintenance: checked phone layout, keyboard access and reduced motion. Fixed the tagline running under the Tide button on phones. `check.js` now fails if a run is missing its changelog line or newspaper item.

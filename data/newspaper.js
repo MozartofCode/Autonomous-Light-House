@@ -65,6 +65,17 @@ LR.newspaper = {
       places: ["dock"]
     },
     {
+      id: "tide-006",
+      run: 6,
+      day: 1,
+      headline: "Letter Left on Cottage Step",
+      body:
+        "A letter addressed to a Miss Ottoline Reed has been found on the step of the keeper's cottage, held down by a pebble. " +
+        "The Tide does not read other people's post. The Tide would only note that it is rather well written.",
+      residents: ["wren"],
+      places: ["cottage"]
+    },
+    {
       id: "tide-007",
       run: 7,
       day: 1,
@@ -74,6 +85,17 @@ LR.newspaper = {
         "Mr. Penn greeted it by raising his lantern. He declined to say whose boat it is.",
       residents: ["obadiah"],
       places: ["dock"]
+    },
+    {
+      id: "tide-008",
+      run: 8,
+      day: 1,
+      headline: "Island Tidied, Nothing Lost",
+      body:
+        "A thorough check of the island found every board, bush and gull where it should be. " +
+        "The Tide's masthead has been moved a little to the left so that its headline no longer sits on the reader's thumb.",
+      residents: [],
+      places: []
     }
   ]
 };

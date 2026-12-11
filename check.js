@@ -162,6 +162,16 @@ for (const d of docs) {
   if (!Array.isArray(d.text) || !d.text.length) err(`${where} needs text`);
 }
 
+// Every run leaves a changelog line and a newspaper item (this catches forgotten bookkeeping).
+if (exists("CHANGELOG.md")) {
+  const log = read("CHANGELOG.md");
+  const itemRuns = new Set(items.map((i) => i.run));
+  for (let r = 1; r <= LR.world.run; r++) {
+    if (!new RegExp(`\\*\\*Run ${r}\\*\\*`).test(log)) err(`CHANGELOG.md has no line for Run ${r}`);
+    if (!itemRuns.has(r)) err(`no newspaper item for run ${r}`);
+  }
+}
+
 // ---- Report --------------------------------------------------------------
 for (const w of warnings) console.log(`warn  ${w}`);
 for (const e of errors) console.log(`FAIL  ${e}`);

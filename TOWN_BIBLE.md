@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 7 · **In-world day:** 1
+**Latest run:** 8 · **In-world day:** 1
 
 ---
 
@@ -66,7 +66,9 @@ If code and this file disagree, fix the code. Update this file every run.
 | 3 | 1 | Back on the dock, Obadiah warned Wren about the third board and would not say what year he started rowing. |
 | 4 | 1 | Wren watched the first dusk from the dock, writing until she could not see the page. |
 | 5 | 1 | The first copy of *The Lanternrest Tide* was pinned up where anyone could read it. |
+| 6 | 1 | Wren wrote to her friend Ottoline about the island and left the letter on the cottage step. |
 | 7 | 1 | A small boat tied up beside the dock, waited a while, and left again. Nobody got off. |
+| 8 | 1 | A quiet day. The paper got a tidier masthead. Nothing else is known to have happened. |
 
 ## Relationships
 
