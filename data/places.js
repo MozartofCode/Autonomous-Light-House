@@ -56,6 +56,21 @@ LR.places = [
     ]
   },
   {
+    id: "shed",
+    name: "The Fisher's Shed",
+    opened: 14,
+    label: [442, 590],
+    spots: [[432, 572], [456, 572]],
+    description:
+      "A low shed of silver planks, built in three days from driftwood and stubbornness, just up the shore from the dock. " +
+      "A net dries on the wall, two buoys wait by the door, and the roof only leaks on one side.",
+    notes: [
+      "The door has a round porthole in it, at exactly Tobias's eye height.",
+      "Inside there is a bunk, a stove and a chart with one spot circled: \"EEL?\"",
+      "Gulls have been politely asked not to sit on the roof."
+    ]
+  },
+  {
     id: "dock",
     name: "The Dock",
     opened: 1,

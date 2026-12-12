@@ -20,7 +20,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 
 ## Chapter 2: Neighbors
 - [x] Tobias arrives
-- [ ] Tobias builds the fisher's shed
+- [x] Tobias builds the fisher's shed
 - [ ] Weather: clear, fog and rain
 - [ ] A small fishing activity
 - [ ] 🔧 Fix bugs and speed up drawing

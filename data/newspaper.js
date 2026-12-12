@@ -151,6 +151,17 @@ LR.newspaper = {
         "He is looking for a shed. The gulls have already filed their objections.",
       residents: ["tobias"],
       places: ["dock"]
+    },
+    {
+      id: "tide-014",
+      run: 14,
+      day: 1,
+      headline: "Shed Rises Above Tideline; Leans Seaward",
+      body:
+        "Tobias Fenn has built himself a shed from driftwood, a borrowed hammer and a great deal of muttering. " +
+        "It has a stove, a bunk and a round window. The gulls were asked to stay off the roof and have taken it as a challenge.",
+      residents: ["tobias"],
+      places: ["shed"]
     }
   ]
 };

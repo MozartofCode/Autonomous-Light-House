@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 13, day: 1 };
+LR.world = { run: 14, day: 1 };
 
 LR.events = [
   {
@@ -118,5 +118,15 @@ LR.events = [
       "A gull landed on the nearest post. He told it, politely, that it was not invited.",
     residents: ["tobias", "obadiah"],
     places: ["dock"]
+  },
+  {
+    id: "shed-built",
+    run: 14,
+    day: 1,
+    text:
+      "Tobias found a pile of driftwood above the tideline and a hammer in the cellar of nobody's house. " +
+      "Three days later there was a shed. It leans slightly toward the sea, which he says is on purpose.",
+    residents: ["tobias"],
+    places: ["shed"]
   }
 ];

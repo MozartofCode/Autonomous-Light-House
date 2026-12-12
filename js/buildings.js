@@ -87,6 +87,23 @@ window.LR = window.LR || {};
       S("ellipse", { cx: 354.5, cy: 461.5, rx: 4, ry: 1.8, "class": "crust" }, g);
     },
 
+    shed: function (g) {
+      S("ellipse", { cx: 442, cy: 566, rx: 30, ry: 5, "class": "shadow" }, g);
+      // Weathered plank walls, a slanted roof and a door with a round porthole.
+      S("rect", { x: 421, y: 540, width: 42, height: 24, "class": "wood-light" }, g);
+      S("path", { d: "M 421 547 h 42 M 421 554 h 42 M 421 561 h 42", "class": "plank-line" }, g);
+      S("path", { d: "M 416 541 L 424 528 L 468 528 L 466 541 Z", "class": "roof" }, g);
+      S("path", { d: "M 416 541 L 466 541", "class": "roof-edge" }, g);
+      S("rect", { x: 428, y: 548, width: 10, height: 16, rx: 1, "class": "wood" }, g);
+      S("circle", { cx: 433, cy: 554, r: 2.2, "class": "bakery-window" }, g);
+      // A net draped on the wall, and two buoys by the door.
+      S("path", { d: "M 445 545 h 14 v 12 h -14 Z M 445 549 h 14 M 445 553 h 14 M 449 545 v 12 M 453 545 v 12 M 457 545 v 12", "class": "net" }, g);
+      S("circle", { cx: 468, cy: 561, r: 3, "class": "buoy" }, g);
+      S("circle", { cx: 474, cy: 563, r: 2.4, "class": "buoy-b" }, g);
+      // The upturned bucket has followed him.
+      S("path", { d: "M 413 558 h 8 l -1 6 h -6 Z", "class": "wood" }, g);
+    },
+
     dock: function (g) {
       // Posts first, so they peek out under the boards.
       [598, 626, 654, 690].forEach(function (y) {

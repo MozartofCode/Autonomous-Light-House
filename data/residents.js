@@ -114,7 +114,8 @@ LR.residents = [
     name: "Tobias Fenn",
     role: "Fisherman, newly arrived",
     arrived: 13,
-    location: "dock",
+    home: "shed",
+    location: "shed",
     wants: "To catch the silver eel, once.",
     quirk: "Argues with gulls.",
     today:
@@ -133,9 +134,9 @@ LR.residents = [
     friends: ["obadiah"],
     routine: {
       dawn: ["dock", "Casting off the end of the dock before the gulls are awake. They wake anyway."],
-      day: ["dock", "On his bucket, rod out, arguing with a gull about a sandwich."],
+      day: ["shed", "Hammering the last plank of his new shed, then standing back to admire it."],
       dusk: ["dock", "Counting what he caught, which is one boot. He is counting it twice."],
-      night: ["dock", "Dozing against a mooring post, rod still in hand."]
+      night: ["shed", "Asleep in the shed, the chart with its one circle pinned above the bunk."]
     },
     look: { skin: "fair", coat: "moss", hair: "wool-hat", carry: "rod" }
   }

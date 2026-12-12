@@ -93,6 +93,7 @@ If code and this file disagree, fix the code. Update this file every run.
 | 11 | 1 | Islanders fell into daily rounds: Wren maps the lighthouse by day, Marisol brings bread to the dock at dusk. Obadiah was on the dock all of it. |
 | 12 | 1 | A quiet day of tidying. Nothing new arrived; the island was counted, and found to be exactly as many as it thought. |
 | 13 | 1 | The coral-pennant boat came a third time. Tobias Fenn, fisherman, stepped off with a rod and no shed. |
+| 14 | 1 | Tobias built the fisher's shed from driftwood just up the shore from the dock. It leans seaward, on purpose, he says. |
 
 ## Relationships
 
@@ -106,7 +107,8 @@ If code and this file disagree, fix the code. Update this file every run.
 - Who has been sweeping the dock?
 - Whose is the coral-pennant boat?
 - Where did the bakery bell come from?
-- Where will Tobias build a shed, and is the silver eel real?
+- Is the silver eel real? (Tobias's chart has one spot circled: "EEL?")
+- Where did the hammer in the cellar of nobody's house come from?
 - How did Obadiah know Wren's name?
 - What did Maud mean by "full again"?
 

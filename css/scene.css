@@ -146,3 +146,8 @@ body[data-phase="dawn"] .smoke { opacity: 1; }
 @media (prefers-reduced-motion: reduce) {
   .smoke-puff { animation: none; opacity: 0.5; transform: translate(3px, -10px); }
 }
+
+/* ---- The fisher's shed ---- */
+.net { fill: none; stroke: var(--ink-soft); stroke-width: 0.7; opacity: 0.8; }
+.buoy { fill: var(--coral); stroke: var(--ink-soft); stroke-width: 0.6; }
+.buoy-b { fill: var(--gold); stroke: var(--ink-soft); stroke-width: 0.6; }
