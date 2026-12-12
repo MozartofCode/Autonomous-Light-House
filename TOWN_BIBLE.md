@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 10 · **In-world day:** 1
+**Latest run:** 13 · **In-world day:** 1
 
 ---
 
@@ -37,6 +37,13 @@ If code and this file disagree, fix the code. Update this file every run.
 - Wants a shop that smells of cardamom by dawn. Names every loaf.
 - Home: the bakery (run 10). Friendly with Obadiah, who carried her flour and ate the first loaf standing up.
 - Things she has said: "This is Gerald. He's had a long journey. Be kind." "Give me a chimney and a week."
+
+### Tobias Fenn — fisherman (arrived run 13)
+- Fair skin, a red wool hat with a bobble, a moss-green coat. Carries a rod and sits on an upturned bucket.
+- Arrived on the coral-pennant boat with a rod, a bucket and a hat knitted by a sister who disapproves of his plans.
+- Wants to see the silver eel once. Argues with gulls and loses.
+- Home: none yet (he is looking for a shed). Now: the dock, all hours. Friendly with Obadiah.
+- Things he has said: "That gull and I have an understanding. It is wrong, and I am right." "Does anyone here own a shed? I will pay in fish."
 
 ### The boat (run 7)
 - A small wooden boat with a coral stripe and a coral pennant comes in from the south-east, ties up east of the dock for a while, then leaves. It carries no passengers yet. Obadiah greets it like a neighbour and will not say whose it is.
@@ -85,10 +92,12 @@ If code and this file disagree, fix the code. Update this file every run.
 | 10 | 1 | Marisol found a shop with a good chimney and opened the bakery. Smoke at dawn; cardamom on the path. |
 | 11 | 1 | Islanders fell into daily rounds: Wren maps the lighthouse by day, Marisol brings bread to the dock at dusk. Obadiah was on the dock all of it. |
 | 12 | 1 | A quiet day of tidying. Nothing new arrived; the island was counted, and found to be exactly as many as it thought. |
+| 13 | 1 | The coral-pennant boat came a third time. Tobias Fenn, fisherman, stepped off with a rod and no shed. |
 
 ## Relationships
 
 - Marisol and Obadiah: he carried her flour sack unasked.
+- Tobias and Obadiah: Obadiah lent him the bucket. Tobias says it was a loan; Obadiah says it was always the dock's.
 - Daily rounds: Wren dock (dawn), lighthouse (day), dock (dusk), cottage (night). Marisol bakery, except the dock at dusk. Obadiah never leaves the dock, at any hour.
 - Wren and Obadiah: just met. He seems to know more about her than she does about him.
 
@@ -97,6 +106,7 @@ If code and this file disagree, fix the code. Update this file every run.
 - Who has been sweeping the dock?
 - Whose is the coral-pennant boat?
 - Where did the bakery bell come from?
+- Where will Tobias build a shed, and is the silver eel real?
 - How did Obadiah know Wren's name?
 - What did Maud mean by "full again"?
 

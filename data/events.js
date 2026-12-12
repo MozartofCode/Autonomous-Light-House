@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 12, day: 1 };
+LR.world = { run: 13, day: 1 };
 
 LR.events = [
   {
@@ -108,5 +108,15 @@ LR.events = [
       "By the next dawn there was smoke, and the whole path smelled of cardamom. Obadiah ate the first loaf standing up.",
     residents: ["marisol", "obadiah"],
     places: ["bakery"]
+  },
+  {
+    id: "tobias-arrives",
+    run: 13,
+    day: 1,
+    text:
+      "The coral-pennant boat came in a third time. Tobias Fenn, fisherman, stepped off with a rod, a bucket and a hat his sister knitted. " +
+      "A gull landed on the nearest post. He told it, politely, that it was not invited.",
+    residents: ["tobias", "obadiah"],
+    places: ["dock"]
   }
 ];

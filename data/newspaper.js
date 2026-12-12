@@ -140,6 +140,17 @@ LR.newspaper = {
         "The totals agreed with each other, which she called suspicious. Obadiah says he has always counted Marisol as a friend.",
       residents: ["wren", "obadiah", "marisol"],
       places: ["dock", "bakery"]
+    },
+    {
+      id: "tide-013",
+      run: 13,
+      day: 1,
+      headline: "Fisherman Lands; Gull Disputes Terms",
+      body:
+        "Tobias Fenn, fisherman, came ashore this week with a rod, a bucket and an ambition: to see the silver eel once. " +
+        "He is looking for a shed. The gulls have already filed their objections.",
+      residents: ["tobias"],
+      places: ["dock"]
     }
   ]
 };

@@ -16,6 +16,10 @@
 .legs { fill: var(--ink-soft); }
 .hair-dark { fill: var(--ink); }
 .crust { fill: #C98B4A; }
+.hat-wool { fill: #C9604A; }
+.hat-band { fill: #E9D8B8; }
+.rod-line { fill: none; stroke: #8A6A47; stroke-width: 1.4; stroke-linecap: round; }
+.rod-string { fill: none; stroke: var(--ink-soft); stroke-width: 0.6; }
 .beard { fill: var(--fog); }
 .cap-brim { stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; }
 .handle { fill: none; stroke: var(--ink-soft); stroke-width: 1.1; stroke-linecap: round; }

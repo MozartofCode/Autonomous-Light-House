@@ -19,6 +19,11 @@ window.LR = window.LR || {};
       S("path", { d: "M -6 -27 Q -6.5 -34.5 0 -34.5 Q 6.5 -34.5 6 -27 Q 3 -31 0 -31 Q -3 -31 -6 -27 Z", "class": "hair-dark" }, g);
       S("circle", { cx: 0, cy: -37, r: 3.2, "class": "hair-dark" }, g);
     },
+    "wool-hat": function (g) {
+      S("path", { d: "M -6.3 -29 Q -6 -37.5 0 -37.5 Q 6 -37.5 6.3 -29 Z", "class": "hat-wool" }, g);
+      S("rect", { x: -6.6, y: -31, width: 13.2, height: 2.6, rx: 1.2, "class": "hat-band" }, g);
+      S("circle", { cx: 0, cy: -38.5, r: 1.8, "class": "hat-band" }, g);
+    },
     "cap-beard": function (g) {
       S("path", { d: "M -5 -26 Q 0 -17 5 -26 Q 3 -22.5 0 -22.5 Q -3 -22.5 -5 -26 Z", "class": "beard" }, g);
       S("path", { d: "M -6.2 -29.5 Q 0 -37 6.2 -29.5 Z", "class": "coat-sea" }, g);
@@ -31,6 +36,11 @@ window.LR = window.LR || {};
       S("rect", { x: 7, y: -11, width: 10, height: 8, rx: 1.5, "class": "wood" }, g);
       S("path", { d: "M 10 -11 v -2 h 4 v 2", "class": "handle" }, g);
       S("path", { d: "M 7 -7.5 h 10", "class": "strap" }, g);
+    },
+    rod: function (g) {
+      S("path", { d: "M 8 -9 L 20 -34", "class": "rod-line" }, g);
+      S("path", { d: "M 20 -34 L 20 -24", "class": "rod-string" }, g);
+      S("rect", { x: 7, y: -6, width: 7, height: 6, rx: 1, "class": "wood" }, g);
     },
     loaves: function (g) {
       S("ellipse", { cx: 10, cy: -10, rx: 6, ry: 3.2, "class": "crust" }, g);

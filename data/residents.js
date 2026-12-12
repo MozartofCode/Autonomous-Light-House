@@ -69,7 +69,7 @@ LR.residents = [
       "\"What year is it? A good one, so far.\"",
       "\"Mind the third board. It has opinions.\""
     ],
-    friends: ["wren", "marisol"],
+    friends: ["wren", "marisol", "tobias"],
     routine: {
       dawn: ["dock", "Already at the end of the dock, as if he never left it."],
       day: ["dock", "Sweeping a board that was already clean."],
@@ -108,5 +108,35 @@ LR.residents = [
       night: ["bakery", "Asleep above the shop, Gerald on the shelf below."]
     },
     look: { skin: "medium", coat: "gold", hair: "bun", carry: "loaves" }
+  },
+  {
+    id: "tobias",
+    name: "Tobias Fenn",
+    role: "Fisherman, newly arrived",
+    arrived: 13,
+    location: "dock",
+    wants: "To catch the silver eel, once.",
+    quirk: "Argues with gulls.",
+    today:
+      "Sitting on an upturned bucket at the end of the dock with a fishing rod across his knees, " +
+      "explaining to a gull why it may not have his sandwich.",
+    about: [
+      "Tobias Fenn has fished every coast he could reach and heard about the silver eel on all of them. " +
+      "Nobody he has met has seen it twice.",
+      "He arrived on the coral-pennant boat with a rod, a bucket and a hat knitted by a sister who disapproves of his plans."
+    ],
+    sayings: [
+      "\"That gull and I have an understanding. It is wrong, and I am right.\"",
+      "\"One eel. Silver. I only need to see it once. Twice would be showing off.\"",
+      "\"Does anyone here own a shed? I will pay in fish.\""
+    ],
+    friends: ["obadiah"],
+    routine: {
+      dawn: ["dock", "Casting off the end of the dock before the gulls are awake. They wake anyway."],
+      day: ["dock", "On his bucket, rod out, arguing with a gull about a sandwich."],
+      dusk: ["dock", "Counting what he caught, which is one boot. He is counting it twice."],
+      night: ["dock", "Dozing against a mooring post, rod still in hand."]
+    },
+    look: { skin: "fair", coat: "moss", hair: "wool-hat", carry: "rod" }
   }
 ];

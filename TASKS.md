@@ -19,7 +19,8 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] 🔧 Tidy code and extend `check.js`
 
 ## Chapter 2: Neighbors
-- [ ] Tobias arrives and builds the fisher's shed
+- [x] Tobias arrives
+- [ ] Tobias builds the fisher's shed
 - [ ] Weather: clear, fog and rain
 - [ ] A small fishing activity
 - [ ] 🔧 Fix bugs and speed up drawing
