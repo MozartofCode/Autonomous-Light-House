@@ -170,7 +170,7 @@ for (const d of docs) {
 
 // Every run leaves a changelog line and a newspaper item (this catches forgotten bookkeeping).
 if (exists("CHANGELOG.md")) {
-  const log = read("CHANGELOG.md");
+  const log = read("CHANGELOG.md") + (exists("archive/CHANGELOG_OLD.md") ? read("archive/CHANGELOG_OLD.md") : "");
   const itemRuns = new Set(items.map((i) => i.run));
   for (let r = 1; r <= LR.world.run; r++) {
     if (!new RegExp(`\\*\\*Run ${r}\\*\\*`).test(log)) err(`CHANGELOG.md has no line for Run ${r}`);
@@ -180,7 +180,7 @@ if (exists("CHANGELOG.md")) {
 
 // Run numbers agree everywhere, and the town bible is up to date.
 if (exists("CHANGELOG.md") && LR.world) {
-  const log = read("CHANGELOG.md");
+  const log = read("CHANGELOG.md") + (exists("archive/CHANGELOG_OLD.md") ? read("archive/CHANGELOG_OLD.md") : "");
   const runs = [...log.matchAll(/\*\*Run (\d+)\*\*/g)].map((m) => Number(m[1]));
   const last = Math.max(0, ...runs);
   if (last !== LR.world.run) err(`LR.world.run is ${LR.world.run} but the last changelog run is ${last}`);

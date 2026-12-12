@@ -94,13 +94,14 @@ CHANGELOG.md
 
 ## 8. How each run works
 
-1. Read `PROJECT.md`, `TASKS.md`, `TOWN_BIBLE.md` and `WISHES.md` (create the last two if missing).
+1. Read `PROJECT.md` section 8-9 only, `TASKS.md`, `TOWN_BIBLE.md` and `WISHES.md`. Do not read `archive/` or whole source files unless the task needs them; use grep and read only the lines you need.
 2. Run `node check.js`. If anything is broken, fixing it **is** this run's work.
 3. Pick the work: an unfinished wish first, otherwise the next unchecked task.
 4. Make **one visible change**. Finish it completely. Small and polished beats big and half done.
 5. Test it: run `check.js`, and open the page in a headless browser if one is available. Never claim a test you did not run.
 6. Record it: tick the task, update `TOWN_BIBLE.md`, add a line to `CHANGELOG.md` with the run number, and write a two or three sentence item in the in-world newspaper, *The Lanternrest Tide*.
-7. Commit with a message such as `Run 12: Marisol opens the bakery`, then push.
+7. Keep it lean: `CHANGELOG.md` and the `TOWN_BIBLE.md` timeline hold only the latest 5 entries (move older ones to `archive/CHANGELOG_OLD.md` and `archive/TIMELINE_OLD.md`). In `TASKS.md`, fully finished chapters collapse to one line. Write short entries.
+8. Commit with a message such as `Run 12: Marisol opens the bakery`, then push.
 
 ## 9. Rules that never bend
 

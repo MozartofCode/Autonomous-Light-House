@@ -1,17 +1,7 @@
 # Changelog
 
-One line per run, newest last.
+One line per run, newest last. Only the latest 5 lines live here; older ones are in `archive/CHANGELOG_OLD.md`.
 
-- **Run 1** — Foundations: folder structure, `check.js`, `TOWN_BIBLE.md`, `WISHES.md`, `CHANGELOG.md`, and the Day 1 data (Wren, Obadiah, lighthouse, cottage, dock).
-- **Run 2** — The island is drawn in SVG: sea with drifting waves, foam lapping the shore, swaying grass, bushes, rocks, the dark lighthouse, the keeper's cottage, the dock, a footpath and faint clouds. Motion stops under reduced-motion.
-- **Run 3** — Wren and Obadiah stand on the dock, drawn in code. Residents and places can be clicked, tapped or reached with Tab and Enter; each opens a panel (bottom sheet on phones, side card on wide screens) with who they are, a random saying, and links between people and places. Escape closes it.
-- **Run 4** — Day, dusk and night: the island tints coral at dusk and deep blue with twinkling stars at night, following the visitor's clock (try `?time=night`). The lighthouse stays dark.
-- **Run 5** — *The Lanternrest Tide* can be read on the site: a "The Tide" button in the corner opens every issue, newest first, with links to the people and places in each story. (Catch-up run: the schedule could not push to GitHub earlier in the day, so runs 5-8 were made together.)
-- **Run 6** — Wren's letter: a folded letter lies on the cottage step. Click it to read it. `check.js` now checks documents too.
-- **Run 7** — A boat sails in from the south-east, ties up beside the dock for a while, and sails away again (about every 90 seconds). Under reduced motion it stays tied up.
-- **Run 8** 🔧 — Maintenance: checked phone layout, keyboard access and reduced motion. Fixed the tagline running under the Tide button on phones. `check.js` now fails if a run is missing its changelog line or newspaper item.
-- **Run 9** — Marisol Quint the baker arrives on the coral-pennant boat with flour, cardamom and a loaf named Gerald. She waits on the dock, clickable like the others.
-- **Run 10** — The bakery opens: a narrow stone shop with a tall chimney, striped awning and warm window sits halfway down the footpath. Marisol moves in. At dawn (try `?time=dawn`) smoke curls from the chimney; under reduced motion it holds still.
 - **Run 11** — Residents now move by time of day: Wren wanders from dock to lighthouse to cottage, Marisol carries bread to the dock at dusk, Obadiah stays put. Panels show where each person is and what they are doing (try `?time=dusk`). `check.js` validates every routine.
 - **Run 12** 🔧 — Maintenance: tidied `check.js` (removed a duplicate crowding check) and extended it to verify run numbers agree across `LR.world`, the changelog, the newspaper and `TOWN_BIBLE.md`, plus friendship symmetry. It caught that `LR.world.run` was stuck at 10; fixed. Obadiah now counts Marisol as a friend (he carried her flour).
 - **Run 13** — Tobias Fenn the fisherman arrives on the coral-pennant boat, with a red bobble hat, a rod and an upturned bucket on the dock. The dock gains a fourth standing spot. His shed comes next run.

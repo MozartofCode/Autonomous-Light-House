@@ -1,0 +1,16 @@
+# Older timeline rows
+
+Moved from TOWN_BIBLE.md. Still canon.
+
+| Run | Day | What happened |
+|---|---|---|
+| 1 | 1 | A boat came for the first time in nine years. Wren stepped off it. Obadiah was waiting. |
+| 2 | 1 | Wren walked the path from the dock to the lighthouse and counted eleven bushes for her map. |
+| 3 | 1 | Back on the dock, Obadiah warned Wren about the third board and would not say what year he started rowing. |
+| 4 | 1 | Wren watched the first dusk from the dock, writing until she could not see the page. |
+| 5 | 1 | The first copy of *The Lanternrest Tide* was pinned up where anyone could read it. |
+| 6 | 1 | Wren wrote to her friend Ottoline about the island and left the letter on the cottage step. |
+| 7 | 1 | A small boat tied up beside the dock, waited a while, and left again. Nobody got off. |
+| 8 | 1 | A quiet day. The paper got a tidier masthead. Nothing else is known to have happened. |
+| 9 | 1 | The coral-pennant boat returned and Marisol Quint, baker, stepped off it. |
+| 10 | 1 | Marisol found a shop with a good chimney and opened the bakery. Smoke at dawn; cardamom on the path. |
