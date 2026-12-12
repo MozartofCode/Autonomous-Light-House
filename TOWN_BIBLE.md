@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 13 · **In-world day:** 1
+**Latest run:** 15 · **In-world day:** 1
 
 ---
 
@@ -15,6 +15,7 @@ If code and this file disagree, fix the code. Update this file every run.
 - Eleven bushes, a scatter of grey rocks, and tufts of grass that lean in the wind. Faint clouds drift over now and then.
 - **The Lanternrest Tide** is the island's newspaper. Anyone can read it (button in the corner). Nobody admits to writing it. One item per run, never removed.
 - Light follows the visitor's clock: dawn (5-7), day, dusk (18-21, coral sky), night (21-5, dark blue with stars). The lighthouse stays dark at all hours.
+- Weather is clear, fog or rain, changing every few hours (try `?weather=fog`). Fog drifts in soft bands; rain falls thin and slanted; bakery smoke thins in rain. The lighthouse stays dark in all of it.
 - The lighthouse has been dark for nine years. The town emptied slowly after that, because boats stopped coming.
 
 ## Residents
@@ -94,6 +95,7 @@ If code and this file disagree, fix the code. Update this file every run.
 | 12 | 1 | A quiet day of tidying. Nothing new arrived; the island was counted, and found to be exactly as many as it thought. |
 | 13 | 1 | The coral-pennant boat came a third time. Tobias Fenn, fisherman, stepped off with a rod and no shed. |
 | 14 | 1 | Tobias built the fisher's shed from driftwood just up the shore from the dock. It leans seaward, on purpose, he says. |
+| 15 | 1 | Weather came to Lanternrest: clear spells, fog and rain, turning every few hours. |
 
 ## Relationships
 

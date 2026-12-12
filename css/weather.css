@@ -1,0 +1,10 @@
+/* Weather layers (js/weather.js). */
+.fog-band { fill: #E8EEEC; opacity: 0.38; animation: fogdrift 34s ease-in-out infinite alternate; }
+.raindrop { stroke: #CFE0E8; stroke-width: 1.2; stroke-linecap: round; opacity: 0.55; animation: rainfall 0.9s linear infinite; }
+@keyframes fogdrift { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
+@keyframes rainfall { from { transform: translate(6px, -24px); opacity: 0; } 20% { opacity: 0.6; } to { transform: translate(-6px, 24px); opacity: 0; } }
+body[data-weather="rain"] .smoke { opacity: 0.4; }
+@media (prefers-reduced-motion: reduce) {
+  .fog-band, .raindrop { animation: none; }
+  .raindrop { opacity: 0.4; }
+}

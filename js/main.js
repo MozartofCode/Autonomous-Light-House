@@ -12,6 +12,7 @@ window.LR = window.LR || {};
     if (LR.people) LR.people.draw(LR.layers.people);
     if (LR.finds) LR.finds.draw(LR.layers.people.parentNode);
     if (LR.daylight) LR.daylight.draw(svg);
+    if (LR.weather) LR.weather.draw(svg);
     if (LR.panel) LR.panel.init(svg);
     if (LR.paper) LR.paper.init();
     var day = document.getElementById("day");

@@ -162,6 +162,17 @@ LR.newspaper = {
         "It has a stove, a bunk and a round window. The gulls were asked to stay off the roof and have taken it as a challenge.",
       residents: ["tobias"],
       places: ["shed"]
+    },
+    {
+      id: "tide-015",
+      run: 15,
+      day: 1,
+      headline: "Weather Arrives; Asks for Tea",
+      body:
+        "Fog, rain and the occasional clear afternoon have all been seen on the island this week, though never at once. " +
+        "Obadiah says the fog was here before the boat and is merely being shy. Tobias notes that the fish do not mind either way.",
+      residents: ["obadiah", "tobias"],
+      places: ["dock"]
     }
   ]
 };

@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 14, day: 1 };
+LR.world = { run: 15, day: 1 };
 
 LR.events = [
   {
@@ -128,5 +128,15 @@ LR.events = [
       "Three days later there was a shed. It leans slightly toward the sea, which he says is on purpose.",
     residents: ["tobias"],
     places: ["shed"]
+  },
+  {
+    id: "weather-turns",
+    run: 15,
+    day: 1,
+    text:
+      "For the first time the island had weather that was not just 'nice'. Fog came in off the water and sat on the dock until Obadiah " +
+      "said it could stay if it kept its voice down; the next afternoon it rained, and the bakery smoke rose anyway.",
+    residents: ["obadiah", "marisol"],
+    places: ["dock", "bakery"]
   }
 ];
