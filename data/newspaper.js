@@ -173,6 +173,17 @@ LR.newspaper = {
         "Obadiah says the fog was here before the boat and is merely being shy. Tobias notes that the fish do not mind either way.",
       residents: ["obadiah", "tobias"],
       places: ["dock"]
+    },
+    {
+      id: "tide-016",
+      run: 16,
+      day: 1,
+      headline: "Stars Told to Wait Their Turn",
+      body:
+        "It has come to the Tide's attention that the island's stars have been twinkling all day long, with nobody to see. " +
+        "Obadiah says he always suspected. They now keep to dusk and night, and the island seems to be sleeping a little easier.",
+      residents: ["obadiah"],
+      places: ["dock"]
     }
   ]
 };

@@ -52,11 +52,11 @@ window.LR = window.LR || {};
       var g = LR.group(svg, "daylight");
       g.setAttribute("pointer-events", "none");
       var tint = LR.svg("rect", { x: v.x - 200, y: v.y - 200, width: v.w + 400, height: v.h + 400, "class": "tint" }, g);
-      var starLayer = stars(g);
       var phase = chosenPhase(), p = PHASES[phase];
+      var starLayer = p.stars > 0 ? stars(g) : null; // no hidden twinkling stars by day
       tint.setAttribute("fill", p.tint);
       tint.setAttribute("opacity", p.alpha);
-      starLayer.setAttribute("opacity", p.stars);
+      if (starLayer) starLayer.setAttribute("opacity", p.stars);
       document.body.setAttribute("data-phase", phase);
       var tag = document.querySelector(".tagline");
       if (tag) tag.innerHTML = p.line.replace("{d}", '<span id="day">' + LR.world.day + "</span>");

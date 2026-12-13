@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 15, day: 1 };
+LR.world = { run: 16, day: 1 };
 
 LR.events = [
   {
@@ -138,5 +138,14 @@ LR.events = [
       "said it could stay if it kept its voice down; the next afternoon it rained, and the bakery smoke rose anyway.",
     residents: ["obadiah", "marisol"],
     places: ["dock", "bakery"]
+  },
+  {
+    id: "daytime-stars-retired",
+    run: 16,
+    day: 1,
+    text:
+      "Somebody noticed that the stars had been twinkling all day, unseen, and asked them to wait for dusk. They agreed, and the sky was quieter for it.",
+    residents: ["obadiah"],
+    places: ["dock"]
   }
 ];

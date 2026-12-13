@@ -14,3 +14,4 @@ Moved from TOWN_BIBLE.md. Still canon.
 | 8 | 1 | A quiet day. The paper got a tidier masthead. Nothing else is known to have happened. |
 | 9 | 1 | The coral-pennant boat returned and Marisol Quint, baker, stepped off it. |
 | 10 | 1 | Marisol found a shop with a good chimney and opened the bakery. Smoke at dawn; cardamom on the path. |
+| 11 | 1 | Islanders fell into daily rounds: Wren maps the lighthouse by day, Marisol brings bread to the dock at dusk. Obadiah was on the dock all of it. |
