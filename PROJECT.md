@@ -118,15 +118,14 @@ CHANGELOG.md
 *For the first session, when the human asks to set up the schedule.*
 
 1. Build the first three tasks in `TASKS.md` and let the human look.
-2. Push `main`, then create the branch `claude/work` from it.
+2. Push `main`. All runs work directly on `main`.
 3. Create a Claude Code cloud scheduled task for this repo, every 5 hours (cron `7 */5 * * *`, UTC, about five runs a day). Remove all connectors it does not need.
 4. Use this prompt:
 
 ```
-Continue building Lanternrest. Switch to the branch claude/work and
-merge in main so you have the latest wishes. Read PROJECT.md and
-follow section 8 exactly for one run. Commit and push to claude/work.
-Never push to main.
+Continue building Lanternrest. Work on the main branch and pull the
+latest so you have the newest wishes. Read PROJECT.md and follow
+section 8 exactly for one run. Commit and push to main.
 ```
 
-5. Offer to help turn on GitHub Pages for the `claude/work` branch so the island can be watched live.
+5. Offer to help turn on GitHub Pages for the `main` branch so the island can be watched live.

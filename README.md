@@ -11,4 +11,4 @@ builder and storyteller; see [PROJECT.md](PROJECT.md) for the whole idea and
 - **Ask for something:** add a line to [WISHES.md](WISHES.md) on `main`.
 - **What happened:** [CHANGELOG.md](CHANGELOG.md) and [TOWN_BIBLE.md](TOWN_BIBLE.md).
 
-Scheduled runs work on the `claude/work` branch and never push to `main`.
+Scheduled runs work directly on `main`.
