@@ -9,7 +9,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] Tobias arrives
 - [x] Tobias builds the fisher's shed
 - [x] Weather: clear, fog and rain
-- [ ] A small fishing activity
+- [x] A small fishing activity
 - [x] 🔧 Fix bugs and speed up drawing (run 16: no hidden daytime stars)
 - [ ] Admiral the goose arrives and steals something
 - [ ] A lost-and-found where visitors can discover what Admiral took

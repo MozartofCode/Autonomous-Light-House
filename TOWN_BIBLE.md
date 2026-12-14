@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 16 · **In-world day:** 1
+**Latest run:** 17 · **In-world day:** 1
 
 ---
 
@@ -43,7 +43,7 @@ If code and this file disagree, fix the code. Update this file every run.
 - Fair skin, a red wool hat with a bobble, a moss-green coat. Carries a rod and sits on an upturned bucket.
 - Arrived on the coral-pennant boat with a rod, a bucket and a hat knitted by a sister who disapproves of his plans.
 - Wants to see the silver eel once. Argues with gulls and loses.
-- Home: none yet (he is looking for a shed). Now: the dock, all hours. Friendly with Obadiah.
+- Home: the fisher's shed. Fishes from the dock at dawn and dusk, with a red-and-white bobber (tap it to see the catch: boots, buttons, a tin cup, once something silver). Has never caught the eel. Friendly with Obadiah.
 - Things he has said: "That gull and I have an understanding. It is wrong, and I am right." "Does anyone here own a shed? I will pay in fish."
 
 ### The boat (run 7)
@@ -83,11 +83,11 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 12 | 1 | A quiet day of tidying. Nothing new arrived; the island was counted, and found to be exactly as many as it thought. |
 | 13 | 1 | The coral-pennant boat came a third time. Tobias Fenn, fisherman, stepped off with a rod and no shed. |
 | 14 | 1 | Tobias built the fisher's shed from driftwood just up the shore from the dock. It leans seaward, on purpose, he says. |
 | 15 | 1 | Weather came to Lanternrest: clear spells, fog and rain, turning every few hours. |
 | 16 | 1 | A quiet tidy-up: the stars were asked to stop twinkling by day and keep to dusk and night. |
+| 17 | 1 | Tobias dropped a line off the dock. A red-and-white bobber now floats beside it at dawn and dusk, and the sea has begun to hand things back. |
 
 ## Relationships
 

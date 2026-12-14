@@ -94,7 +94,7 @@ window.LR = window.LR || {};
         var i = used[p.id] = (used[p.id] || 0) + 1;
         return { r: r, at: p.spots[i - 1] };
       }).sort(function (a, b) { return a.at[1] - b.at[1]; });
-      placed.forEach(function (o) { figure(layer, o.r, o.at[0], o.at[1]); });
+      placed.forEach(function (o) { o.r.at = o.at; figure(layer, o.r, o.at[0], o.at[1]); });
     }
   };
 })();

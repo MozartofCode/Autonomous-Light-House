@@ -184,6 +184,17 @@ LR.newspaper = {
         "Obadiah says he always suspected. They now keep to dusk and night, and the island seems to be sleeping a little easier.",
       residents: ["obadiah"],
       places: ["dock"]
+    },
+    {
+      id: "tide-017",
+      run: 17,
+      day: 1,
+      headline: "Bobber Spotted Off the Dock",
+      body:
+        "Tobias Fenn has cast a line from the end of the dock, and a small red-and-white bobber now floats there at dawn and dusk. " +
+        "So far the sea has returned one boot, one button and a tin cup. Tobias calls this a promising start.",
+      residents: ["tobias"],
+      places: ["dock"]
     }
   ]
 };

@@ -151,3 +151,17 @@ body[data-phase="dawn"] .smoke { opacity: 1; }
 .net { fill: none; stroke: var(--ink-soft); stroke-width: 0.7; opacity: 0.8; }
 .buoy { fill: var(--coral); stroke: var(--ink-soft); stroke-width: 0.6; }
 .buoy-b { fill: var(--gold); stroke: var(--ink-soft); stroke-width: 0.6; }
+
+/* Tobias's fishing line and bobber */
+.fish-line { fill: none; stroke: var(--ink); stroke-width: 0.7; opacity: 0.55; }
+.bobber-white { fill: var(--fog); }
+.bobber-red { fill: var(--coral); }
+.fish-ripple { fill: none; }
+.bobber { animation: bobber-bob 3.4s ease-in-out infinite; }
+@keyframes bobber-bob {
+  0%, 70%, 100% { transform: translateY(0); }
+  35% { transform: translateY(1.2px); }
+  82% { transform: translateY(2.6px); }
+  90% { transform: translateY(-0.6px); }
+}
+@media (prefers-reduced-motion: reduce) { .bobber { animation: none; } }
