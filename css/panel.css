@@ -20,6 +20,12 @@
 .hat-band { fill: #E9D8B8; }
 .rod-line { fill: none; stroke: #8A6A47; stroke-width: 1.4; stroke-linecap: round; }
 .rod-string { fill: none; stroke: var(--ink-soft); stroke-width: 0.6; }
+.goose-white { fill: #F4F1E8; }
+.goose-neck { fill: none; stroke: #F4F1E8; stroke-width: 4; stroke-linecap: round; }
+.goose-wing { fill: #D9D4C4; }
+.goose-beak { fill: #E8963C; }
+.goose-feet { stroke: #E8963C; stroke-width: 1.6; stroke-linecap: round; }
+.goose-pencil { stroke: #E9C34F; stroke-width: 1.6; stroke-linecap: round; }
 .beard { fill: var(--fog); }
 .cap-brim { stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; }
 .handle { fill: none; stroke: var(--ink-soft); stroke-width: 1.1; stroke-linecap: round; }

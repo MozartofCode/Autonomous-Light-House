@@ -72,6 +72,7 @@ window.LR = window.LR || {};
 
     var body = LR.group(g, "body");
     body.style.animationDelay = (-(r.id.length % 5) * 0.7) + "s";
+    if (look.kind === "goose") { LR.goose(body, look); return g; }
     S("rect", { x: -4.5, y: -9, width: 3.5, height: 9, rx: 1.5, "class": "legs" }, body);
     S("rect", { x: 1, y: -9, width: 3.5, height: 9, rx: 1.5, "class": "legs" }, body);
     S("path", { d: "M -7.5 -7 L 7.5 -7 L 5.5 -21 Q 0 -24.5 -5.5 -21 Z", "class": COAT[look.coat] || "roof" }, body);

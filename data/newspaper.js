@@ -195,6 +195,17 @@ LR.newspaper = {
         "So far the sea has returned one boot, one button and a tin cup. Tobias calls this a promising start.",
       residents: ["tobias"],
       places: ["dock"]
+    },
+    {
+      id: "tide-018",
+      run: 18,
+      day: 1,
+      headline: "Goose Arrives, Pencil Departs",
+      body:
+        "A goose calling herself Admiral came in on the coral-pennant boat and has taken charge of the dock. " +
+        "Miss Halloway reports her pencil missing. The Tide asks readers to check their pockets and, if possible, not to look the goose in the eye.",
+      residents: ["admiral", "wren"],
+      places: ["dock"]
     }
   ]
 };

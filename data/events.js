@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 17, day: 1 };
+LR.world = { run: 18, day: 1 };
 
 LR.events = [
   {
@@ -146,6 +146,16 @@ LR.events = [
     text:
       "Somebody noticed that the stars had been twinkling all day, unseen, and asked them to wait for dusk. They agreed, and the sky was quieter for it.",
     residents: ["obadiah"],
+    places: ["dock"]
+  },
+  {
+    id: "admiral-arrives",
+    run: 18,
+    day: 1,
+    text:
+      "Nobody saw a goose board the coral-pennant boat, but one stepped off it as if she had paid. She looked at the dock, at the gulls, " +
+      "and at Wren's pencil. By the time the boat had left, the pencil had too.",
+    residents: ["admiral", "wren", "obadiah"],
     places: ["dock"]
   }
 ];

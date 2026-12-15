@@ -75,10 +75,10 @@ LR.places = [
     name: "The Dock",
     opened: 1,
     label: [418, 690],
-    spots: [[365, 616], [370, 668], [362, 642], [385, 655]],
+    spots: [[365, 616], [370, 668], [362, 642], [385, 655], [345, 660]],
     description:
       "Old boards on old posts, silver with salt. Half the mooring rings are rusted shut. " +
-      "Today, for the first time in nine years, a boat tied up here, and then it came back with a baker, and then with a fisherman.",
+      "Today, for the first time in nine years, a boat tied up here, and then it came back with a baker, and then with a fisherman, and then with a goose.",
     notes: [
       "Someone has kept the boards swept."
     ]

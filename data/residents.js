@@ -139,5 +139,36 @@ LR.residents = [
       night: ["shed", "Asleep in the shed, the chart with its one circle pinned above the bunk."]
     },
     look: { skin: "fair", coat: "moss", hair: "wool-hat", carry: "rod" }
+  },
+  {
+    id: "admiral",
+    name: "Admiral",
+    role: "Goose, in charge",
+    arrived: 18,
+    home: "dock",
+    location: "dock",
+    wants: "Everything.",
+    quirk: "Steals one small item at a time.",
+    today:
+      "Marching up and down the dock with Wren's pencil held crosswise in her beak, " +
+      "daring anyone to mention it.",
+    about: [
+      "Admiral is a white goose with an orange beak and the bearing of a retired naval officer. " +
+      "Nobody knows where she came from. She did not ask permission.",
+      "She takes one small thing at a time and keeps it somewhere only she knows. The first was Wren's pencil."
+    ],
+    sayings: [
+      "\"HONK.\" (Obadiah says this means: the dock is hers now.)",
+      "\"Honk, honk.\" (Tobias says this means: the gull started it.)",
+      "\"...\" (She is looking at your pocket.)"
+    ],
+    friends: [],
+    routine: {
+      dawn: ["dock", "Inspecting the dock for anything unattended."],
+      day: ["dock", "Marching up and down the dock with Wren's pencil held crosswise in her beak."],
+      dusk: ["dock", "Standing very close to Tobias's bucket, apparently by coincidence."],
+      night: ["dock", "Asleep on the end post, one eye open, the pencil nowhere to be seen."]
+    },
+    look: { kind: "goose", loot: "pencil" }
   }
 ];

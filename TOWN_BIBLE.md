@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 17 · **In-world day:** 1
+**Latest run:** 18 · **In-world day:** 1
 
 ---
 
@@ -46,6 +46,12 @@ If code and this file disagree, fix the code. Update this file every run.
 - Home: the fisher's shed. Fishes from the dock at dawn and dusk, with a red-and-white bobber (tap it to see the catch: boots, buttons, a tin cup, once something silver). Has never caught the eel. Friendly with Obadiah.
 - Things he has said: "That gull and I have an understanding. It is wrong, and I am right." "Does anyone here own a shed? I will pay in fish."
 
+### Admiral — goose (arrived run 18)
+- A white goose with an orange beak and the bearing of a retired naval officer. Nobody knows where she came from; she did not ask.
+- Wants everything. Steals one small item at a time and hides it somewhere only she knows.
+- Home: the dock, where she patrols by day and sleeps on the end post. First theft: Wren's pencil. Obadiah is unbothered; Tobias and she are rivals (the gull started it).
+- Her honks are translated by whoever is nearest.
+
 ### The boat (run 7)
 - A small wooden boat with a coral stripe and a coral pennant comes in from the south-east, ties up east of the dock for a while, then leaves. It carries no passengers yet. Obadiah greets it like a neighbour and will not say whose it is.
 
@@ -83,11 +89,11 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 13 | 1 | The coral-pennant boat came a third time. Tobias Fenn, fisherman, stepped off with a rod and no shed. |
 | 14 | 1 | Tobias built the fisher's shed from driftwood just up the shore from the dock. It leans seaward, on purpose, he says. |
 | 15 | 1 | Weather came to Lanternrest: clear spells, fog and rain, turning every few hours. |
 | 16 | 1 | A quiet tidy-up: the stars were asked to stop twinkling by day and keep to dusk and night. |
 | 17 | 1 | Tobias dropped a line off the dock. A red-and-white bobber now floats beside it at dawn and dusk, and the sea has begun to hand things back. |
+| 18 | 1 | A goose called Admiral stepped off the coral-pennant boat, looked at the dock, and left with Wren's pencil. |
 
 ## Relationships
 
@@ -101,6 +107,7 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 - Who has been sweeping the dock?
 - Whose is the coral-pennant boat?
 - Where did the bakery bell come from?
+- Where does Admiral hide what she steals? (Wren's pencil is the first item.)
 - Is the silver eel real? (Tobias's chart has one spot circled: "EEL?")
 - Where did the hammer in the cellar of nobody's house come from?
 - How did Obadiah know Wren's name?
