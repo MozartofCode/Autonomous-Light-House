@@ -165,3 +165,7 @@ body[data-phase="dawn"] .smoke { opacity: 1; }
   90% { transform: translateY(-0.6px); }
 }
 @media (prefers-reduced-motion: reduce) { .bobber { animation: none; } }
+
+/* ---- The lost-and-found crate on the dock ---- */
+.lf-crate { fill: var(--wood-light); stroke: var(--ink-soft); stroke-width: 0.8; }
+.lf-slat { fill: none; stroke: var(--ink-soft); stroke-width: 0.6; opacity: 0.6; }

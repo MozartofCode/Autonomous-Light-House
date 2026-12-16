@@ -168,6 +168,13 @@ for (const d of docs) {
   if (!Array.isArray(d.text) || !d.text.length) err(`${where} needs text`);
 }
 
+const lf = (LR.lostfound && Array.isArray(LR.lostfound.items)) ? LR.lostfound.items : [];
+dupes(lf.map((x) => x.id), "lost-and-found id");
+for (const it of lf) {
+  needResident(it.owner, `lost-and-found item ${it.id}`);
+  if (!["taken", "returned"].includes(it.status)) err(`lost-and-found item ${it.id} needs status taken or returned`);
+}
+
 // Every run leaves a changelog line and a newspaper item (this catches forgotten bookkeeping).
 if (exists("CHANGELOG.md")) {
   const log = read("CHANGELOG.md") + (exists("archive/CHANGELOG_OLD.md") ? read("archive/CHANGELOG_OLD.md") : "");

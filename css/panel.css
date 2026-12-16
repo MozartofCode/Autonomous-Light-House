@@ -144,3 +144,11 @@
 .byline { margin: 0 0 10px; font-style: italic; color: var(--ink-soft); }
 .letter { padding: 4px 16px; background: #F3EBD3; border: 1px solid var(--fog-dim); border-radius: 3px; }
 .letter p { margin: 10px 0; }
+
+/* ---- Lost & found ---- */
+.lf-list { list-style: none; margin: 12px 0; padding: 0; }
+.lf-item { padding: 10px 0; border-bottom: 1px solid var(--fog-dim); }
+.lf-item h3 { margin: 0 0 2px; font-size: 1.05rem; }
+.lf-item .about { margin: 4px 0 0; }
+.lf-returned .paper-dateline { color: var(--moss-deep); }
+.lf-taken .paper-dateline { color: var(--coral); }

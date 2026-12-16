@@ -206,6 +206,17 @@ LR.newspaper = {
         "Miss Halloway reports her pencil missing. The Tide asks readers to check their pockets and, if possible, not to look the goose in the eye.",
       residents: ["admiral", "wren"],
       places: ["dock"]
+    },
+    {
+      id: "tide-019",
+      run: 19,
+      day: 1,
+      headline: "Crate on Dock Records Goose Crimes",
+      body:
+        "A wooden crate has appeared at the end of the dock with a card on it: LOST, FOUND, OR TAKEN. Inside is a ledger of what Admiral has " +
+        "carried off, and one paper tag that has come home. Obadiah says he knows nothing about the crate. He is holding the pen.",
+      residents: ["obadiah", "admiral", "marisol"],
+      places: ["dock"]
     }
   ]
 };

@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 18, day: 1 };
+LR.world = { run: 19, day: 1 };
 
 LR.events = [
   {
@@ -156,6 +156,16 @@ LR.events = [
       "Nobody saw a goose board the coral-pennant boat, but one stepped off it as if she had paid. She looked at the dock, at the gulls, " +
       "and at Wren's pencil. By the time the boat had left, the pencil had too.",
     residents: ["admiral", "wren", "obadiah"],
+    places: ["dock"]
+  },
+  {
+    id: "lost-and-found",
+    run: 19,
+    day: 1,
+    text:
+      "A crate turned up on the dock with a ledger in it. It lists what Admiral has taken: a pencil, a spare bobber, and one paper tag that was returned. " +
+      "Nobody will say who started the ledger. Obadiah is the only one with ink on his thumb.",
+    residents: ["obadiah", "admiral", "marisol", "tobias"],
     places: ["dock"]
   }
 ];

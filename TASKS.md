@@ -12,7 +12,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] A small fishing activity
 - [x] 🔧 Fix bugs and speed up drawing (run 16: no hidden daytime stars)
 - [x] Admiral the goose arrives and steals something
-- [ ] A lost-and-found where visitors can discover what Admiral took
+- [x] A lost-and-found where visitors can discover what Admiral took
 - [ ] **Clue 1:** the crossed-out calendar
 - [ ] 🔧 Review all writing for consistency
 

@@ -17,3 +17,4 @@ Moved from TOWN_BIBLE.md. Still canon.
 | 11 | 1 | Islanders fell into daily rounds: Wren maps the lighthouse by day, Marisol brings bread to the dock at dusk. Obadiah was on the dock all of it. |
 | 12 | 1 | A quiet day of tidying. Nothing new arrived; the island was counted, and found to be exactly as many as it thought. |
 | 13 | 1 | The coral-pennant boat came a third time. Tobias Fenn, fisherman, stepped off with a rod and no shed. |
+| 14 | 1 | Tobias built the fisher's shed from driftwood just up the shore from the dock. It leans seaward, on purpose, he says. |
