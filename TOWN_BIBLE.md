@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 19 · **In-world day:** 1
+**Latest run:** 20 · **In-world day:** 1
 
 ---
 
@@ -54,7 +54,7 @@ If code and this file disagree, fix the code. Update this file every run.
 - **Lost-and-found crate** (run 19): on the dock, card says LOST, FOUND, OR TAKEN. ASK THE GOOSE LAST. Obadiah keeps the ledger and denies it. Taken: Wren's pencil, Tobias's spare bobber. Returned: Marisol's GERALD tag.
 
 ### The boat (run 7)
-- A small wooden boat with a coral stripe and a coral pennant comes in from the south-east, ties up east of the dock for a while, then leaves. It carries no passengers yet. Obadiah greets it like a neighbour and will not say whose it is.
+- A small wooden boat with a coral stripe and a coral pennant comes in from the south-east, ties up east of the dock for a while, then leaves. It has brought Marisol (run 9), Tobias (run 13) and Admiral (run 18), and otherwise carries no passengers. Obadiah greets it like a neighbour and will not say whose it is.
 
 ### Obadiah Penn — ferryman (here before the story starts)
 - Very old. Has rowed the ferry longer than anyone can say. Coat with many patches, a cap, a white beard.
@@ -80,6 +80,10 @@ If code and this file disagree, fix the code. Update this file every run.
 - Marisol lights the oven before dawn; smoke shows at dawn and the path smells of cardamom. Each loaf has a paper tag with its name. Gerald is not for sale.
 - The bell over the door was Obadiah's idea; he will not say where it came from.
 
+### The Fisher's Shed (run 14)
+- Low shed of silver driftwood planks just up the shore from the dock, built by Tobias in three days. Leans seaward, on purpose, he says. Round porthole in the door at his eye height.
+- Inside: a bunk, a stove, and a chart with one spot circled: "EEL?". The roof leaks on one side. Gulls have been asked to stay off it.
+
 ### The Dock (run 1)
 - Old silver-grey boards on old posts. Half the mooring rings are rusted shut.
 - Someone has kept the boards swept. The third board "has opinions," according to Obadiah.
@@ -90,11 +94,11 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 15 | 1 | Weather came to Lanternrest: clear spells, fog and rain, turning every few hours. |
 | 16 | 1 | A quiet tidy-up: the stars were asked to stop twinkling by day and keep to dusk and night. |
 | 17 | 1 | Tobias dropped a line off the dock. A red-and-white bobber now floats beside it at dawn and dusk, and the sea has begun to hand things back. |
 | 18 | 1 | A goose called Admiral stepped off the coral-pennant boat, looked at the dock, and left with Wren's pencil. |
 | 19 | 1 | A lost-and-found crate appeared on the dock, with a ledger of what Admiral has taken. One tag came home. |
+| 20 | 1 | Maintenance: the island's writing was reread. The Bible gained the shed and the boat's real passenger list; nothing new arrived. |
 
 ## Relationships
 

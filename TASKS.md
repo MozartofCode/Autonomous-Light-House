@@ -14,7 +14,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] Admiral the goose arrives and steals something
 - [x] A lost-and-found where visitors can discover what Admiral took
 - [ ] **Clue 1:** the crossed-out calendar
-- [ ] 🔧 Review all writing for consistency
+- [x] 🔧 Review all writing for consistency (run 20)
 
 ## Chapter 3: Memory
 - [ ] Ines arrives and reopens the library

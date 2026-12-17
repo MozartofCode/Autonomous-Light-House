@@ -18,3 +18,4 @@ Moved from TOWN_BIBLE.md. Still canon.
 | 12 | 1 | A quiet day of tidying. Nothing new arrived; the island was counted, and found to be exactly as many as it thought. |
 | 13 | 1 | The coral-pennant boat came a third time. Tobias Fenn, fisherman, stepped off with a rod and no shed. |
 | 14 | 1 | Tobias built the fisher's shed from driftwood just up the shore from the dock. It leans seaward, on purpose, he says. |
+| 15 | 1 | Weather came to Lanternrest: clear spells, fog and rain, turning every few hours. |

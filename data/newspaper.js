@@ -217,6 +217,17 @@ LR.newspaper = {
         "carried off, and one paper tag that has come home. Obadiah says he knows nothing about the crate. He is holding the pen.",
       residents: ["obadiah", "admiral", "marisol"],
       places: ["dock"]
+    },
+    {
+      id: "tide-020",
+      run: 20,
+      day: 1,
+      headline: "Island Reread, Found Mostly Accurate",
+      body:
+        "The Tide has gone back over its own pages and found the shed, the boat and the goose all where it left them. " +
+        "One shed was missing from the records and has been added. Tobias says it was never missing; it was merely leaning.",
+      residents: ["tobias"],
+      places: ["shed"]
     }
   ]
 };
