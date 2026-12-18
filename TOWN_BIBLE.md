@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 20 · **In-world day:** 1
+**Latest run:** 21 · **In-world day:** 1
 
 ---
 
@@ -85,6 +85,7 @@ If code and this file disagree, fix the code. Update this file every run.
 - Inside: a bunk, a stove, and a chart with one spot circled: "EEL?". The roof leaks on one side. Gulls have been asked to stay off it.
 
 ### The Dock (run 1)
+- **The calendar** (run 21): nailed to the post by Obadiah's lantern. One year, every month crossed out in pencil over and over, worn through in places. The last page is uncrossed, with NOT AGAIN in the margin. No year is printed. Obadiah says it was there when he arrived.
 - Old silver-grey boards on old posts. Half the mooring rings are rusted shut.
 - Someone has kept the boards swept. The third board "has opinions," according to Obadiah.
 
@@ -94,11 +95,11 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 16 | 1 | A quiet tidy-up: the stars were asked to stop twinkling by day and keep to dusk and night. |
 | 17 | 1 | Tobias dropped a line off the dock. A red-and-white bobber now floats beside it at dawn and dusk, and the sea has begun to hand things back. |
 | 18 | 1 | A goose called Admiral stepped off the coral-pennant boat, looked at the dock, and left with Wren's pencil. |
 | 19 | 1 | A lost-and-found crate appeared on the dock, with a ledger of what Admiral has taken. One tag came home. |
 | 20 | 1 | Maintenance: the island's writing was reread. The Bible gained the shed and the boat's real passenger list; nothing new arrived. |
+| 21 | 1 | A well-worn calendar for one year turned up nailed to the dock post: every month crossed out many times, the last page marked NOT AGAIN. |
 
 ## Relationships
 
@@ -117,8 +118,9 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 - Is the silver eel real? (Tobias's chart has one spot circled: "EEL?")
 - Where did the hammer in the cellar of nobody's house come from?
 - How did Obadiah know Wren's name?
+- Who crossed out the calendar, and how many times? What is NOT AGAIN about?
 - What did Maud mean by "full again"?
 
 ## Mystery progress
 
-- Clues revealed: none yet. (Never faster than one clue every five runs.)
+- Clue 1 (run 21): the crossed-out calendar on the dock post. Next clue no sooner than run 26.

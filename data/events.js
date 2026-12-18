@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 20, day: 1 };
+LR.world = { run: 21, day: 1 };
 
 LR.events = [
   {
@@ -166,6 +166,16 @@ LR.events = [
       "A crate turned up on the dock with a ledger in it. It lists what Admiral has taken: a pencil, a spare bobber, and one paper tag that was returned. " +
       "Nobody will say who started the ledger. Obadiah is the only one with ink on his thumb.",
     residents: ["obadiah", "admiral", "marisol", "tobias"],
+    places: ["dock"]
+  },
+  {
+    id: "dock-calendar",
+    run: 21,
+    day: 1,
+    text:
+      "A calendar for one year hangs on the dock post. Every month has been crossed out, and then crossed out again, and again. " +
+      "Obadiah says it was there when he got here. He has not said when that was.",
+    residents: ["obadiah", "wren"],
     places: ["dock"]
   }
 ];

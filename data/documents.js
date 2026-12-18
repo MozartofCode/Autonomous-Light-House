@@ -26,5 +26,19 @@ LR.documents = [
       "Wren",
       "P.S. There is nobody to post this. I'll leave it on the step in case a boat is feeling generous."
     ]
+  },
+  {
+    id: "dock-calendar",
+    found: 21,
+    place: "dock",
+    at: [350, 672],
+    title: "A calendar on the post",
+    byline: "Nailed to the dock post, in no one's handwriting",
+    text: [
+      "A paper calendar for a single year, nailed to the post by Obadiah's lantern. The paper is soft as cloth from being handled.",
+      "Every month is there. Every month is crossed out in pencil, neat diagonal strokes, one for each day. Then, under the crosses, a second set. Then a third. In places the lead has worn clean through.",
+      "The last page is different. Its days are not crossed out. In the margin, in small careful capitals: NOT AGAIN.",
+      "Nothing on it says which year it is."
+    ]
   }
 ];

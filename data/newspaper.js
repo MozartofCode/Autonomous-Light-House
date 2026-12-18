@@ -228,6 +228,17 @@ LR.newspaper = {
         "One shed was missing from the records and has been added. Tobias says it was never missing; it was merely leaning.",
       residents: ["tobias"],
       places: ["shed"]
+    },
+    {
+      id: "tide-021",
+      run: 21,
+      day: 1,
+      headline: "Calendar on Dock Post Is Very Well Used",
+      body:
+        "A paper calendar has been found nailed beside Obadiah's lantern. Every month is crossed out, several times over. " +
+        "Asked about it, Obadiah said the post needed something to hold up. Asked what year it shows, he said, \"A good one.\"",
+      residents: ["obadiah"],
+      places: ["dock"]
     }
   ]
 };
