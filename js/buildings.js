@@ -104,6 +104,24 @@ window.LR = window.LR || {};
       S("path", { d: "M 413 558 h 8 l -1 6 h -6 Z", "class": "wood" }, g);
     },
 
+    library: function (g) {
+      S("ellipse", { cx: 556, cy: 464, rx: 34, ry: 5.5, "class": "shadow" }, g);
+      // A tall stone house with a coral roof, tall windows and a round window up top.
+      S("rect", { x: 536, y: 432, width: 40, height: 30, rx: 1.5, "class": "stone" }, g);
+      S("path", { d: "M 530 435 L 556 411 L 582 435 Z", "class": "roof" }, g);
+      S("path", { d: "M 530 435 L 582 435", "class": "roof-edge" }, g);
+      S("circle", { cx: 556, cy: 426, r: 3.4, "class": "bakery-window" }, g);
+      S("rect", { x: 541, y: 442, width: 7, height: 12, rx: 3.5, "class": "bakery-window" }, g);
+      S("rect", { x: 564, y: 442, width: 7, height: 12, rx: 3.5, "class": "bakery-window" }, g);
+      S("rect", { x: 552, y: 446, width: 8, height: 16, rx: 1, "class": "wood" }, g);
+      S("path", { d: "M 549 462 h 14 M 547 464 h 18", "class": "plank-line" }, g);
+      // A book trolley by the door, and a hand-lettered sign.
+      S("rect", { x: 577, y: 453, width: 10, height: 7, rx: 1, "class": "wood-light" }, g);
+      S("path", { d: "M 579 453 v -4 M 582 453 v -5 M 585 453 v -3", "class": "book-spines" }, g);
+      S("circle", { cx: 579, cy: 461.5, r: 1.3, "class": "handle" }, g);
+      S("circle", { cx: 586, cy: 461.5, r: 1.3, "class": "handle" }, g);
+    },
+
     dock: function (g) {
       // Posts first, so they peek out under the boards.
       [598, 626, 654, 690].forEach(function (y) {

@@ -20,3 +20,4 @@ Moved from TOWN_BIBLE.md. Still canon.
 | 14 | 1 | Tobias built the fisher's shed from driftwood just up the shore from the dock. It leans seaward, on purpose, he says. |
 | 15 | 1 | Weather came to Lanternrest: clear spells, fog and rain, turning every few hours. |
 | 16 | 1 | A quiet tidy-up: the stars were asked to stop twinkling by day and keep to dusk and night. |
+| 17 | 1 | Tobias dropped a line off the dock. A red-and-white bobber now floats beside it at dawn and dusk, and the sea has begun to hand things back. |

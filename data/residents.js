@@ -69,7 +69,7 @@ LR.residents = [
       "\"What year is it? A good one, so far.\"",
       "\"Mind the third board. It has opinions.\""
     ],
-    friends: ["wren", "marisol", "tobias"],
+    friends: ["wren", "marisol", "tobias", "ines"],
     routine: {
       dawn: ["dock", "Already at the end of the dock, as if he never left it."],
       day: ["dock", "Sweeping a board that was already clean."],
@@ -100,7 +100,7 @@ LR.residents = [
       "\"An island this green and not one bakery? Someone has been wasting the mornings.\"",
       "\"Give me a chimney and a week.\""
     ],
-    friends: ["obadiah"],
+    friends: ["obadiah", "ines"],
     routine: {
       dawn: ["bakery", "Lighting the oven in the dark; the chimney is already smoking."],
       day: ["bakery", "Shaping dough in the doorway, flour on her cheek."],
@@ -170,5 +170,36 @@ LR.residents = [
       night: ["dock", "Asleep on the end post, one eye open, the pencil nowhere to be seen."]
     },
     look: { kind: "goose", loot: "pencil" }
+  }
+  ,{
+    id: "ines",
+    name: "Ines Okafor",
+    role: "Librarian, newly arrived",
+    arrived: 22,
+    home: "library",
+    location: "library",
+    wants: "To recover the island's lost records.",
+    quirk: "Reads the last page first.",
+    today:
+      "Dusting a shelf and reading the last page of a book she has not started, " +
+      "nodding as if it had confirmed something.",
+    about: [
+      "Ines Okafor has kept three libraries and lost none of their books. She believes an island with no records " +
+      "is an island that has been told to forget something.",
+      "She arrived on the coral-pennant boat with a crate of her own books, a ring of keys and a stamp that says RETURNED."
+    ],
+    sayings: [
+      "\"Nine years of dust. Somebody has been very thorough about not reading.\"",
+      "\"Don't tell me how it ends. I already know. I checked.\"",
+      "\"Where are the island's records? Not on the shelves, which is the interesting part.\""
+    ],
+    friends: ["obadiah", "marisol"],
+    routine: {
+      dawn: ["library", "Unlocking the library door and turning the sign around."],
+      day: ["library", "Dusting shelves and reading last pages."],
+      dusk: ["bakery", "At the bakery, trading a borrowed cookbook for a warm loaf."],
+      night: ["library", "Reading by a lamp in the round window, last page first."]
+    },
+    look: { skin: "deep", coat: "fog", hair: "crop-glasses", carry: "book" }
   }
 ];

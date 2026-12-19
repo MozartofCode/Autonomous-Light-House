@@ -240,5 +240,16 @@ LR.newspaper = {
       residents: ["obadiah"],
       places: ["dock"]
     }
+    ,{
+      id: "tide-022",
+      run: 22,
+      day: 1,
+      headline: "Library Opens; Reader Starts With the Ending",
+      body:
+        "A lamp is lit in the round window of the old stone house, and a sign on the door says OPEN WHEN SHE IS. " +
+        "The new librarian, Ines Okafor, says she reads the last page first. The Tide has been asked not to review the shelves, which are mostly empty.",
+      residents: ["ines"],
+      places: ["library"]
+    }
   ]
 };

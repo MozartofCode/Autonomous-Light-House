@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 21 · **In-world day:** 1
+**Latest run:** 22 · **In-world day:** 1
 
 ---
 
@@ -53,8 +53,15 @@ If code and this file disagree, fix the code. Update this file every run.
 - Her honks are translated by whoever is nearest.
 - **Lost-and-found crate** (run 19): on the dock, card says LOST, FOUND, OR TAKEN. ASK THE GOOSE LAST. Obadiah keeps the ledger and denies it. Taken: Wren's pencil, Tobias's spare bobber. Returned: Marisol's GERALD tag.
 
+### Ines Okafor — librarian (arrived run 22)
+- Deep brown skin, short dark hair, round glasses, a fog-grey coat. Carries a blue book. Has kept three libraries and lost none of their books.
+- Arrived on the coral-pennant boat with a crate of her own books, a ring of keys and a stamp that says RETURNED.
+- Wants to recover the island's lost records. Reads the last page first, and leaves a slip of paper there.
+- Home: the library. Dusk at the bakery, trading cookbooks for loaves. Friendly with Obadiah and Marisol.
+- Things she has said: "Nine years of dust. Somebody has been very thorough about not reading." "Don't tell me how it ends. I already know. I checked."
+
 ### The boat (run 7)
-- A small wooden boat with a coral stripe and a coral pennant comes in from the south-east, ties up east of the dock for a while, then leaves. It has brought Marisol (run 9), Tobias (run 13) and Admiral (run 18), and otherwise carries no passengers. Obadiah greets it like a neighbour and will not say whose it is.
+- A small wooden boat with a coral stripe and a coral pennant comes in from the south-east, ties up east of the dock for a while, then leaves. It has brought Marisol (run 9), Tobias (run 13), Admiral (run 18) and Ines (run 22), and otherwise carries no passengers. Obadiah greets it like a neighbour and will not say whose it is.
 
 ### Obadiah Penn — ferryman (here before the story starts)
 - Very old. Has rowed the ferry longer than anyone can say. Coat with many patches, a cap, a white beard.
@@ -84,6 +91,10 @@ If code and this file disagree, fix the code. Update this file every run.
 - Low shed of silver driftwood planks just up the shore from the dock, built by Tobias in three days. Leans seaward, on purpose, he says. Round porthole in the door at his eye height.
 - Inside: a bunk, a stove, and a chart with one spot circled: "EEL?". The roof leaks on one side. Gulls have been asked to stay off it.
 
+### The Library (run 22)
+- Tall stone house with a coral roof and a round window, east of the footpath. Empty for years; Ines reopened it. Sign on the door: OPEN WHEN SHE IS. SHE IS USUALLY. A book trolley stands by the door.
+- Many shelves are bare. The island's old records are not on them.
+
 ### The Dock (run 1)
 - **The calendar** (run 21): nailed to the post by Obadiah's lantern. One year, every month crossed out in pencil over and over, worn through in places. The last page is uncrossed, with NOT AGAIN in the margin. No year is printed. Obadiah says it was there when he arrived.
 - Old silver-grey boards on old posts. Half the mooring rings are rusted shut.
@@ -95,17 +106,18 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 17 | 1 | Tobias dropped a line off the dock. A red-and-white bobber now floats beside it at dawn and dusk, and the sea has begun to hand things back. |
 | 18 | 1 | A goose called Admiral stepped off the coral-pennant boat, looked at the dock, and left with Wren's pencil. |
 | 19 | 1 | A lost-and-found crate appeared on the dock, with a ledger of what Admiral has taken. One tag came home. |
 | 20 | 1 | Maintenance: the island's writing was reread. The Bible gained the shed and the boat's real passenger list; nothing new arrived. |
 | 21 | 1 | A well-worn calendar for one year turned up nailed to the dock post: every month crossed out many times, the last page marked NOT AGAIN. |
+| 22 | 1 | Ines Okafor, librarian, stepped off the coral-pennant boat, chose the empty stone house on the east side, and lit its round window. |
 
 ## Relationships
 
 - Marisol and Obadiah: he carried her flour sack unasked.
 - Tobias and Obadiah: Obadiah lent him the bucket. Tobias says it was a loan; Obadiah says it was always the dock's.
 - Daily rounds: Wren dock (dawn), lighthouse (day), dock (dusk), cottage (night). Marisol bakery, except the dock at dusk. Obadiah never leaves the dock, at any hour.
+- Ines and Marisol: Ines trades borrowed cookbooks for warm loaves. Ines and Obadiah: he carried her crate of books and did not ask what was in the last one.
 - Wren and Obadiah: just met. He seems to know more about her than she does about him.
 
 ## Loose threads
@@ -120,6 +132,7 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 - How did Obadiah know Wren's name?
 - Who crossed out the calendar, and how many times? What is NOT AGAIN about?
 - What did Maud mean by "full again"?
+- Why are the island's records missing from the library shelves?
 
 ## Mystery progress
 

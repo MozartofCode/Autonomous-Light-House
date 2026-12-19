@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 21, day: 1 };
+LR.world = { run: 22, day: 1 };
 
 LR.events = [
   {
@@ -177,5 +177,15 @@ LR.events = [
       "Obadiah says it was there when he got here. He has not said when that was.",
     residents: ["obadiah", "wren"],
     places: ["dock"]
+  }
+  ,{
+    id: "ines-arrives",
+    run: 22,
+    day: 1,
+    text:
+      "The coral-pennant boat came in a fourth time. Ines Okafor, librarian, stepped off with a crate of books and a stamp that says RETURNED. " +
+      "She looked at the empty stone house on the east side of the island and said, \"That will do.\" By evening the lamp in its round window was lit.",
+    residents: ["ines", "obadiah"],
+    places: ["dock", "library"]
   }
 ];

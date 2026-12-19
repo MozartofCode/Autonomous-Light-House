@@ -24,6 +24,10 @@ window.LR = window.LR || {};
       S("rect", { x: -6.6, y: -31, width: 13.2, height: 2.6, rx: 1.2, "class": "hat-band" }, g);
       S("circle", { cx: 0, cy: -38.5, r: 1.8, "class": "hat-band" }, g);
     },
+    "crop-glasses": function (g) {
+      S("path", { d: "M -6 -27 Q -6.5 -35 0 -35 Q 6.5 -35 6 -27 Q 3 -31.5 0 -31.5 Q -3 -31.5 -6 -27 Z", "class": "hair-dark" }, g);
+      S("path", { d: "M -4.6 -27.6 h 3.6 v 2.8 h -3.6 Z M 1 -27.6 h 3.6 v 2.8 h -3.6 Z M -1 -26.4 h 2", "class": "specs" }, g);
+    },
     "cap-beard": function (g) {
       S("path", { d: "M -5 -26 Q 0 -17 5 -26 Q 3 -22.5 0 -22.5 Q -3 -22.5 -5 -26 Z", "class": "beard" }, g);
       S("path", { d: "M -6.2 -29.5 Q 0 -37 6.2 -29.5 Z", "class": "coat-sea" }, g);
@@ -46,6 +50,10 @@ window.LR = window.LR || {};
       S("ellipse", { cx: 10, cy: -10, rx: 6, ry: 3.2, "class": "crust" }, g);
       S("ellipse", { cx: 10, cy: -13, rx: 4.5, ry: 2.6, "class": "crust" }, g);
       S("path", { d: "M 8 -13.5 l 1.5 1.5 M 11 -13.5 l 1.5 1.5", "class": "strap" }, g);
+    },
+    book: function (g) {
+      S("rect", { x: 5, y: -17, width: 8, height: 10, rx: 1, "class": "book-cover" }, g);
+      S("path", { d: "M 8 -17 v 10", "class": "strap" }, g);
     },
     lantern: function (g) {
       S("path", { d: "M -9 -19 v -3", "class": "handle" }, g);

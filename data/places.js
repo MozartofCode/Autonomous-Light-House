@@ -71,6 +71,21 @@ LR.places = [
     ]
   },
   {
+    id: "library",
+    name: "The Library",
+    opened: 22,
+    label: [556, 486],
+    spots: [[544, 472], [568, 472]],
+    description:
+      "A tall stone house on the east side of the island, with a round window under the roof and a little book trolley by the door. " +
+      "For years its shelves held only dust. Now the lamp is on, and every book has been turned to face the right way.",
+    notes: [
+      "A hand-lettered sign says: OPEN WHEN SHE IS. SHE IS USUALLY.",
+      "Many shelves are bare. The island's old records are not on them.",
+      "Ines reads the last page of every book first, and leaves a slip of paper there so nobody can spoil it twice."
+    ]
+  },
+  {
     id: "dock",
     name: "The Dock",
     opened: 1,

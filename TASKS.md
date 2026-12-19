@@ -17,7 +17,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] 🔧 Review all writing for consistency (run 20)
 
 ## Chapter 3: Memory
-- [ ] Ines arrives and reopens the library
+- [x] Ines arrives and reopens the library
 - [ ] A bookshelf where past newspaper issues are kept
 - [ ] Relationship lines: who likes whom, and why
 - [ ] 🔧 Maintenance

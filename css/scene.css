@@ -147,6 +147,9 @@ body[data-phase="dawn"] .smoke { opacity: 1; }
   .smoke-puff { animation: none; opacity: 0.5; transform: translate(3px, -10px); }
 }
 
+/* ---- The library ---- */
+.book-spines { stroke: var(--coral); stroke-width: 2; stroke-linecap: butt; }
+
 /* ---- The fisher's shed ---- */
 .net { fill: none; stroke: var(--ink-soft); stroke-width: 0.7; opacity: 0.8; }
 .buoy { fill: var(--coral); stroke: var(--ink-soft); stroke-width: 0.6; }
