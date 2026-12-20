@@ -250,6 +250,17 @@ LR.newspaper = {
         "The new librarian, Ines Okafor, says she reads the last page first. The Tide has been asked not to review the shelves, which are mostly empty.",
       residents: ["ines"],
       places: ["library"]
+    },
+    {
+      id: "tide-023",
+      run: 23,
+      day: 1,
+      headline: "Back Issues Now Shelved Outside Library; Please Return",
+      body:
+        "A narrow shelf has appeared by the library door, holding every past issue of this newspaper, bound five to a volume. " +
+        "Ines Okafor says the arrangement is purely archival. The Tide notes that she has already read the last page of each one.",
+      residents: ["ines"],
+      places: ["library"]
     }
   ]
 };

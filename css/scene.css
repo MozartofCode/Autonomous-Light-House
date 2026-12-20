@@ -172,3 +172,6 @@ body[data-phase="dawn"] .smoke { opacity: 1; }
 /* ---- The lost-and-found crate on the dock ---- */
 .lf-crate { fill: var(--wood-light); stroke: var(--ink-soft); stroke-width: 0.8; }
 .lf-slat { fill: none; stroke: var(--ink-soft); stroke-width: 0.6; opacity: 0.6; }
+.shelf-a { fill: var(--coral); }
+.shelf-b { fill: var(--moss); }
+.shelf-c { fill: #F3EBD3; stroke: var(--cliff); stroke-width: 0.4; }

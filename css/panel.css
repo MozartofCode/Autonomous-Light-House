@@ -154,3 +154,6 @@
 .lf-item .about { margin: 4px 0 0; }
 .lf-returned .paper-dateline { color: var(--moss-deep); }
 .lf-taken .paper-dateline { color: var(--coral); }
+.volume { border-top: 1px solid var(--fog-dim); padding: 6px 0; }
+.volume summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
+.volume summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }

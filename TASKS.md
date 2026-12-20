@@ -18,7 +18,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 
 ## Chapter 3: Memory
 - [x] Ines arrives and reopens the library
-- [ ] A bookshelf where past newspaper issues are kept
+- [x] A bookshelf where past newspaper issues are kept
 - [ ] Relationship lines: who likes whom, and why
 - [ ] 🔧 Maintenance
 - [ ] Pip and Aunt Dot arrive

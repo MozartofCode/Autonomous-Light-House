@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 22 · **In-world day:** 1
+**Latest run:** 23 · **In-world day:** 1
 
 ---
 
@@ -95,6 +95,8 @@ If code and this file disagree, fix the code. Update this file every run.
 - Tall stone house with a coral roof and a round window, east of the footpath. Empty for years; Ines reopened it. Sign on the door: OPEN WHEN SHE IS. SHE IS USUALLY. A book trolley stands by the door.
 - Many shelves are bare. The island's old records are not on them.
 
+- **The Tide shelf** (run 23): a narrow shelf by the door, sign: BACK ISSUES. PLEASE RETURN. Ines binds every five issues of The Tide into a volume stamped RETURNED. Nobody has borrowed one yet.
+
 ### The Dock (run 1)
 - **The calendar** (run 21): nailed to the post by Obadiah's lantern. One year, every month crossed out in pencil over and over, worn through in places. The last page is uncrossed, with NOT AGAIN in the margin. No year is printed. Obadiah says it was there when he arrived.
 - Old silver-grey boards on old posts. Half the mooring rings are rusted shut.
@@ -106,11 +108,11 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 18 | 1 | A goose called Admiral stepped off the coral-pennant boat, looked at the dock, and left with Wren's pencil. |
 | 19 | 1 | A lost-and-found crate appeared on the dock, with a ledger of what Admiral has taken. One tag came home. |
 | 20 | 1 | Maintenance: the island's writing was reread. The Bible gained the shed and the boat's real passenger list; nothing new arrived. |
 | 21 | 1 | A well-worn calendar for one year turned up nailed to the dock post: every month crossed out many times, the last page marked NOT AGAIN. |
 | 22 | 1 | Ines Okafor, librarian, stepped off the coral-pennant boat, chose the empty stone house on the east side, and lit its round window. |
+| 23 | 1 | A shelf of bound back issues of The Tide appeared by the library door, tended by Ines. |
 
 ## Relationships
 
