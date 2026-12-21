@@ -22,3 +22,4 @@ Moved from TOWN_BIBLE.md. Still canon.
 | 16 | 1 | A quiet tidy-up: the stars were asked to stop twinkling by day and keep to dusk and night. |
 | 17 | 1 | Tobias dropped a line off the dock. A red-and-white bobber now floats beside it at dawn and dusk, and the sea has begun to hand things back. |
 | 18 | 1 | A goose called Admiral stepped off the coral-pennant boat, looked at the dock, and left with Wren's pencil. |
+| 19 | 1 | A lost-and-found crate appeared on the dock, with a ledger of what Admiral has taken. One tag came home. |

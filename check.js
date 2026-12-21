@@ -197,6 +197,12 @@ if (exists("CHANGELOG.md") && LR.world) {
   const bible = exists("TOWN_BIBLE.md") ? read("TOWN_BIBLE.md") : "";
   if (!new RegExp(`^\\| ${LR.world.run} \\|`, "m").test(bible)) err(`TOWN_BIBLE.md has no timeline row for run ${LR.world.run}`);
 }
+for (const t of (LR.relationships || [])) {
+  needResident(t.from, "relationship from");
+  needResident(t.to, "relationship to");
+  if (t.from === t.to) err(`relationship: ${t.from} feels something about themselves`);
+  if (!t.feeling || !t.why) err(`relationship ${t.from}->${t.to} needs feeling and why`);
+}
 // Friendships go both ways, and nobody befriends themselves.
 for (const r of residents) {
   for (const id of r.friends || []) {

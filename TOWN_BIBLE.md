@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 23 · **In-world day:** 1
+**Latest run:** 24 · **In-world day:** 1
 
 ---
 
@@ -108,11 +108,11 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 19 | 1 | A lost-and-found crate appeared on the dock, with a ledger of what Admiral has taken. One tag came home. |
 | 20 | 1 | Maintenance: the island's writing was reread. The Bible gained the shed and the boat's real passenger list; nothing new arrived. |
 | 21 | 1 | A well-worn calendar for one year turned up nailed to the dock post: every month crossed out many times, the last page marked NOT AGAIN. |
 | 22 | 1 | Ines Okafor, librarian, stepped off the coral-pennant boat, chose the empty stone house on the east side, and lit its round window. |
 | 23 | 1 | A shelf of bound back issues of The Tide appeared by the library door, tended by Ines. |
+| 24 | 1 | Neighbors' feelings about each other were written down (data/relationships.js) and now show in their panels. |
 
 ## Relationships
 
@@ -121,6 +121,7 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 - Daily rounds: Wren dock (dawn), lighthouse (day), dock (dusk), cottage (night). Marisol bakery, except the dock at dusk. Obadiah never leaves the dock, at any hour.
 - Ines and Marisol: Ines trades borrowed cookbooks for warm loaves. Ines and Obadiah: he carried her crate of books and did not ask what was in the last one.
 - Wren and Obadiah: just met. He seems to know more about her than she does about him.
+- Feelings, with reasons, live in `data/relationships.js` and show in each panel. Highlights: Tobias and Admiral are rivals (the gull started it); Wren has forgiven Admiral for the pencil and sketches with a stub; Obadiah is careful around Ines because she reads the last page first; Admiral tolerates Obadiah because he keeps the ledger and does not argue.
 
 ## Loose threads
 

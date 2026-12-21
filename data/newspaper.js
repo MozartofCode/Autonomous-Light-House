@@ -261,6 +261,17 @@ LR.newspaper = {
         "Ines Okafor says the arrangement is purely archival. The Tide notes that she has already read the last page of each one.",
       residents: ["ines"],
       places: ["library"]
+    },
+    {
+      id: "tide-024",
+      run: 24,
+      day: 1,
+      headline: "Island Feelings Finally Written Down; Several Disputed",
+      body:
+        "Tap any neighbor and you may now read how they feel about the others, and why. Obadiah describes his entry about Tobias as " +
+        "\"generous.\" Admiral has declined to comment, and has been seen near the bucket.",
+      residents: ["obadiah", "tobias", "admiral"],
+      places: ["dock"]
     }
   ]
 };

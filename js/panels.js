@@ -50,6 +50,23 @@ window.LR = window.LR || {};
     if (home) row(dl, "Home", function (dd) { link("place", home.id, home.name, dd); });
     row(dl, "Now at", function (dd) { link("place", here.id, here.name, dd); });
     (r.about || []).forEach(function (t) { el("p", "about", t, body); });
+    ties(r);
+  }
+
+  // "How they feel": relationship lines from data/relationships.js, with a button for each neighbor.
+  function ties(r) {
+    var mine = (LR.relationships || []).filter(function (t) { return t.from === r.id; });
+    if (!mine.length) return;
+    el("h3", "", "How " + r.name.split(" ")[0] + " feels", body);
+    var ul = el("ul", "ties", "", body);
+    mine.forEach(function (t) {
+      var other = find(LR.residents, t.to);
+      if (!other) return;
+      var li = el("li", "", "", ul);
+      el("span", "", t.feeling + " ", li);
+      link("resident", other.id, other.name.split(" ")[0], li);
+      el("span", "tie-why", " \u2014 " + t.why, li);
+    });
   }
 
   function placePanel(p) {

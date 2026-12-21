@@ -101,6 +101,9 @@
 .facts dd { margin: 0; }
 .people-list { margin: 0; padding: 0; list-style: none; }
 .people-list li { margin: 2px 0; }
+.ties { margin: 0; padding: 0; list-style: none; font-size: 0.95rem; }
+.ties li { margin: 6px 0; }
+.tie-why { color: var(--ink-soft); }
 .notes { margin: 14px 0 0; padding-left: 18px; color: var(--ink-soft); font-size: 0.92rem; }
 
 .link {
