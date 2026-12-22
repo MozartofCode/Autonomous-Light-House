@@ -272,6 +272,17 @@ LR.newspaper = {
         "\"generous.\" Admiral has declined to comment, and has been seen near the bucket.",
       residents: ["obadiah", "tobias", "admiral"],
       places: ["dock"]
+    },
+    {
+      id: "tide-025",
+      run: 25,
+      day: 1,
+      headline: "Island Inspected in Fog, Rain and Sun; Found Satisfactory",
+      body:
+        "Someone walked every path and tapped every sign this week, and reports that nothing creaked except the third board. " +
+        "Obadiah says he could have told them that for free.",
+      residents: ["obadiah"],
+      places: ["dock"]
     }
   ]
 };
