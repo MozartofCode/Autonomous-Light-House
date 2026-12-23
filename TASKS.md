@@ -21,7 +21,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] A bookshelf where past newspaper issues are kept
 - [x] Relationship lines: who likes whom, and why
 - [x] 🔧 Maintenance (run 25: loads and click-through clean in clear/rain/fog at phone width)
-- [ ] Pip and Aunt Dot arrive
+- [x] Pip and Aunt Dot arrive
 - [ ] Chalk arrows that lead to a hidden spot
 - [ ] The greenhouse, with a lemon seedling that grows across runs
 - [ ] 🔧 Maintenance

@@ -284,5 +284,16 @@ LR.newspaper = {
       residents: ["obadiah"],
       places: ["dock"]
     }
+    ,{
+      id: "tide-026",
+      run: 26,
+      day: 1,
+      headline: "Two Newcomers; One Arrow",
+      body:
+        "Aunt Dot Larkspur and her niece Pip have taken the stone house on the west side. Dot plans to grow a lemon tree in the salt wind; Pip plans, they say, to keep a secret. " +
+        "A chalk arrow has appeared on the doorstep. The Tide has been asked not to follow it.",
+      residents: ["pip", "dot"],
+      places: ["larkspur"]
+    }
   ]
 };

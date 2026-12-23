@@ -86,6 +86,20 @@ LR.places = [
     ]
   },
   {
+    id: "larkspur",
+    name: "Larkspur House",
+    opened: 26,
+    label: [298, 442],
+    spots: [[264, 424], [334, 428]],
+    description:
+      "A squat stone house on the sheltered west side of the island, with a moss-green roof and a lopsided door. " +
+      "Seed trays crowd every windowsill, and a row of small pots waits by the step for the wind to make up its mind.",
+    notes: [
+      "A chalk arrow on the doorstep points at the sea. Nobody admits to drawing it.",
+      "Aunt Dot has told the pots which way the wind comes from. They are taking it well."
+    ]
+  },
+  {
     id: "dock",
     name: "The Dock",
     opened: 1,

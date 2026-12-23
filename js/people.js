@@ -28,6 +28,15 @@ window.LR = window.LR || {};
       S("path", { d: "M -6 -27 Q -6.5 -35 0 -35 Q 6.5 -35 6 -27 Q 3 -31.5 0 -31.5 Q -3 -31.5 -6 -27 Z", "class": "hair-dark" }, g);
       S("path", { d: "M -4.6 -27.6 h 3.6 v 2.8 h -3.6 Z M 1 -27.6 h 3.6 v 2.8 h -3.6 Z M -1 -26.4 h 2", "class": "specs" }, g);
     },
+    pigtails: function (g) {
+      S("path", { d: "M -6 -27 Q -6.5 -34.5 0 -34.5 Q 6.5 -34.5 6 -27 Q 3 -31 0 -31 Q -3 -31 -6 -27 Z", "class": "hair-dark" }, g);
+      S("circle", { cx: -7.5, cy: -26, r: 2.4, "class": "hair-dark" }, g);
+      S("circle", { cx: 7.5, cy: -26, r: 2.4, "class": "hair-dark" }, g);
+    },
+    "sun-hat": function (g) {
+      S("path", { d: "M -6 -29 Q -5 -35.5 0 -35.5 Q 5 -35.5 6 -29 Z", "class": "hat-wool" }, g);
+      S("path", { d: "M -11 -29 Q 0 -26.5 11 -29", "class": "cap-brim" }, g);
+    },
     "cap-beard": function (g) {
       S("path", { d: "M -5 -26 Q 0 -17 5 -26 Q 3 -22.5 0 -22.5 Q -3 -22.5 -5 -26 Z", "class": "beard" }, g);
       S("path", { d: "M -6.2 -29.5 Q 0 -37 6.2 -29.5 Z", "class": "coat-sea" }, g);
@@ -55,6 +64,13 @@ window.LR = window.LR || {};
       S("rect", { x: 5, y: -17, width: 8, height: 10, rx: 1, "class": "book-cover" }, g);
       S("path", { d: "M 8 -17 v 10", "class": "strap" }, g);
     },
+    chalk: function (g) {
+      S("rect", { x: 7, y: -13, width: 2.6, height: 6, rx: 0.8, "class": "chalk" }, g);
+    },
+    trowel: function (g) {
+      S("path", { d: "M 9 -6 L 12 -17", "class": "handle" }, g);
+      S("path", { d: "M 7 -5 L 11 -7 L 13 -4 Z", "class": "book-cover" }, g);
+    },
     lantern: function (g) {
       S("path", { d: "M -9 -19 v -3", "class": "handle" }, g);
       S("rect", { x: -12, y: -19, width: 6, height: 8, rx: 1, "class": "lantern-frame" }, g);
@@ -65,7 +81,7 @@ window.LR = window.LR || {};
   function figure(parent, r, x, y) {
     var look = r.look || {};
     var g = LR.group(parent, "person hit");
-    g.setAttribute("transform", "translate(" + x + " " + y + ") scale(" + SCALE + ")");
+    g.setAttribute("transform", "translate(" + x + " " + y + ") scale(" + SCALE * (look.size || 1) + ")");
     g.setAttribute("data-kind", "resident");
     g.setAttribute("data-id", r.id);
     g.setAttribute("tabindex", "0");

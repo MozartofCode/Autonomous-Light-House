@@ -122,6 +122,21 @@ window.LR = window.LR || {};
       S("circle", { cx: 586, cy: 461.5, r: 1.3, "class": "handle" }, g);
     },
 
+    larkspur: function (g) {
+      S("ellipse", { cx: 297, cy: 424, rx: 32, ry: 5, "class": "shadow" }, g);
+      // A squat stone house with a moss roof, a lopsided door and pots by the step.
+      S("rect", { x: 278, y: 400, width: 38, height: 23, rx: 1.5, "class": "stone" }, g);
+      S("path", { d: "M 272 403 L 297 384 L 322 403 Z", "class": "shutter" }, g);
+      S("path", { d: "M 272 403 L 322 403", "class": "roof-edge" }, g);
+      S("rect", { x: 283, y: 408, width: 8, height: 7, rx: 1, "class": "bakery-window" }, g);
+      S("rect", { x: 299, y: 408, width: 7, height: 15, rx: 1, "class": "wood", transform: "rotate(-3 302 415)" }, g);
+      S("path", { d: "M 281 415 h 10", "class": "plank-line" }, g);
+      [[318, 420], [324, 422], [312, 424]].forEach(function (p) {
+        S("path", { d: "M " + (p[0] - 2.5) + " " + p[1] + " h 5 l -1 4 h -3 Z", "class": "roof" }, g);
+        S("path", { d: "M " + p[0] + " " + p[1] + " v -3", "class": "sprout" }, g);
+      });
+    },
+
     dock: function (g) {
       // Posts first, so they peek out under the boards.
       [598, 626, 654, 690].forEach(function (y) {

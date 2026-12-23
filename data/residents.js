@@ -100,7 +100,7 @@ LR.residents = [
       "\"An island this green and not one bakery? Someone has been wasting the mornings.\"",
       "\"Give me a chimney and a week.\""
     ],
-    friends: ["obadiah", "ines"],
+    friends: ["obadiah", "ines", "dot"],
     routine: {
       dawn: ["bakery", "Lighting the oven in the dark; the chimney is already smoking."],
       day: ["bakery", "Shaping dough in the doorway, flour on her cheek."],
@@ -201,5 +201,63 @@ LR.residents = [
       night: ["library", "Reading by a lamp in the round window, last page first."]
     },
     look: { skin: "deep", coat: "fog", hair: "crop-glasses", carry: "book" }
+  }
+  ,{
+    id: "pip",
+    name: "Pip Larkspur",
+    role: "Ten years old, here with an aunt",
+    arrived: 26,
+    home: "larkspur",
+    location: "larkspur",
+    wants: "A secret worth keeping.",
+    quirk: "Leaves chalk arrows.",
+    today: "Drawing a chalk arrow on the doorstep and standing in front of it, looking innocent.",
+    about: [
+      "Pip is ten, quick on their feet, and has already explored every corner of the island that does not have a gate. " +
+      "They have not yet found a secret they were willing to keep, so they are collecting candidates.",
+      "Pip arrived on the coral-pennant boat holding a stub of chalk and an aunt's sleeve."
+    ],
+    sayings: [
+      "\"I'm not following the arrow. I'm just standing near where it ends.\"",
+      "\"If I told you the secret, it wouldn't be one. That's the whole trick.\"",
+      "\"Does it count as a secret if the goose knows?\""
+    ],
+    friends: ["dot"],
+    routine: {
+      dawn: ["larkspur", "Chalking a small arrow on the step before anyone is up to wonder who."],
+      day: ["dock", "Hunting the dock for something worth keeping a secret about."],
+      dusk: ["library", "Asking Ines if there are any books with secrets in the middle."],
+      night: ["larkspur", "Supposedly asleep. Chalk dust on the pillow."]
+    },
+    look: { skin: "medium", coat: "gold", hair: "pigtails", carry: "chalk", size: 0.78 }
+  }
+  ,{
+    id: "dot",
+    name: "Dot Larkspur",
+    role: "Gardener, Pip's aunt",
+    arrived: 26,
+    home: "larkspur",
+    location: "larkspur",
+    wants: "To grow a lemon tree in salt wind.",
+    quirk: "Talks to seedlings.",
+    today: "Murmuring encouragement to a tray of seedlings on the windowsill.",
+    about: [
+      "Dorothea \"Dot\" Larkspur has gardened on three coasts and been defeated by wind on all of them. " +
+      "She intends the fourth time to go differently.",
+      "She arrived with a sack of seed packets, a trowel worn to a silver curve, and one very stubborn lemon pip she will not discuss."
+    ],
+    sayings: [
+      "\"Lemons are not delicate. They are particular. There is a difference, and I respect it.\"",
+      "\"Good morning, you lot. The wind is from the west. Do not take it personally.\"",
+      "\"I told Pip to stay out of the hedges. I did not specify which ones, so we both lose.\""
+    ],
+    friends: ["pip", "marisol"],
+    routine: {
+      dawn: ["larkspur", "Greeting the seed trays one by one, by name."],
+      day: ["larkspur", "Turning soil by the step, muttering to a seedling."],
+      dusk: ["bakery", "At the bakery, swapping a jar of mint for a warm loaf."],
+      night: ["larkspur", "Draping a cloth over the pots, telling them it is only for tonight."]
+    },
+    look: { skin: "weathered", coat: "moss", hair: "sun-hat", carry: "trowel" }
   }
 ];

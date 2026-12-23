@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 25 · **In-world day:** 1
+**Latest run:** 26 · **In-world day:** 1
 
 ---
 
@@ -60,8 +60,22 @@ If code and this file disagree, fix the code. Update this file every run.
 - Home: the library. Dusk at the bakery, trading cookbooks for loaves. Friendly with Obadiah and Marisol.
 - Things she has said: "Nine years of dust. Somebody has been very thorough about not reading." "Don't tell me how it ends. I already know. I checked."
 
+### Pip Larkspur — ten years old (arrived run 26)
+- Medium skin, pigtails, a gold coat; small for the island and quick. Carries a stub of chalk.
+- Arrived on the coral-pennant boat holding the chalk and an aunt's sleeve.
+- Wants a secret worth keeping. Leaves chalk arrows (first one: the doorstep of Larkspur House, pointing at the sea).
+- Home: Larkspur House. Dawn there, day at the dock, dusk at the library, night asleep (supposedly). Devoted to Aunt Dot; suspicious of Admiral.
+- Things they have said: "I'm not following the arrow. I'm just standing near where it ends." "Does it count as a secret if the goose knows?"
+
+### Dot Larkspur ("Aunt Dot") — gardener (arrived run 26)
+- Weathered skin, a coral-and-moss sun hat, a moss-green coat, a trowel worn to a silver curve. Has gardened on three coasts and lost to wind on all of them.
+- Arrived on the coral-pennant boat with a sack of seed packets and one stubborn lemon pip she will not discuss.
+- Wants to grow a lemon tree in salt wind. Talks to seedlings.
+- Home: Larkspur House. Dusk at the bakery, swapping mint for loaves. Fond of Marisol.
+- Things she has said: "Lemons are not delicate. They are particular." "Good morning, you lot. The wind is from the west."
+
 ### The boat (run 7)
-- A small wooden boat with a coral stripe and a coral pennant comes in from the south-east, ties up east of the dock for a while, then leaves. It has brought Marisol (run 9), Tobias (run 13), Admiral (run 18) and Ines (run 22), and otherwise carries no passengers. Obadiah greets it like a neighbour and will not say whose it is.
+- A small wooden boat with a coral stripe and a coral pennant comes in from the south-east, ties up east of the dock for a while, then leaves. It has brought Marisol (run 9), Tobias (run 13), Admiral (run 18), Ines (run 22), and Pip and Dot (run 26), and otherwise carries no passengers. Obadiah greets it like a neighbour and will not say whose it is.
 
 ### Obadiah Penn — ferryman (here before the story starts)
 - Very old. Has rowed the ferry longer than anyone can say. Coat with many patches, a cap, a white beard.
@@ -97,6 +111,10 @@ If code and this file disagree, fix the code. Update this file every run.
 
 - **The Tide shelf** (run 23): a narrow shelf by the door, sign: BACK ISSUES. PLEASE RETURN. Ines binds every five issues of The Tide into a volume stamped RETURNED. Nobody has borrowed one yet.
 
+### Larkspur House (run 26)
+- Squat stone house on the sheltered west side, moss-green roof, a lopsided door, seed trays on every sill and small pots by the step. Home of Dot and Pip.
+- A chalk arrow on the doorstep points at the sea. Nobody admits to drawing it. (The greenhouse is still to come.)
+
 ### The Dock (run 1)
 - **The calendar** (run 21): nailed to the post by Obadiah's lantern. One year, every month crossed out in pencil over and over, worn through in places. The last page is uncrossed, with NOT AGAIN in the margin. No year is printed. Obadiah says it was there when he arrived.
 - Old silver-grey boards on old posts. Half the mooring rings are rusted shut.
@@ -108,17 +126,18 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 21 | 1 | A well-worn calendar for one year turned up nailed to the dock post: every month crossed out many times, the last page marked NOT AGAIN. |
 | 22 | 1 | Ines Okafor, librarian, stepped off the coral-pennant boat, chose the empty stone house on the east side, and lit its round window. |
 | 23 | 1 | A shelf of bound back issues of The Tide appeared by the library door, tended by Ines. |
 | 24 | 1 | Neighbors' feelings about each other were written down (data/relationships.js) and now show in their panels. |
 | 25 | 1 | Maintenance: the island was checked in every weather and nothing was found wrong. |
+| 26 | 1 | Aunt Dot and Pip Larkspur arrived on the coral-pennant boat and moved into the stone house on the west side. A chalk arrow appeared on the step. |
 
 ## Relationships
 
 - Marisol and Obadiah: he carried her flour sack unasked.
 - Tobias and Obadiah: Obadiah lent him the bucket. Tobias says it was a loan; Obadiah says it was always the dock's.
 - Daily rounds: Wren dock (dawn), lighthouse (day), dock (dusk), cottage (night). Marisol bakery, except the dock at dusk. Obadiah never leaves the dock, at any hour.
+- Dot and Pip: devoted. Dot and Marisol trade mint for loaves (fond). Pip is suspicious of Admiral, who stared at the chalk.
 - Ines and Marisol: Ines trades borrowed cookbooks for warm loaves. Ines and Obadiah: he carried her crate of books and did not ask what was in the last one.
 - Wren and Obadiah: just met. He seems to know more about her than she does about him.
 - Feelings, with reasons, live in `data/relationships.js` and show in each panel. Highlights: Tobias and Admiral are rivals (the gull started it); Wren has forgiven Admiral for the pencil and sketches with a stub; Obadiah is careful around Ines because she reads the last page first; Admiral tolerates Obadiah because he keeps the ledger and does not argue.
@@ -136,6 +155,7 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 - Who crossed out the calendar, and how many times? What is NOT AGAIN about?
 - What did Maud mean by "full again"?
 - Why are the island's records missing from the library shelves?
+- Where does Pip's chalk arrow lead?
 
 ## Mystery progress
 

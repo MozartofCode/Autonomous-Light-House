@@ -22,5 +22,10 @@ LR.relationships = [
   { from: "tobias", to: "admiral", feeling: "rivals with", why: "She took his spare bobber. The gull started it, he insists." },
   { from: "admiral", to: "tobias", feeling: "eyeing", why: "His bucket is the best seat on the dock, and she has noticed." },
   { from: "wren", to: "admiral", feeling: "forgiving of", why: "Admiral kept her pencil. Wren sketches with a stub now." },
+  { from: "pip", to: "dot", feeling: "devoted to", why: "Aunt Dot lets them keep the chalk and never asks where the arrows go." },
+  { from: "dot", to: "pip", feeling: "watching out for", why: "Pip goes everywhere, and the seedlings have started reporting back." },
+  { from: "pip", to: "admiral", feeling: "suspicious of", why: "Admiral stared at the chalk for a full minute. Pip is hiding it now." },
+  { from: "dot", to: "marisol", feeling: "fond of", why: "Marisol trades warm loaves for mint, and has promised the first lemon to Gerald." },
+  { from: "marisol", to: "dot", feeling: "fond of", why: "Dot is the first person to compliment the crust and the cardamom in the same breath." },
   { from: "admiral", to: "obadiah", feeling: "tolerates", why: "He keeps the ledger and does not argue. She respects an officer who does not argue." }
 ];

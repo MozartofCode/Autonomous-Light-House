@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 25, day: 1 };
+LR.world = { run: 26, day: 1 };
 
 LR.events = [
   {
@@ -187,5 +187,15 @@ LR.events = [
       "She looked at the empty stone house on the east side of the island and said, \"That will do.\" By evening the lamp in its round window was lit.",
     residents: ["ines", "obadiah"],
     places: ["dock", "library"]
+  }
+  ,{
+    id: "pip-dot-arrive",
+    run: 26,
+    day: 1,
+    text:
+      "The coral-pennant boat came in a fifth time. Aunt Dot Larkspur stepped off with a sack of seed packets, and Pip, aged ten, stepped off holding a stub of chalk. " +
+      "They chose a squat stone house on the sheltered west side. By dusk there was a chalk arrow on the doorstep, and nobody would say who had drawn it.",
+    residents: ["pip", "dot", "obadiah"],
+    places: ["dock", "larkspur"]
   }
 ];

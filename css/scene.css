@@ -147,6 +147,9 @@ body[data-phase="dawn"] .smoke { opacity: 1; }
   .smoke-puff { animation: none; opacity: 0.5; transform: translate(3px, -10px); }
 }
 
+/* ---- Larkspur House ---- */
+.sprout { stroke: var(--moss); stroke-width: 1.4; stroke-linecap: round; fill: none; }
+
 /* ---- The library ---- */
 .book-spines { stroke: var(--coral); stroke-width: 2; stroke-linecap: butt; }
 

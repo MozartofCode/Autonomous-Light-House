@@ -14,6 +14,7 @@
 .skin-deep { fill: var(--skin-deep); }
 .coat-sea { fill: var(--coat-sea); }
 .legs { fill: var(--ink-soft); }
+.chalk { fill: var(--fog); stroke: var(--ink-soft); stroke-width: 0.4; }
 .specs { fill: none; stroke: var(--fog); stroke-width: 0.8; }
 .book-cover { fill: var(--coat-sea); stroke: var(--ink-soft); stroke-width: 0.6; }
 .hair-dark { fill: var(--ink); }
