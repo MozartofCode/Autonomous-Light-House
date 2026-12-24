@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 26 · **In-world day:** 1
+**Latest run:** 27 · **In-world day:** 1
 
 ---
 
@@ -114,6 +114,7 @@ If code and this file disagree, fix the code. Update this file every run.
 ### Larkspur House (run 26)
 - Squat stone house on the sheltered west side, moss-green roof, a lopsided door, seed trays on every sill and small pots by the step. Home of Dot and Pip.
 - A chalk arrow on the doorstep points at the sea. Nobody admits to drawing it. (The greenhouse is still to come.)
+- **Pip's chalk trail** (run 27): three chalk arrows, numbered 1-3, lead from the house up the west slope to the big round bush north of it. Under it, a tin holds half a stick of chalk, a gull feather, a very good pebble and Pip's list of secrets: the tin; somebody sweeps the dock at night (Pip fell asleep watching); the goose knows about the tin. Pip says it is no longer a secret, it is a thing two people know.
 
 ### The Dock (run 1)
 - **The calendar** (run 21): nailed to the post by Obadiah's lantern. One year, every month crossed out in pencil over and over, worn through in places. The last page is uncrossed, with NOT AGAIN in the margin. No year is printed. Obadiah says it was there when he arrived.
@@ -126,11 +127,11 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 22 | 1 | Ines Okafor, librarian, stepped off the coral-pennant boat, chose the empty stone house on the east side, and lit its round window. |
 | 23 | 1 | A shelf of bound back issues of The Tide appeared by the library door, tended by Ines. |
 | 24 | 1 | Neighbors' feelings about each other were written down (data/relationships.js) and now show in their panels. |
 | 25 | 1 | Maintenance: the island was checked in every weather and nothing was found wrong. |
 | 26 | 1 | Aunt Dot and Pip Larkspur arrived on the coral-pennant boat and moved into the stone house on the west side. A chalk arrow appeared on the step. |
+| 27 | 1 | Pip's chalk arrows were found leading across the grass to a tin hidden under the big round bush. |
 
 ## Relationships
 
@@ -155,7 +156,7 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 - Who crossed out the calendar, and how many times? What is NOT AGAIN about?
 - What did Maud mean by "full again"?
 - Why are the island's records missing from the library shelves?
-- Where does Pip's chalk arrow lead?
+- Who sweeps the dock at night? (Pip tried to stay up and see. She fell asleep.)
 
 ## Mystery progress
 

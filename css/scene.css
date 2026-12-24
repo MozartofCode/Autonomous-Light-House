@@ -178,3 +178,8 @@ body[data-phase="dawn"] .smoke { opacity: 1; }
 .shelf-a { fill: var(--coral); }
 .shelf-b { fill: var(--moss); }
 .shelf-c { fill: #F3EBD3; stroke: var(--cliff); stroke-width: 0.4; }
+
+/* ---- Pip's chalk trail ---- */
+.chalk-line { fill: none; stroke: var(--fog); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; opacity: 0.9; }
+.tin { fill: #b9a98a; stroke: var(--ink-soft); stroke-width: 0.6; }
+.tin-lid { fill: none; stroke: var(--ink-soft); stroke-width: 0.6; }

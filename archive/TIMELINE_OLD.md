@@ -25,3 +25,4 @@ Moved from TOWN_BIBLE.md. Still canon.
 | 19 | 1 | A lost-and-found crate appeared on the dock, with a ledger of what Admiral has taken. One tag came home. |
 | 20 | 1 | Maintenance: the island's writing was reread. The Bible gained the shed and the boat's real passenger list; nothing new arrived. |
 | 21 | 1 | A well-worn calendar for one year turned up nailed to the dock post: every month crossed out many times, the last page marked NOT AGAIN. |
+| 22 | 1 | Ines Okafor, librarian, stepped off the coral-pennant boat, chose the empty stone house on the east side, and lit its round window. |

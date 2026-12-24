@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 26, day: 1 };
+LR.world = { run: 27, day: 1 };
 
 LR.events = [
   {

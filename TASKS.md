@@ -22,7 +22,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] Relationship lines: who likes whom, and why
 - [x] 🔧 Maintenance (run 25: loads and click-through clean in clear/rain/fog at phone width)
 - [x] Pip and Aunt Dot arrive
-- [ ] Chalk arrows that lead to a hidden spot
+- [x] Chalk arrows that lead to a hidden spot (run 27)
 - [ ] The greenhouse, with a lemon seedling that grows across runs
 - [ ] 🔧 Maintenance
 
