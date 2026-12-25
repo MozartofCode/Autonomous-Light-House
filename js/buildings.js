@@ -122,6 +122,17 @@ window.LR = window.LR || {};
       S("circle", { cx: 586, cy: 461.5, r: 1.3, "class": "handle" }, g);
     },
 
+    greenhouse: function (g) {
+      S("ellipse", { cx: 324, cy: 507, rx: 30, ry: 4.5, "class": "shadow" }, g);
+      // A greenhouse of mismatched window panes on a low stone footing.
+      S("rect", { x: 300, y: 500, width: 48, height: 6, rx: 1, "class": "stone-dark" }, g);
+      S("path", { d: "M 302 500 V 482 L 324 470 L 346 482 V 500 Z", "class": "glass" }, g);
+      S("path", { d: "M 302 482 H 346 M 313 500 V 476 M 324 500 V 470 M 335 500 V 476 M 302 491 H 346", "class": "glass-bar" }, g);
+      S("path", { d: "M 307 484 h 5 v 6 h -5 Z M 337 493 h 7 v 6 h -7 Z M 315 472 l 7 -3 v 6 h -7 Z", "class": "glass-warm" }, g);
+      S("rect", { x: 319, y: 489, width: 10, height: 11, rx: 1, "class": "wood" }, g);
+      LR.lemonSeedling(g, 324, 499);
+    },
+
     larkspur: function (g) {
       S("ellipse", { cx: 297, cy: 424, rx: 32, ry: 5, "class": "shadow" }, g);
       // A squat stone house with a moss roof, a lopsided door and pots by the step.

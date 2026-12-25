@@ -70,5 +70,16 @@ LR.newspaper.items.push(
         "Pip would like it known that the goose was not consulted, and also that she knew.",
       residents: ["pip", "admiral"],
       places: ["larkspur"]
+    },
+    {
+      id: "tide-028",
+      run: 28,
+      day: 1,
+      headline: "Forty-One Windows, One Pip",
+      body:
+        "A greenhouse has appeared south of Larkspur House, built of windows that never agreed on a size. Inside is a single pot holding a single lemon pip. " +
+        "Aunt Dot asks visitors not to stare at it, as it is shy. The Tide notes that she stared at it for most of the afternoon.",
+      residents: ["dot", "pip"],
+      places: ["greenhouse"]
     }
 );

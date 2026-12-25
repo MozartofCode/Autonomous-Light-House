@@ -23,7 +23,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] 🔧 Maintenance (run 25: loads and click-through clean in clear/rain/fog at phone width)
 - [x] Pip and Aunt Dot arrive
 - [x] Chalk arrows that lead to a hidden spot (run 27)
-- [ ] The greenhouse, with a lemon seedling that grows across runs
+- [x] The greenhouse, with a lemon seedling that grows across runs (run 28)
 - [ ] 🔧 Maintenance
 
 ## Chapter 4: Time

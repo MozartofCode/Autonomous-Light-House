@@ -100,6 +100,20 @@ LR.places = [
     ]
   },
   {
+    id: "greenhouse",
+    name: "The Greenhouse",
+    opened: 28,
+    label: [324, 524],
+    spots: [[290, 512], [358, 514]],
+    description:
+      "A small greenhouse of salvaged window panes, south of Larkspur House and out of the worst of the wind. " +
+      "Aunt Dot built it from forty-one windows that nobody on the island was using. Not one of them matches.",
+    notes: [
+      "Forty-one windows, and Dot can tell you where each one came from. She will not, unless asked twice.",
+      "In the middle, on the best shelf, sits one pot with a lemon pip in it."
+    ]
+  },
+  {
     id: "dock",
     name: "The Dock",
     opened: 1,

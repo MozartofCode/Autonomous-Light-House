@@ -84,6 +84,8 @@ window.LR = window.LR || {};
       var notes = el("ul", "notes", "", body);
       p.notes.forEach(function (t) { el("li", "", t, notes); });
     }
+    // Other scripts can add to a place's panel: LR.panel.extras.placeid = function (body, helpers)
+    if (LR.panel.extras[p.id]) LR.panel.extras[p.id](body, { el: el, link: link });
   }
 
   function mark(kind, id) {
@@ -128,6 +130,7 @@ window.LR = window.LR || {};
   LR.panel = {
     // Other scripts add their own kinds of panel: kinds.name = function (body, id, helpers)
     kinds: {},
+    extras: {},
     open: open,
     close: close,
     init: function (map) {

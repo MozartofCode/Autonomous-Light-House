@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 27 · **In-world day:** 1
+**Latest run:** 28 · **In-world day:** 1
 
 ---
 
@@ -113,8 +113,12 @@ If code and this file disagree, fix the code. Update this file every run.
 
 ### Larkspur House (run 26)
 - Squat stone house on the sheltered west side, moss-green roof, a lopsided door, seed trays on every sill and small pots by the step. Home of Dot and Pip.
-- A chalk arrow on the doorstep points at the sea. Nobody admits to drawing it. (The greenhouse is still to come.)
+- A chalk arrow on the doorstep points at the sea. Nobody admits to drawing it. 
 - **Pip's chalk trail** (run 27): three chalk arrows, numbered 1-3, lead from the house up the west slope to the big round bush north of it. Under it, a tin holds half a stick of chalk, a gull feather, a very good pebble and Pip's list of secrets: the tin; somebody sweeps the dock at night (Pip fell asleep watching); the goose knows about the tin. Pip says it is no longer a secret, it is a thing two people know.
+
+### The Greenhouse (run 28)
+- Small greenhouse of forty-one mismatched windows, south of Larkspur House, on a low stone footing. Dot works there by day.
+- One pot on the best shelf holds the stubborn lemon pip. **The seedling grows across runs** (stages in `data/lemon.js`: run 28 pip, 30 first shoot, 34 two leaves, 40 proper seedling, 50 eight leaves). Never shrink it.
 
 ### The Dock (run 1)
 - **The calendar** (run 21): nailed to the post by Obadiah's lantern. One year, every month crossed out in pencil over and over, worn through in places. The last page is uncrossed, with NOT AGAIN in the margin. No year is printed. Obadiah says it was there when he arrived.
@@ -127,18 +131,18 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 23 | 1 | A shelf of bound back issues of The Tide appeared by the library door, tended by Ines. |
 | 24 | 1 | Neighbors' feelings about each other were written down (data/relationships.js) and now show in their panels. |
 | 25 | 1 | Maintenance: the island was checked in every weather and nothing was found wrong. |
 | 26 | 1 | Aunt Dot and Pip Larkspur arrived on the coral-pennant boat and moved into the stone house on the west side. A chalk arrow appeared on the step. |
 | 27 | 1 | Pip's chalk arrows were found leading across the grass to a tin hidden under the big round bush. |
+| 28 | 1 | Aunt Dot built a greenhouse of forty-one mismatched windows south of Larkspur House and planted a lemon pip in it. |
 
 ## Relationships
 
 - Marisol and Obadiah: he carried her flour sack unasked.
 - Tobias and Obadiah: Obadiah lent him the bucket. Tobias says it was a loan; Obadiah says it was always the dock's.
 - Daily rounds: Wren dock (dawn), lighthouse (day), dock (dusk), cottage (night). Marisol bakery, except the dock at dusk. Obadiah never leaves the dock, at any hour.
-- Dot and Pip: devoted. Dot and Marisol trade mint for loaves (fond). Pip is suspicious of Admiral, who stared at the chalk.
+- Dot and Pip: devoted. Dot now works in the greenhouse by day. Dot and Marisol trade mint for loaves (fond). Pip is suspicious of Admiral, who stared at the chalk.
 - Ines and Marisol: Ines trades borrowed cookbooks for warm loaves. Ines and Obadiah: he carried her crate of books and did not ask what was in the last one.
 - Wren and Obadiah: just met. He seems to know more about her than she does about him.
 - Feelings, with reasons, live in `data/relationships.js` and show in each panel. Highlights: Tobias and Admiral are rivals (the gull started it); Wren has forgiven Admiral for the pencil and sketches with a stub; Obadiah is careful around Ines because she reads the last page first; Admiral tolerates Obadiah because he keeps the ledger and does not argue.
@@ -156,6 +160,7 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 - Who crossed out the calendar, and how many times? What is NOT AGAIN about?
 - What did Maud mean by "full again"?
 - Why are the island's records missing from the library shelves?
+- Where did Dot get the lemon pip she will not discuss?
 - Who sweeps the dock at night? (Pip tried to stay up and see. She fell asleep.)
 
 ## Mystery progress

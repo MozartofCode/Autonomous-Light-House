@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 27, day: 1 };
+LR.world = { run: 28, day: 1 };
 
 LR.events = [
   {
@@ -197,5 +197,15 @@ LR.events = [
       "They chose a squat stone house on the sheltered west side. By dusk there was a chalk arrow on the doorstep, and nobody would say who had drawn it.",
     residents: ["pip", "dot", "obadiah"],
     places: ["dock", "larkspur"]
+  }
+  ,{
+    id: "greenhouse-built",
+    run: 28,
+    day: 1,
+    text:
+      "Aunt Dot built a greenhouse south of Larkspur House out of forty-one windows nobody was using. None of them match. " +
+      "On the best shelf she set one pot with one lemon pip in it, and told it the wind was from the west.",
+    residents: ["dot", "pip"],
+    places: ["greenhouse", "larkspur"]
   }
 ];

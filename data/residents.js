@@ -254,7 +254,7 @@ LR.residents = [
     friends: ["pip", "marisol"],
     routine: {
       dawn: ["larkspur", "Greeting the seed trays one by one, by name."],
-      day: ["larkspur", "Turning soil by the step, muttering to a seedling."],
+      day: ["greenhouse", "In the greenhouse, muttering encouragement at one very small pot."],
       dusk: ["bakery", "At the bakery, swapping a jar of mint for a warm loaf."],
       night: ["larkspur", "Draping a cloth over the pots, telling them it is only for tonight."]
     },

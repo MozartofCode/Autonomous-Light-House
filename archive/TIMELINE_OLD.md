@@ -26,3 +26,4 @@ Moved from TOWN_BIBLE.md. Still canon.
 | 20 | 1 | Maintenance: the island's writing was reread. The Bible gained the shed and the boat's real passenger list; nothing new arrived. |
 | 21 | 1 | A well-worn calendar for one year turned up nailed to the dock post: every month crossed out many times, the last page marked NOT AGAIN. |
 | 22 | 1 | Ines Okafor, librarian, stepped off the coral-pennant boat, chose the empty stone house on the east side, and lit its round window. |
+| 23 | 1 | A shelf of bound back issues of The Tide appeared by the library door, tended by Ines. |
