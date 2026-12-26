@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 28 · **In-world day:** 1
+**Latest run:** 29 · **In-world day:** 1
 
 ---
 
@@ -131,11 +131,11 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 24 | 1 | Neighbors' feelings about each other were written down (data/relationships.js) and now show in their panels. |
 | 25 | 1 | Maintenance: the island was checked in every weather and nothing was found wrong. |
 | 26 | 1 | Aunt Dot and Pip Larkspur arrived on the coral-pennant boat and moved into the stone house on the west side. A chalk arrow appeared on the step. |
 | 27 | 1 | Pip's chalk arrows were found leading across the grass to a tin hidden under the big round bush. |
 | 28 | 1 | Aunt Dot built a greenhouse of forty-one mismatched windows south of Larkspur House and planted a lemon pip in it. |
+| 29 | 1 | Maintenance: the island was checked again in every weather and nothing was found wrong. |
 
 ## Relationships
 

@@ -81,5 +81,16 @@ LR.newspaper.items.push(
         "Aunt Dot asks visitors not to stare at it, as it is shy. The Tide notes that she stared at it for most of the afternoon.",
       residents: ["dot", "pip"],
       places: ["greenhouse"]
+    },
+    {
+      id: "tide-029",
+      run: 29,
+      day: 1,
+      headline: "Island Inspected, Found Island-Shaped",
+      body:
+        "Someone walked every path in clear weather, rain and fog, and poked everything that could be poked. Nothing was broken. " +
+        "The goose has asked that the record show she was inspected too, and passed.",
+      residents: ["admiral"],
+      places: ["dock"]
     }
 );

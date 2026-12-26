@@ -24,7 +24,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] Pip and Aunt Dot arrive
 - [x] Chalk arrows that lead to a hidden spot (run 27)
 - [x] The greenhouse, with a lemon seedling that grows across runs (run 28)
-- [ ] 🔧 Maintenance
+- [x] 🔧 Maintenance (run 29: clear/rain/fog clean at phone width)
 
 ## Chapter 4: Time
 - [ ] Hollis arrives and the clock tower appears, stopped

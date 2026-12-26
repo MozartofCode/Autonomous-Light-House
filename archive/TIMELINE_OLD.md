@@ -27,3 +27,4 @@ Moved from TOWN_BIBLE.md. Still canon.
 | 21 | 1 | A well-worn calendar for one year turned up nailed to the dock post: every month crossed out many times, the last page marked NOT AGAIN. |
 | 22 | 1 | Ines Okafor, librarian, stepped off the coral-pennant boat, chose the empty stone house on the east side, and lit its round window. |
 | 23 | 1 | A shelf of bound back issues of The Tide appeared by the library door, tended by Ines. |
+| 24 | 1 | Neighbors' feelings about each other were written down (data/relationships.js) and now show in their panels. |
