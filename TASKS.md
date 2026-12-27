@@ -27,7 +27,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] 🔧 Maintenance (run 29: clear/rain/fog clean at phone width)
 
 ## Chapter 4: Time
-- [ ] Hollis arrives and the clock tower appears, stopped
+- [x] Hollis arrives and the clock tower appears, stopped (run 30)
 - [ ] **Clue 2:** the clock will not pass a certain minute
 - [ ] Seasons
 - [ ] 🔧 Maintenance

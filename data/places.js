@@ -114,6 +114,20 @@ LR.places = [
     ]
   },
   {
+    id: "clocktower",
+    name: "The Clock Tower",
+    opened: 30,
+    label: [366, 322],
+    spots: [[342, 304], [392, 306]],
+    description:
+      "A narrow stone tower on the north-west slope, with a pointed coral roof and a round clock face. " +
+      "Both hands are stopped. Nobody can say when the tower was built, or why nobody noticed it before.",
+    notes: [
+      "The hands are stopped at the same minute, and Hollis will not say which. He says it is rude to read someone else's stopped clock.",
+      "There is a small door at the foot, and a key hangs on a nail beside it. It fits."
+    ]
+  },
+  {
     id: "dock",
     name: "The Dock",
     opened: 1,

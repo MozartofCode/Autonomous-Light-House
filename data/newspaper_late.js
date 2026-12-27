@@ -93,4 +93,15 @@ LR.newspaper.items.push(
       residents: ["admiral"],
       places: ["dock"]
     }
+    ,{
+      id: "tide-030",
+      run: 30,
+      day: 1,
+      headline: "Tower Has Been Here All Along, Says Clockmaker",
+      body:
+        "A new arrival, Hollis Vane, arrived four minutes early and has already found a clock tower on the north-west slope that residents swear was not there on Tuesday. " +
+        "Its hands are stopped. He says he does not mind; he has always liked a clock that is honest about it.",
+      residents: ["hollis"],
+      places: ["clocktower"]
+    }
 );

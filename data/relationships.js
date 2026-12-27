@@ -27,5 +27,8 @@ LR.relationships = [
   { from: "pip", to: "admiral", feeling: "suspicious of", why: "Admiral stared at the chalk for a full minute. Pip is hiding it now." },
   { from: "dot", to: "marisol", feeling: "fond of", why: "Marisol trades warm loaves for mint, and has promised the first lemon to Gerald." },
   { from: "marisol", to: "dot", feeling: "fond of", why: "Dot is the first person to compliment the crust and the cardamom in the same breath." },
+  { from: "hollis", to: "obadiah", feeling: "puzzled by", why: "Obadiah is the only person on the island who looked at the stopped clock and did not ask what time it was." },
+  { from: "obadiah", to: "hollis", feeling: "glad of", why: "A clockmaker is exactly who a tower like that needs. He says that is all it is." },
+  { from: "hollis", to: "marisol", feeling: "hopeful about", why: "Marisol has promised to name a loaf after the tower, and he plans to arrive for it four minutes early." },
   { from: "admiral", to: "obadiah", feeling: "tolerates", why: "He keeps the ledger and does not argue. She respects an officer who does not argue." }
 ];

@@ -18,6 +18,9 @@
 .specs { fill: none; stroke: var(--fog); stroke-width: 0.8; }
 .book-cover { fill: var(--coat-sea); stroke: var(--ink-soft); stroke-width: 0.6; }
 .hair-dark { fill: var(--ink); }
+.hair-grey { fill: #A9B1B0; }
+.loupe { fill: none; stroke: #C9983F; stroke-width: 1; }
+.loupe-brass { fill: #C9983F; stroke: #C9983F; stroke-width: 0.8; stroke-linecap: round; }
 .crust { fill: #C98B4A; }
 .hat-wool { fill: #C9604A; }
 .hat-band { fill: #E9D8B8; }

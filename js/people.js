@@ -37,6 +37,10 @@ window.LR = window.LR || {};
       S("path", { d: "M -6 -29 Q -5 -35.5 0 -35.5 Q 5 -35.5 6 -29 Z", "class": "hat-wool" }, g);
       S("path", { d: "M -11 -29 Q 0 -26.5 11 -29", "class": "cap-brim" }, g);
     },
+    loupe: function (g) {
+      S("path", { d: "M -6 -27 Q -6.5 -34.5 0 -34.5 Q 6.5 -34.5 6 -27 Q 3 -31.5 0 -31.5 Q -3 -31.5 -6 -27 Z", "class": "hair-grey" }, g);
+      S("circle", { cx: 3, cy: -28.5, r: 2.2, "class": "loupe" }, g);
+    },
     "cap-beard": function (g) {
       S("path", { d: "M -5 -26 Q 0 -17 5 -26 Q 3 -22.5 0 -22.5 Q -3 -22.5 -5 -26 Z", "class": "beard" }, g);
       S("path", { d: "M -6.2 -29.5 Q 0 -37 6.2 -29.5 Z", "class": "coat-sea" }, g);
@@ -59,6 +63,11 @@ window.LR = window.LR || {};
       S("ellipse", { cx: 10, cy: -10, rx: 6, ry: 3.2, "class": "crust" }, g);
       S("ellipse", { cx: 10, cy: -13, rx: 4.5, ry: 2.6, "class": "crust" }, g);
       S("path", { d: "M 8 -13.5 l 1.5 1.5 M 11 -13.5 l 1.5 1.5", "class": "strap" }, g);
+    },
+    gear: function (g) {
+      S("circle", { cx: 9, cy: -12, r: 3.6, "class": "loupe-brass" }, g);
+      S("circle", { cx: 9, cy: -12, r: 1.2, "class": "legs" }, g);
+      S("path", { d: "M 9 -16 v 1.4 M 9 -8 v -1.4 M 5 -12 h 1.4 M 13 -12 h -1.4", "class": "loupe-brass" }, g);
     },
     book: function (g) {
       S("rect", { x: 5, y: -17, width: 8, height: 10, rx: 1, "class": "book-cover" }, g);

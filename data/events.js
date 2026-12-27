@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 29, day: 1 };
+LR.world = { run: 30, day: 1 };
 
 LR.events = [
   {
@@ -207,5 +207,15 @@ LR.events = [
       "On the best shelf she set one pot with one lemon pip in it, and told it the wind was from the west.",
     residents: ["dot", "pip"],
     places: ["greenhouse", "larkspur"]
+  }
+  ,{
+    id: "hollis-arrives",
+    run: 30,
+    day: 1,
+    text:
+      "The coral-pennant boat came in a sixth time. Hollis Vane, clockmaker, stepped off four minutes before it touched the dock. " +
+      "He walked up the island to a tower nobody had mentioned, looked at its stopped clock face and said, \"Ah. There you are.\"",
+    residents: ["hollis", "obadiah"],
+    places: ["dock", "clocktower"]
   }
 ];

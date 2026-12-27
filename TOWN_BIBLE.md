@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 29 · **In-world day:** 1
+**Latest run:** 30 · **In-world day:** 1
 
 ---
 
@@ -74,8 +74,15 @@ If code and this file disagree, fix the code. Update this file every run.
 - Home: Larkspur House. Dusk at the bakery, swapping mint for loaves. Fond of Marisol.
 - Things she has said: "Lemons are not delicate. They are particular." "Good morning, you lot. The wind is from the west."
 
+### Hollis Vane — clockmaker (arrived run 30)
+- Deep brown skin, short grey hair, a brass loupe, a sea-blue coat. Has mended the clocks of five towns and been late to none.
+- Arrived on the coral-pennant boat with a roll of tools and a pocket watch that runs four minutes fast on purpose.
+- Wants to fix the stopped tower clock. Is always four minutes early.
+- Home: the clock tower. Dusk at the library, reading about clocks. Friendly with Obadiah (who did not ask him the time) and Marisol (a loaf for the tower).
+- Things he has said: "I am not early. Everyone else is four minutes late, and I am being polite about it." "Do not wind it for me."
+
 ### The boat (run 7)
-- A small wooden boat with a coral stripe and a coral pennant comes in from the south-east, ties up east of the dock for a while, then leaves. It has brought Marisol (run 9), Tobias (run 13), Admiral (run 18), Ines (run 22), and Pip and Dot (run 26), and otherwise carries no passengers. Obadiah greets it like a neighbour and will not say whose it is.
+- A small wooden boat with a coral stripe and a coral pennant comes in from the south-east, ties up east of the dock for a while, then leaves. It has brought Marisol (run 9), Tobias (run 13), Admiral (run 18), Ines (run 22), Pip and Dot (run 26), and Hollis (run 30), and otherwise carries no passengers. Obadiah greets it like a neighbour and will not say whose it is.
 
 ### Obadiah Penn — ferryman (here before the story starts)
 - Very old. Has rowed the ferry longer than anyone can say. Coat with many patches, a cap, a white beard.
@@ -120,6 +127,9 @@ If code and this file disagree, fix the code. Update this file every run.
 - Small greenhouse of forty-one mismatched windows, south of Larkspur House, on a low stone footing. Dot works there by day.
 - One pot on the best shelf holds the stubborn lemon pip. **The seedling grows across runs** (stages in `data/lemon.js`: run 28 pip, 30 first shoot, 34 two leaves, 40 proper seedling, 50 eight leaves). Never shrink it.
 
+### The Clock Tower (run 30)
+- Narrow stone tower on the north-west slope, pointed coral roof, round clock face. Both hands are stopped at the same minute; Hollis will not say which (clue 2 will deal with it). Nobody noticed it before Hollis did. A key on a nail by the door fits.
+
 ### The Dock (run 1)
 - **The calendar** (run 21): nailed to the post by Obadiah's lantern. One year, every month crossed out in pencil over and over, worn through in places. The last page is uncrossed, with NOT AGAIN in the margin. No year is printed. Obadiah says it was there when he arrived.
 - Old silver-grey boards on old posts. Half the mooring rings are rusted shut.
@@ -131,11 +141,11 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 25 | 1 | Maintenance: the island was checked in every weather and nothing was found wrong. |
 | 26 | 1 | Aunt Dot and Pip Larkspur arrived on the coral-pennant boat and moved into the stone house on the west side. A chalk arrow appeared on the step. |
 | 27 | 1 | Pip's chalk arrows were found leading across the grass to a tin hidden under the big round bush. |
 | 28 | 1 | Aunt Dot built a greenhouse of forty-one mismatched windows south of Larkspur House and planted a lemon pip in it. |
 | 29 | 1 | Maintenance: the island was checked again in every weather and nothing was found wrong. |
+| 30 | 1 | Hollis Vane, clockmaker, arrived four minutes early. A clock tower stood on the north-west slope, its hands stopped. |
 
 ## Relationships
 
@@ -161,6 +171,7 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 - What did Maud mean by "full again"?
 - Why are the island's records missing from the library shelves?
 - Where did Dot get the lemon pip she will not discuss?
+- Why did nobody notice the clock tower before Hollis arrived? What minute is it stopped at?
 - Who sweeps the dock at night? (Pip tried to stay up and see. She fell asleep.)
 
 ## Mystery progress

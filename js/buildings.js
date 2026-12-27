@@ -122,6 +122,19 @@ window.LR = window.LR || {};
       S("circle", { cx: 586, cy: 461.5, r: 1.3, "class": "handle" }, g);
     },
 
+    clocktower: function (g) {
+      S("ellipse", { cx: 366, cy: 306, rx: 24, ry: 4.5, "class": "shadow" }, g);
+      // A narrow stone tower with a round clock face. The hands are stopped.
+      S("rect", { x: 354, y: 252, width: 24, height: 52, rx: 1.5, "class": "stone" }, g);
+      S("path", { d: "M 350 255 L 366 230 L 382 255 Z", "class": "roof" }, g);
+      S("path", { d: "M 350 255 L 382 255", "class": "roof-edge" }, g);
+      S("circle", { cx: 366, cy: 270, r: 8.5, "class": "clock-face" }, g);
+      S("path", { d: "M 366 270 V 264 M 366 270 L 371 273", "class": "clock-hand" }, g);
+      S("path", { d: "M 366 262 v 1.5 M 366 276.5 v 1.5 M 358 270 h 1.5 M 372.5 270 h 1.5", "class": "clock-hand" }, g);
+      S("rect", { x: 361, y: 288, width: 10, height: 16, rx: 5, "class": "wood" }, g);
+      S("path", { d: "M 375 292 v 4", "class": "handle" }, g);
+    },
+
     greenhouse: function (g) {
       S("ellipse", { cx: 324, cy: 507, rx: 30, ry: 4.5, "class": "shadow" }, g);
       // A greenhouse of mismatched window panes on a low stone footing.

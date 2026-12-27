@@ -69,7 +69,7 @@ LR.residents = [
       "\"What year is it? A good one, so far.\"",
       "\"Mind the third board. It has opinions.\""
     ],
-    friends: ["wren", "marisol", "tobias", "ines"],
+    friends: ["wren", "marisol", "tobias", "ines", "hollis"],
     routine: {
       dawn: ["dock", "Already at the end of the dock, as if he never left it."],
       day: ["dock", "Sweeping a board that was already clean."],
@@ -100,7 +100,7 @@ LR.residents = [
       "\"An island this green and not one bakery? Someone has been wasting the mornings.\"",
       "\"Give me a chimney and a week.\""
     ],
-    friends: ["obadiah", "ines", "dot"],
+    friends: ["obadiah", "ines", "dot", "hollis"],
     routine: {
       dawn: ["bakery", "Lighting the oven in the dark; the chimney is already smoking."],
       day: ["bakery", "Shaping dough in the doorway, flour on her cheek."],
@@ -201,6 +201,37 @@ LR.residents = [
       night: ["library", "Reading by a lamp in the round window, last page first."]
     },
     look: { skin: "deep", coat: "fog", hair: "crop-glasses", carry: "book" }
+  }
+  ,{
+    id: "hollis",
+    name: "Hollis Vane",
+    role: "Clockmaker, newly arrived",
+    arrived: 30,
+    home: "clocktower",
+    location: "clocktower",
+    wants: "To fix the stopped tower clock.",
+    quirk: "Is always four minutes early.",
+    today:
+      "Standing at the foot of the tower with his head tipped back, " +
+      "listening to a clock that is not ticking.",
+    about: [
+      "Hollis Vane has mended the clocks of five towns and never once been late to any of them. " +
+      "He believes a stopped clock is not broken, only waiting for someone to ask it properly.",
+      "He arrived on the coral-pennant boat with a roll of tools, a brass loupe and a pocket watch that runs four minutes fast on purpose."
+    ],
+    sayings: [
+      "\"I am not early. Everyone else is four minutes late, and I am being polite about it.\"",
+      "\"A stopped clock is right twice a day. This one is right once, and it will not say when.\"",
+      "\"Do not wind it for me. I want to hear what it does on its own.\""
+    ],
+    friends: ["obadiah", "marisol"],
+    routine: {
+      dawn: ["clocktower", "Arriving at the tower before anyone has opened it."],
+      day: ["clocktower", "Up a ladder with a loupe, frowning kindly at a gear."],
+      dusk: ["library", "At the library, reading about clocks four minutes before Ines opens the shelf."],
+      night: ["clocktower", "Sitting at the tower door with his pocket watch, comparing it to nothing."]
+    },
+    look: { skin: "deep", coat: "sea", hair: "loupe", carry: "gear" }
   }
   ,{
     id: "pip",
