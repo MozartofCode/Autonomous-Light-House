@@ -129,7 +129,7 @@ window.LR = window.LR || {};
       S("path", { d: "M 350 255 L 366 230 L 382 255 Z", "class": "roof" }, g);
       S("path", { d: "M 350 255 L 382 255", "class": "roof-edge" }, g);
       S("circle", { cx: 366, cy: 270, r: 8.5, "class": "clock-face" }, g);
-      S("path", { d: "M 366 270 V 264 M 366 270 L 371 273", "class": "clock-hand" }, g);
+      S("path", { d: "M 366 270 L 365.4 263.5 M 366 270 L 365.9 266", "class": "clock-hand" }, g);
       S("path", { d: "M 366 262 v 1.5 M 366 276.5 v 1.5 M 358 270 h 1.5 M 372.5 270 h 1.5", "class": "clock-hand" }, g);
       S("rect", { x: 361, y: 288, width: 10, height: 16, rx: 5, "class": "wood" }, g);
       S("path", { d: "M 375 292 v 4", "class": "handle" }, g);

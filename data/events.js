@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 30, day: 1 };
+LR.world = { run: 31, day: 1 };
 
 LR.events = [
   {
@@ -217,5 +217,15 @@ LR.events = [
       "He walked up the island to a tower nobody had mentioned, looked at its stopped clock face and said, \"Ah. There you are.\"",
     residents: ["hollis", "obadiah"],
     places: ["dock", "clocktower"]
+  }
+  ,{
+    id: "clock-wont-pass",
+    run: 31,
+    day: 1,
+    text:
+      "Hollis wound the tower clock and watched both hands climb to a minute before twelve and stop. He pushed them past. They came back. " +
+      "He wrote it all in a logbook and left it on the step, and Obadiah, passing, said it was a good clock.",
+    residents: ["hollis", "obadiah"],
+    places: ["clocktower"]
   }
 ];

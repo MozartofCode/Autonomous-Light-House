@@ -104,4 +104,15 @@ LR.newspaper.items.push(
       residents: ["hollis"],
       places: ["clocktower"]
     }
+    ,{
+      id: "tide-031",
+      run: 31,
+      day: 1,
+      headline: "Clock Will Go Round, Will Not Go Past",
+      body:
+        "The tower clock runs sweetly up to 11:59 and then declines to continue. Hollis Vane has tried a feather, a wedge and a stern look. " +
+        "His logbook is on the step for anyone who wants it. The Tide asks only: what is it waiting for?",
+      residents: ["hollis"],
+      places: ["clocktower"]
+    }
 );

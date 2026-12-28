@@ -124,7 +124,8 @@ LR.places = [
       "Both hands are stopped. Nobody can say when the tower was built, or why nobody noticed it before.",
     notes: [
       "The hands are stopped at the same minute, and Hollis will not say which. He says it is rude to read someone else's stopped clock.",
-      "There is a small door at the foot, and a key hangs on a nail beside it. It fits."
+      "There is a small door at the foot, and a key hangs on a nail beside it. It fits.",
+      "A logbook lies on the step, weighed down by a pebble. It says the clock will go all the way round to 11:59 and no further."
     ]
   },
   {

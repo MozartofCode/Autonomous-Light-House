@@ -40,5 +40,21 @@ LR.documents = [
       "The last page is different. Its days are not crossed out. In the margin, in small careful capitals: NOT AGAIN.",
       "Nothing on it says which year it is."
     ]
+  },
+  {
+    id: "tower-logbook",
+    found: 31,
+    place: "clocktower",
+    at: [392, 318],
+    title: "A clockmaker's logbook",
+    byline: "Hollis Vane, in very neat pencil",
+    text: [
+      "Tower clock. Movement sound. Gears clean, oiled, true. Nothing broken. Nothing worn. That is the first thing wrong.",
+      "Wound it at nine. Both hands crept up to the top of the dial and stopped at a minute before twelve. 11:59, to be exact, and I am always exact.",
+      "Nudged it past with a feather. It slid back. Held it past with a wedge. The wedge came out, politely. Took the hands off and put them on again, and they sat down at 11:59 like cats on a warm step.",
+      "Tried again at noon, and at midnight. It will go all the way round to 11:59, and no further. Every time. It does not feel like a fault. It feels like a decision.",
+      "Asked Obadiah whether he knew anything about it. He said, \"A good clock, that.\" He did not say which year it was. I did not ask.",
+      "I have fixed clocks in five towns. This is the first that did not want fixing."
+    ]
   }
 ];

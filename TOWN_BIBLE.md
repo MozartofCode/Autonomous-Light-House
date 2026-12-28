@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 30 · **In-world day:** 1
+**Latest run:** 31 · **In-world day:** 1
 
 ---
 
@@ -128,7 +128,8 @@ If code and this file disagree, fix the code. Update this file every run.
 - One pot on the best shelf holds the stubborn lemon pip. **The seedling grows across runs** (stages in `data/lemon.js`: run 28 pip, 30 first shoot, 34 two leaves, 40 proper seedling, 50 eight leaves). Never shrink it.
 
 ### The Clock Tower (run 30)
-- Narrow stone tower on the north-west slope, pointed coral roof, round clock face. Both hands are stopped at the same minute; Hollis will not say which (clue 2 will deal with it). Nobody noticed it before Hollis did. A key on a nail by the door fits.
+- Narrow stone tower on the north-west slope, pointed coral roof, round clock face. Both hands are stopped together just before 12. Nobody noticed it before Hollis did. A key on a nail by the door fits.
+- **Hollis's logbook** (run 31): on the step under a pebble. The movement is sound, yet the clock runs to **11:59** and no further; feathers, wedges and refitted hands all fail. "It feels like a decision." Obadiah only said, "A good clock, that."
 
 ### The Dock (run 1)
 - **The calendar** (run 21): nailed to the post by Obadiah's lantern. One year, every month crossed out in pencil over and over, worn through in places. The last page is uncrossed, with NOT AGAIN in the margin. No year is printed. Obadiah says it was there when he arrived.
@@ -141,11 +142,11 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 26 | 1 | Aunt Dot and Pip Larkspur arrived on the coral-pennant boat and moved into the stone house on the west side. A chalk arrow appeared on the step. |
 | 27 | 1 | Pip's chalk arrows were found leading across the grass to a tin hidden under the big round bush. |
 | 28 | 1 | Aunt Dot built a greenhouse of forty-one mismatched windows south of Larkspur House and planted a lemon pip in it. |
 | 29 | 1 | Maintenance: the island was checked again in every weather and nothing was found wrong. |
 | 30 | 1 | Hollis Vane, clockmaker, arrived four minutes early. A clock tower stood on the north-west slope, its hands stopped. |
+| 31 | 1 | Hollis found the tower clock will run to 11:59 and no further, and left his logbook on the step. |
 
 ## Relationships
 
@@ -171,9 +172,10 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 - What did Maud mean by "full again"?
 - Why are the island's records missing from the library shelves?
 - Where did Dot get the lemon pip she will not discuss?
-- Why did nobody notice the clock tower before Hollis arrived? What minute is it stopped at?
+- Why did nobody notice the clock tower before Hollis arrived? What is the clock waiting for at 11:59?
 - Who sweeps the dock at night? (Pip tried to stay up and see. She fell asleep.)
 
 ## Mystery progress
 
-- Clue 1 (run 21): the crossed-out calendar on the dock post. Next clue no sooner than run 26.
+- Clue 1 (run 21): the crossed-out calendar on the dock post. 
+- Clue 2 (run 31): the tower clock will not pass 11:59 (Hollis's logbook). Next clue no sooner than run 36.
