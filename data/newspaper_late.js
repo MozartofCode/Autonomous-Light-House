@@ -115,4 +115,15 @@ LR.newspaper.items.push(
       residents: ["hollis"],
       places: ["clocktower"]
     }
+    ,{
+      id: "tide-032",
+      run: 32,
+      day: 1,
+      headline: "Island Notices the Time of Year",
+      body:
+        "The grass has begun to dress for the season, whichever one the visitor is standing in. Petals, leaves or frost may drift past, depending. " +
+        "Obadiah says the year is \"a good one, so far\" and declines to name which part.",
+      residents: ["obadiah"],
+      places: ["dock"]
+    }
 );

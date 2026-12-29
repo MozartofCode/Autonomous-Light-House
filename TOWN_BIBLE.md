@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 31 · **In-world day:** 1
+**Latest run:** 32 · **In-world day:** 1
 
 ---
 
@@ -16,6 +16,7 @@ If code and this file disagree, fix the code. Update this file every run.
 - **The Lanternrest Tide** is the island's newspaper. Anyone can read it (button in the corner). Nobody admits to writing it. One item per run, never removed.
 - Light follows the visitor's clock (stars appear only at dusk and night): dawn (5-7), day, dusk (18-21, coral sky), night (21-5, dark blue with stars). The lighthouse stays dark at all hours.
 - Weather is clear, fog or rain, changing every few hours (try `?weather=fog`). Fog drifts in soft bands; rain falls thin and slanted; bakery smoke thins in rain. The lighthouse stays dark in all of it.
+- **Seasons** (run 32): follow the visitor's date (try `?season=winter`). Spring has petals, summer is plain green, autumn turns the bushes amber, winter frosts the grass with drifting flakes. Same island, same year; Obadiah will not say which season it "really" is.
 - The lighthouse has been dark for nine years. The town emptied slowly after that, because boats stopped coming.
 
 ## Residents
@@ -142,11 +143,11 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 27 | 1 | Pip's chalk arrows were found leading across the grass to a tin hidden under the big round bush. |
 | 28 | 1 | Aunt Dot built a greenhouse of forty-one mismatched windows south of Larkspur House and planted a lemon pip in it. |
 | 29 | 1 | Maintenance: the island was checked again in every weather and nothing was found wrong. |
 | 30 | 1 | Hollis Vane, clockmaker, arrived four minutes early. A clock tower stood on the north-west slope, its hands stopped. |
 | 31 | 1 | Hollis found the tower clock will run to 11:59 and no further, and left his logbook on the step. |
+| 32 | 1 | The island began to follow the seasons: petals, leaves or frost drift past, and the grass changes shade. |
 
 ## Relationships
 

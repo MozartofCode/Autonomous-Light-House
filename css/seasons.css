@@ -1,0 +1,12 @@
+/* Season shades (js/seasons.js). Only shades of the island palette. */
+body[data-season="spring"] .grass-light { fill: #8FB083; opacity: 0.5; }
+body[data-season="autumn"] .grass { fill: #8A9560; }
+body[data-season="autumn"] .bush { fill: #B07A45; }
+body[data-season="autumn"] .bush-dark { fill: #8C5E38; }
+body[data-season="autumn"] .bush-light { fill: #D98A4B; }
+body[data-season="winter"] .grass { fill: #A9BDB0; }
+body[data-season="winter"] .grass-light { fill: #DCE3E1; opacity: 0.5; }
+body[data-season="winter"] .bush { fill: #5B7A5A; }
+.season-bit { opacity: 0.8; animation: seasondrift 12s linear infinite; }
+@keyframes seasondrift { from { transform: translate(-30px, -40px) rotate(0deg); opacity: 0; } 15% { opacity: 0.85; } to { transform: translate(40px, 60px) rotate(120deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .season-bit { animation: none; } }

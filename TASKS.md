@@ -29,7 +29,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 ## Chapter 4: Time
 - [x] Hollis arrives and the clock tower appears, stopped (run 30)
 - [x] **Clue 2:** the clock will not pass 11:59 (run 31)
-- [ ] Seasons
+- [x] Seasons (run 32)
 - [ ] 🔧 Maintenance
 - [ ] First festival: the Night of Small Lanterns
 - [ ] Market square with a rotating stall
