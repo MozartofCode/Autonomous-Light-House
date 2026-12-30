@@ -31,3 +31,4 @@ Moved from TOWN_BIBLE.md. Still canon.
 | 25 | 1 | Maintenance: the island was checked in every weather and nothing was found wrong. |
 | 26 | 1 | Aunt Dot and Pip Larkspur arrived on the coral-pennant boat and moved into the stone house on the west side. A chalk arrow appeared on the step. |
 | 27 | 1 | Pip's chalk arrows were found leading across the grass to a tin hidden under the big round bush. |
+| 28 | 1 | Aunt Dot built a greenhouse of forty-one mismatched windows south of Larkspur House and planted a lemon pip in it. |

@@ -30,7 +30,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] Hollis arrives and the clock tower appears, stopped (run 30)
 - [x] **Clue 2:** the clock will not pass 11:59 (run 31)
 - [x] Seasons (run 32)
-- [ ] 🔧 Maintenance
+- [x] 🔧 Maintenance (run 33: all seasons × weathers clean at phone width)
 - [ ] First festival: the Night of Small Lanterns
 - [ ] Market square with a rotating stall
 - [ ] Optional sound: waves, gulls and rain, off by default
@@ -40,11 +40,11 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [ ] Juniper arrives and opens the radio hut
 - [ ] A radio dial the visitor can tune
 - [ ] Bramble is seen at the lighthouse door
-- [ ] 🔧 Maintenance
+- [x] 🔧 Maintenance (run 33: all seasons × weathers clean at phone width)
 - [ ] **Clue 3:** Obadiah in an old photograph
 - [ ] Observatory and a night sky that changes
 - [ ] The cellar door, locked
-- [ ] 🔧 Maintenance
+- [x] 🔧 Maintenance (run 33: all seasons × weathers clean at phone width)
 
 ## The tide never runs out
 When fewer than five tasks remain, spend that run writing the next chapter: 12 tasks, with a theme, mixing

@@ -126,4 +126,15 @@ LR.newspaper.items.push(
       residents: ["obadiah"],
       places: ["dock"]
     }
+    ,{
+      id: "tide-033",
+      run: 33,
+      day: 1,
+      headline: "Island Inspected, Found Unbothered",
+      body:
+        "Someone walked every path in spring, summer, autumn and winter, in sun, fog and rain, and tapped everything that could be tapped. Nothing broke. " +
+        "Admiral is said to have watched the whole thing and filed no complaint, which the dock considers suspicious.",
+      residents: ["admiral"],
+      places: ["dock"]
+    }
 );
