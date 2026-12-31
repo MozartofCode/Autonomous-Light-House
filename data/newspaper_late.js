@@ -137,4 +137,15 @@ LR.newspaper.items.push(
       residents: ["admiral"],
       places: ["dock"]
     }
+    ,{
+      id: "tide-034",
+      run: 34,
+      day: 1,
+      headline: "Small Lanterns Set Afloat",
+      body:
+        "On the last night of each month, the island launches paper lanterns with a wish inside. Tap one on the water to read it. " +
+        "Obadiah's is only a date, crossed out. Admiral's is a honk, and it is understood.",
+      residents: ["obadiah", "admiral"],
+      places: ["dock"]
+    }
 );

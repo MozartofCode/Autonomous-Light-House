@@ -1,0 +1,9 @@
+/* The Night of Small Lanterns (js/lanterns.js). Lamp gold and roof coral only. */
+.lantern-body { fill: #F2B950; }
+.lantern-cap { fill: #D9715B; }
+.lantern-glow { fill: #F2B950; opacity: 0.28; }
+.lantern-ripple { fill: none; stroke: #DCE3E1; stroke-width: 0.8; opacity: 0.5; }
+.lantern-bob { animation: lanternbob 5s ease-in-out infinite; }
+.lantern:hover .lantern-glow, .lantern.selected .lantern-glow { opacity: 0.5; }
+@keyframes lanternbob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2.5px); } }
+@media (prefers-reduced-motion: reduce) { .lantern-bob { animation: none; } }

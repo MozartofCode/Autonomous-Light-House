@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 33, day: 1 };
+LR.world = { run: 34, day: 1 };
 
 LR.events = [
   {
@@ -227,5 +227,14 @@ LR.events = [
       "He wrote it all in a logbook and left it on the step, and Obadiah, passing, said it was a good clock.",
     residents: ["hollis", "obadiah"],
     places: ["clocktower"]
+  },{
+    id: "night-of-lanterns",
+    run: 34,
+    day: 1,
+    text:
+      "On the last night of the month, everyone wrote one wish on paper and set it afloat in a small lantern. " +
+      "Obadiah's said only a date, crossed out. Admiral's was one honk, and nobody had to translate it.",
+    residents: ["obadiah", "admiral", "wren"],
+    places: ["dock"]
   }
 ];

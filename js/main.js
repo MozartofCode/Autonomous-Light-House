@@ -18,6 +18,7 @@ window.LR = window.LR || {};
     if (LR.daylight) LR.daylight.draw(svg);
     if (LR.weather) LR.weather.draw(svg);
     if (LR.seasons) LR.seasons.draw(svg);
+    if (LR.lanternFest) LR.lanternFest.draw(svg);
     if (LR.panel) LR.panel.init(svg);
     if (LR.paper) LR.paper.init();
     var day = document.getElementById("day");

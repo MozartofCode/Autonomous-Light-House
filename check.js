@@ -168,6 +168,14 @@ for (const d of docs) {
   if (!Array.isArray(d.text) || !d.text.length) err(`${where} needs text`);
 }
 
+const lns = Array.isArray(LR.lanterns) ? LR.lanterns : [];
+dupes(lns.map((x) => x.id), "lantern id");
+for (const l of lns) {
+  needResident(l.by, `lantern ${l.id}`);
+  if (!Array.isArray(l.at) || l.at.length !== 2) err(`lantern ${l.id} needs at: [x, y]`);
+  if (!l.wish) err(`lantern ${l.id} needs a wish`);
+}
+
 const lf = (LR.lostfound && Array.isArray(LR.lostfound.items)) ? LR.lostfound.items : [];
 dupes(lf.map((x) => x.id), "lost-and-found id");
 for (const it of lf) {

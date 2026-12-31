@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 33 · **In-world day:** 1
+**Latest run:** 34 · **In-world day:** 1
 
 ---
 
@@ -17,6 +17,7 @@ If code and this file disagree, fix the code. Update this file every run.
 - Light follows the visitor's clock (stars appear only at dusk and night): dawn (5-7), day, dusk (18-21, coral sky), night (21-5, dark blue with stars). The lighthouse stays dark at all hours.
 - Weather is clear, fog or rain, changing every few hours (try `?weather=fog`). Fog drifts in soft bands; rain falls thin and slanted; bakery smoke thins in rain. The lighthouse stays dark in all of it.
 - **Seasons** (run 32): follow the visitor's date (try `?season=winter`). Spring has petals, summer is plain green, autumn turns the bushes amber, winter frosts the grass with drifting flakes. Same island, same year; Obadiah will not say which season it "really" is.
+- **The Night of Small Lanterns** (run 34): on the last night of every month, from dusk, residents set paper lanterns afloat, each with one wish (`data/lanterns.js`; try `?festival=on`). Obadiah's wish is a crossed-out date. The lighthouse stays dark through it.
 - The lighthouse has been dark for nine years. The town emptied slowly after that, because boats stopped coming.
 
 ## Residents
@@ -143,11 +144,11 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 29 | 1 | Maintenance: the island was checked again in every weather and nothing was found wrong. |
 | 30 | 1 | Hollis Vane, clockmaker, arrived four minutes early. A clock tower stood on the north-west slope, its hands stopped. |
 | 31 | 1 | Hollis found the tower clock will run to 11:59 and no further, and left his logbook on the step. |
 | 32 | 1 | The island began to follow the seasons: petals, leaves or frost drift past, and the grass changes shade. |
 | 33 | 1 | Maintenance: the island was checked in every season and weather and nothing was found wrong. |
+| 34 | 1 | The first Night of Small Lanterns: everyone wrote a wish and set it afloat. |
 
 ## Relationships
 
