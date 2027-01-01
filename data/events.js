@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 34, day: 1 };
+LR.world = { run: 35, day: 1 };
 
 LR.events = [
   {
@@ -236,5 +236,14 @@ LR.events = [
       "Obadiah's said only a date, crossed out. Admiral's was one honk, and nobody had to translate it.",
     residents: ["obadiah", "admiral", "wren"],
     places: ["dock"]
+  },{
+    id: "market-opens",
+    run: 35,
+    day: 1,
+    text:
+      "A cobbled square appeared between the bakery and the library, with one stall and one awning that had once been a sail. " +
+      "By the end of the week it had held six different stalls, and nobody could say who had set them up.",
+    residents: ["marisol", "dot", "tobias", "ines", "hollis", "pip", "admiral"],
+    places: ["market"]
   }
 ];

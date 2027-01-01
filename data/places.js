@@ -129,6 +129,21 @@ LR.places = [
     ]
   },
   {
+    id: "market",
+    name: "Market Square",
+    opened: 35,
+    label: [470, 476],
+    spots: [[486, 462], [514, 462]],
+    description:
+      "A small cobbled square in the middle of the island, where the footpath, the library track and the bakery lane almost meet. " +
+      "One stall stands in it, and it is never quite the same stall twice.",
+    notes: [
+      "A chalk line on the cobbles marks where the queue goes. Pip drew it. Nobody has queued yet.",
+      "The awning was a sail once. Obadiah says it was always the square's.",
+      "A different stall opens each day."
+    ]
+  },
+  {
     id: "dock",
     name: "The Dock",
     opened: 1,

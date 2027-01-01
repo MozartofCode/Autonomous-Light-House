@@ -161,6 +161,8 @@ window.LR = window.LR || {};
       });
     },
 
+    market: function (g) { LR.marketSquare(g); },
+
     dock: function (g) {
       // Posts first, so they peek out under the boards.
       [598, 626, 654, 690].forEach(function (y) {

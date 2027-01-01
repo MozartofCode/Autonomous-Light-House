@@ -147,5 +147,15 @@ LR.newspaper.items.push(
         "Obadiah's is only a date, crossed out. Admiral's is a honk, and it is understood.",
       residents: ["obadiah", "admiral"],
       places: ["dock"]
+    },{
+      id: "tide-035",
+      run: 35,
+      day: 1,
+      headline: "A Square, and a Stall That Changes",
+      body:
+        "Market Square opened between the bakery and the library. Each day a different stall stands in it: bread, seedlings, fish, books, repairs, chalk or found things. " +
+        "Admiral's stall is not for sale. Some of it is, technically, yours.",
+      residents: ["admiral", "marisol"],
+      places: ["market"]
     }
 );

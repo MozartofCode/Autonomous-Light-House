@@ -3,7 +3,7 @@
 Canon. Everything here is true on the island. Never contradict it; add to it.
 If code and this file disagree, fix the code. Update this file every run.
 
-**Latest run:** 34 · **In-world day:** 1
+**Latest run:** 35 · **In-world day:** 1
 
 ---
 
@@ -133,6 +133,10 @@ If code and this file disagree, fix the code. Update this file every run.
 - Narrow stone tower on the north-west slope, pointed coral roof, round clock face. Both hands are stopped together just before 12. Nobody noticed it before Hollis did. A key on a nail by the door fits.
 - **Hollis's logbook** (run 31): on the step under a pebble. The movement is sound, yet the clock runs to **11:59** and no further; feathers, wedges and refitted hands all fail. "It feels like a decision." Obadiah only said, "A good clock, that."
 
+### Market Square (run 35)
+- A small cobbled square in the middle of the island, between the bakery and the library. One stall stands in it; a different one opens each day of the week (try `?stall=2`): Marisol's named loaves, Dot's seedlings, Tobias's catch, Ines's book swap, Hollis's small repairs, Pip's chalk and secrets, Admiral's found things (not for sale).
+- The awning was a sail once. Obadiah says it was always the square's. Pip drew a queue line on the cobbles; nobody has queued yet.
+
 ### The Dock (run 1)
 - **The calendar** (run 21): nailed to the post by Obadiah's lantern. One year, every month crossed out in pencil over and over, worn through in places. The last page is uncrossed, with NOT AGAIN in the margin. No year is printed. Obadiah says it was there when he arrived.
 - Old silver-grey boards on old posts. Half the mooring rings are rusted shut.
@@ -144,11 +148,11 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 
 | Run | Day | What happened |
 |---|---|---|
-| 30 | 1 | Hollis Vane, clockmaker, arrived four minutes early. A clock tower stood on the north-west slope, its hands stopped. |
 | 31 | 1 | Hollis found the tower clock will run to 11:59 and no further, and left his logbook on the step. |
 | 32 | 1 | The island began to follow the seasons: petals, leaves or frost drift past, and the grass changes shade. |
 | 33 | 1 | Maintenance: the island was checked in every season and weather and nothing was found wrong. |
 | 34 | 1 | The first Night of Small Lanterns: everyone wrote a wish and set it afloat. |
+| 35 | 1 | Market Square opened between the bakery and the library, with one stall that changes each day. |
 
 ## Relationships
 
@@ -175,6 +179,7 @@ Only the latest 5 rows live here; older rows are in `archive/TIMELINE_OLD.md`.
 - Why are the island's records missing from the library shelves?
 - Where did Dot get the lemon pip she will not discuss?
 - Why did nobody notice the clock tower before Hollis arrived? What is the clock waiting for at 11:59?
+- Who sets up the market stalls before anyone arrives?
 - Who sweeps the dock at night? (Pip tried to stay up and see. She fell asleep.)
 
 ## Mystery progress
