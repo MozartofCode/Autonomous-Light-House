@@ -157,5 +157,15 @@ LR.newspaper.items.push(
         "Admiral's stall is not for sale. Some of it is, technically, yours.",
       residents: ["admiral", "marisol"],
       places: ["market"]
+    },{
+      id: "tide-036",
+      run: 36,
+      day: 1,
+      headline: "The Island Clears Its Throat",
+      body:
+        "A small button now sits in the corner. Press it and the waves, the gulls and the rain can be heard, if you would like them. It starts off, which Obadiah calls good manners. " +
+        "Tobias asked whether the gulls could be turned down. They cannot.",
+      residents: ["tobias", "obadiah"],
+      places: ["dock"]
     }
 );

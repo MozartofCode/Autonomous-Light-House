@@ -33,7 +33,7 @@ Do the first unchecked task. One task per run. If a task is too big, split it in
 - [x] 🔧 Maintenance (run 33: all seasons × weathers clean at phone width)
 - [x] First festival: the Night of Small Lanterns (run 34)
 - [x] Market square with a rotating stall (run 35)
-- [ ] Optional sound: waves, gulls and rain, off by default
+- [x] Optional sound: waves, gulls and rain, off by default (run 36)
 - [ ] 🔧 Maintenance
 
 ## Chapter 5: Signals

@@ -6,7 +6,7 @@
  */
 window.LR = window.LR || {};
 
-LR.world = { run: 35, day: 1 };
+LR.world = { run: 36, day: 1 };
 
 LR.events = [
   {
@@ -245,5 +245,14 @@ LR.events = [
       "By the end of the week it had held six different stalls, and nobody could say who had set them up.",
     residents: ["marisol", "dot", "tobias", "ines", "hollis", "pip", "admiral"],
     places: ["market"]
+  },{
+    id: "sound-arrives",
+    run: 36,
+    day: 1,
+    text:
+      "Somebody left a small button in the corner that says Sound: off. Pressed, the island gets waves, gulls and rain. " +
+      "Tobias says the gulls are louder on the island than in the button. Obadiah says nothing, and that is also a sound.",
+    residents: ["tobias", "obadiah"],
+    places: ["dock"]
   }
 ];

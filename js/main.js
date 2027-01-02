@@ -21,6 +21,7 @@ window.LR = window.LR || {};
     if (LR.lanternFest) LR.lanternFest.draw(svg);
     if (LR.panel) LR.panel.init(svg);
     if (LR.paper) LR.paper.init();
+    if (LR.sound) LR.sound.init();
     var day = document.getElementById("day");
     if (day) day.textContent = LR.world.day;
   }

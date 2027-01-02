@@ -34,3 +34,4 @@ Moved from TOWN_BIBLE.md. Still canon.
 | 28 | 1 | Aunt Dot built a greenhouse of forty-one mismatched windows south of Larkspur House and planted a lemon pip in it. |
 | 29 | 1 | Maintenance: the island was checked again in every weather and nothing was found wrong. |
 | 30 | 1 | Hollis Vane, clockmaker, arrived four minutes early. A clock tower stood on the north-west slope, its hands stopped. |
+| 31 | 1 | Hollis found the tower clock will run to 11:59 and no further, and left his logbook on the step. |

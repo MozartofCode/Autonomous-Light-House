@@ -164,3 +164,15 @@
 .volume { border-top: 1px solid var(--fog-dim); padding: 6px 0; }
 .volume summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
 .volume summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* ---- Sound button (off by default) ---- */
+.sound-button {
+  position: fixed; z-index: 2; top: calc(max(14px, env(safe-area-inset-top)) + 52px); right: 16px;
+  min-height: 44px; padding: 0 16px;
+  font: inherit; font-style: italic; font-size: 0.9rem;
+  color: var(--ink); background: var(--fog-warm);
+  border: 1px solid var(--cliff); border-radius: 4px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+.sound-button[aria-pressed="true"] { background: var(--gold); }
+.sound-button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
